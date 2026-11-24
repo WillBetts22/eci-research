@@ -74,7 +74,10 @@ def windows(m, cy, share, starts):
         X = np.column_stack([np.ones(len(g)), g.diversity])
         beta, *_ = np.linalg.lstsq(X, g.eci_hs4, rcond=None)
         W.loc[g.index, 'eci_resid_div'] = g.eci_hs4 - X @ beta
-    for c in MEASURES + ['eci_resid_div']:
+    # Log diversity (post-hoc robustness, added 2026-11-24): raw product counts are right-skewed, and the
+    # ECI-vs-diversity comparison turns out to depend on this choice.
+    W['log_diversity'] = np.log(W.diversity)
+    for c in MEASURES + ['eci_resid_div', 'log_diversity']:
         grp = W.groupby('start')[c]
         W[c] = (W[c] - grp.transform('mean')) / grp.transform('std')
     return W, n0
@@ -98,6 +101,8 @@ DESIGNS = {
 MODELS = [(m, m, m) for m in MEASURES] + [
     ('eci_hs4 + diversity', 'eci_hs4 + diversity', 'eci_hs4'),
     ('eci_hs4 residualized on diversity', 'eci_resid_div', 'eci_resid_div'),
+    ('log_diversity (post-hoc)', 'log_diversity', 'log_diversity'),
+    ('eci_hs4 + log_diversity (post-hoc)', 'eci_hs4 + log_diversity', 'eci_hs4'),
 ]
 
 
@@ -114,7 +119,8 @@ def run():
         D = W.assign(growth=W[f'growth_{unit}'], lny0=W[f'lny0_{unit}'])
         fe = ' + C(start)' if len(starts) > 1 else ''
         base = fit(D, ctrl + fe)
-        div_only = fit(D, f'{ctrl} + diversity{fe}')
+        div_only = {'diversity': fit(D, f'{ctrl} + diversity{fe}'),
+                    'log_diversity': fit(D, f'{ctrl} + log_diversity{fe}')}
         coverage.append({'design': name, 'windows_before_complete_cases': n0, 'n': int(base.nobs),
                          'countries': D.iso3.nunique(),
                          **{f'n_{s}': int((D.start == s).sum()) for s in starts if len(starts) <= 3}})
@@ -127,10 +133,10 @@ def run():
                    'delta_r2': r.rsquared - base.rsquared,
                    'delta_adj_r2': r.rsquared_adj - base.rsquared_adj,
                    'n': int(r.nobs), 'countries': D.iso3.nunique()}
-            if model == 'eci_hs4 + diversity':
-                row.update(div_coef=r.params['diversity'], div_se=r.bse['diversity'],
-                           div_p=r.pvalues['diversity'],
-                           delta_r2_vs_diversity=r.rsquared - div_only.rsquared)
+            if model.startswith('eci_hs4 + '):
+                dv = 'log_diversity' if 'log_' in model else 'diversity'
+                row.update(div_coef=r.params[dv], div_se=r.bse[dv], div_p=r.pvalues[dv],
+                           delta_r2_vs_diversity=r.rsquared - div_only[dv].rsquared)
             out.append(row)
     T = pd.DataFrame(out)
     T = T.merge(stab, left_on='model', right_index=True, how='left')
@@ -147,7 +153,7 @@ if __name__ == '__main__':
         print(f'\n== {d}  (baseline R2 {g.baseline_r2.iloc[0]:.3f}, N {g.n.iloc[0]})')
         print(g[['model', 'coef', 'se', 'p', 'delta_r2', 'delta_adj_r2']]
               .sort_values('delta_r2', ascending=False).to_string(index=False, float_format='%.3f'))
-    e = T[T.model == 'eci_hs4 + diversity']
-    print('\nECI + diversity:')
-    print(e[['design', 'coef', 'p', 'div_coef', 'div_p', 'delta_r2_vs_diversity']]
+    e = T[T.model.str.startswith('eci_hs4 + ')]
+    print('\nECI + diversity (raw and log):')
+    print(e[['design', 'model', 'coef', 'p', 'div_coef', 'div_p', 'delta_r2_vs_diversity']]
           .to_string(index=False, float_format='%.3f'))
