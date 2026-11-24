@@ -5,11 +5,12 @@ Maitree Mody, 2026-11-24. Spec: `willbetts/project3/SPEC.md`. Task: `willbetts/p
 **Question.** Using the Project 1 growth regression, which complexity measure explains 10-year growth best
 once income and resources are held fixed? And does ECI add anything beyond plain diversity?
 
-**Short answer.** In-sample, HS4 ECI adds about 3 points of R² on top of income and rents. Plain diversity adds about 1 point
-and is not significant. With ECI and diversity in the same regression, ECI keeps all of its effect and
-diversity's coefficient goes to zero. So in-sample, the network part of ECI is what carries the signal, not
-the product count. The gains are about 40% of the Project 1 SITC-era size, and they shrink once the start-year
-resource export share is added (Arm B).
+**Short answer.** In-sample, HS4 ECI adds about 3 points of R² on top of income and rents (0.75 pp/yr per SD,
+p = 0.006). **Whether ECI beats plain diversity depends on how diversity is measured.** Against the raw product
+count (the SPEC measure), ECI clearly wins: raw diversity is not significant, and in a joint model it drops to
+zero. Against *log* diversity, which is a post-hoc check, the two are about equal. Log diversity alone does slightly better
+than ECI (ΔR² 0.039 vs 0.032), and in the joint model neither clearly dominates. The gains are about 40% of the
+Project 1 SITC-era size, and they shrink once the start-year resource export share is added (Arm B).
 
 ## Design
 | Choice | Value | Why |
@@ -36,6 +37,7 @@ resource export share is added (Arm B).
 | eci_groups17_goods | 0.39 | 0.18 | 0.033 | 0.017 | 0.007 | 0.006 |
 | eci_groups18_goods | 0.37 | 0.16 | 0.022 | 0.015 | 0.005 | 0.005 |
 | **diversity** | **0.35** | 0.24 | 0.147 | **0.011** | 0.004 | 0.010 |
+| log_diversity (post-hoc) | 0.79 | 0.27 | 0.003 | 0.039 | 0.023 | 0.043 |
 | eci_hs4 resid. on diversity | 0.24 | 0.18 | 0.181 | 0.007 | 0.005 | 0.005 |
 | log_fitness200 † | 0.22 | 0.22 | 0.321 | 0.007 | 0.004 | 0.029 |
 | log_fitness500 † | 0.18 | 0.21 | 0.377 | 0.005 | 0.003 | 0.026 |
@@ -48,13 +50,21 @@ Aiden's converged Fitness (`log_fitness_conv`) was not delivered, so Fitness is 
    per SD (p = 0.006), ΔR² = +0.032. That is about 40% of the Project 1 SITC gain over 1974–2024 with rents as the control
    (+0.078, `willbetts/project1/README.md` finding 2). The HS era includes the commodity-boom decade, where ECI was weakest in Project 1.
    Source: `in_sample_table.csv`, design `A_main`.
-2. **ECI beats diversity, and the gap is not about the count of products.** With both in the model, ECI is
-   0.72 (p = 0.013) and diversity is 0.05 (p = 0.85). ECI adds ΔR² = +0.021 over a diversity-only model. The
-   pattern holds in every design (ECI p ≤ 0.03, diversity p ≥ 0.76). Residualizing ECI on diversity
-   alone gives a weaker, non-significant term (0.24 per SD of the residual, p = 0.18). That residual is cleaned
-   of diversity but not of income, and is entered without diversity in the model. The joint model is the
-   proper test of "ECI beyond diversity" (by Frisch–Waugh it partials out diversity *and* the controls).
-   Source: rows `eci_hs4 + diversity` and `eci_hs4 residualized on diversity`.
+2. **ECI vs diversity is not settled in-sample: it depends on raw vs log diversity.**
+   - *Raw diversity (the SPEC measure):* with both in the model, ECI is 0.72 (p = 0.013) and diversity is
+     0.05 (p = 0.85). ECI adds ΔR² +0.021 over a diversity-only model. This holds in all five designs
+     (ECI p ≤ 0.03, diversity p ≥ 0.76).
+   - *Log diversity (post-hoc, added after seeing the raw result):* log diversity alone is 0.79 (p = 0.003,
+     ΔR² 0.039), slightly above ECI. In the joint model ECI is 0.42 (p = 0.10) and log diversity 0.56
+     (p = 0.04). ECI adds only ΔR² +0.007 over log diversity. Across designs ECI's joint p ranges from 0.03 to 0.31,
+     significant only with every start year or the constant-US$ outcome.
+   - So "ECI beats diversity" mostly reflects raw counts being a badly scaled proxy: going from 50 to 100
+     products matters more than going from 900 to 950. Julia's out-of-time race also uses raw diversity, so
+     **the §5 ECI-vs-diversity test should probably add log diversity** (a SPEC change needs Julia + Will).
+   - Residualizing ECI on raw diversity alone gives a weak term (0.24 per SD, p = 0.18). That residual is
+     cleaned of diversity but not of income. The joint model is the proper test (Frisch–Waugh; checked: the
+     coefficients match exactly).
+   Source: rows `eci_hs4 + diversity`, `log_diversity (post-hoc)`, `eci_hs4 + log_diversity (post-hoc)`.
 3. **The lab's grouped indexes lose most of the signal.** The 18-group ECI's ΔR² is 0.015, half of HS4's.
    In Arm B the grouped indexes are no longer significant (p = 0.14–0.16). This matches Will's Q04 and Julia's
    out-of-time results. HS4 ECI restricted to the products the 17 groups cover (`eci_hs4_matched17`, ΔR² 0.039) does
@@ -72,6 +82,18 @@ Aiden's converged Fitness (`log_fitness_conv`) was not delivered, so Fitness is 
 (p = 0.001), ΔR² 0.036. Diversity 0.34 (p = 0.17). Constant-US$ outcome: ECI 0.83, ΔR² 0.039. The ranking of
 measures is essentially the same in all five designs.
 
+**Other checks** (`robustness_checks.py`, printed to the terminal, not saved):
+- *Single decades are weak.* Fitting each start year on its own (HC1 SEs), ECI is 0.55 (p = 0.21) in 1995,
+  0.51 (p = 0.14) in 2004 and 0.93 (p = 0.012) in 2014. The pooled result depends on pooling.
+- *Outliers.* Dropping the 7 windows with |studentized residual| ≥ 3 (ZWE and COD 1995; AZE, TKM and SYR 2004;
+  SDN and GNQ 2014) lowers ECI to 0.58 (p = 0.011, ΔR² 0.023). Continuous ECI stays at 1.05 (p < 0.001).
+  Raw diversity stays insignificant, and log diversity is 0.60 (p = 0.012, ΔR² 0.027), about level with ECI.
+- *Missing countries.* Venezuela, Cuba, Yemen and North Korea (and South Sudan in 2014) pass Julia's filter
+  but have no PPP GDP for the window, so they drop out. Venezuela's collapse is one of the largest
+  low-ECI growth misses in Project 1, so leaving it out probably *understates* ECI slightly.
+- *Data.* PPP GDP, constant-US$ GDP and rents in Will's `country_year_p1.csv` match Maitree's
+  `country_year.csv` exactly (the file SPEC §1 names).
+
 ## What this does not show
 In-sample fit is not forecasting skill: these regressions use the whole period to estimate the coefficients.
 Whether ECI improves *out-of-time* forecasts is §5 (Julia's master table under SPEC §7). These are also
@@ -82,6 +104,7 @@ associations, not causal effects (Project 4).
 - `in_sample_table.csv`: one row per design × model, with columns coef, se, p, r2, adj_r2, baseline_r2,
   delta_r2, delta_adj_r2, n, countries, and for the joint model div_coef/div_p/delta_r2_vs_diversity. Rank
   stability (mean and min year-to-year Spearman) comes from Julia's `stability.csv`.
+- `robustness_checks.py`: the extra checks above (single decades, outliers, dropped countries, data match).
 - `sample_coverage.csv`: N per design and start year, before and after complete cases.
 
 ```
