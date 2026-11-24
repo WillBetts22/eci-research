@@ -1,0 +1,92 @@
+# Project 3, §4: in-sample horse race of complexity measures
+
+Maitree Mody, 2026-11-24. Spec: `willbetts/project3/SPEC.md`. Task: `willbetts/project3-paper-plan.md` §3.
+
+**Question.** Using the Project 1 growth regression, which complexity measure explains 10-year growth best
+once income and resources are held fixed? And does ECI add anything beyond plain diversity?
+
+**Short answer.** In-sample, HS4 ECI adds about 3 points of R² on top of income and rents. Plain diversity adds about 1 point
+and is not significant. With ECI and diversity in the same regression, ECI keeps all of its effect and
+diversity's coefficient goes to zero. So in-sample, the network part of ECI is what carries the signal, not
+the product count. The gains are about 40% of the Project 1 SITC-era size, and they shrink once the start-year
+resource export share is added (Arm B).
+
+## Design
+| Choice | Value | Why |
+|---|---|---|
+| Outcome | `100·ln(GDPpc_{t+10}/GDPpc_t)/10`, PPP (`gdppc_ppp_const`) | SPEC §1. Constant 2015 US$ is a robustness design |
+| Windows | Start years 1995, 2004, 2014 (main) | The Project 1 decades. 1995 replaces 1994 because the HS measures begin in 1995. Windows overlap by 1 year |
+| Sample | Julia's: pop ≥ 1M and goods exports ≥ $1B at start; complete cases across all 12 measures and all controls | Every model in a design uses the same 348 country-windows (136 countries; 97 / 116 / 135 per start) |
+| Controls | Arm A: log GDPpc_t + resource rents_t (start year) | SPEC §3. Project 1 used the decade-average rents, which uses future information |
+| | Arm B: A + resource export share_t | SPEC §3, pre-specified robustness |
+| | In-sample only: A + Atlas decade increase in NR exports | Will's Project 1 control (`willbetts/project1/run.py:49-51`). **Uses future information: in-sample only** |
+| Estimation | OLS with start-year FE. Each measure z-scored within start year, so coefficients are pp/yr per SD. SEs clustered by country | Same as Project 1 |
+| Residualized ECI | `eci_hs4` minus its within-year linear fit on diversity, then z-scored | The Mealy et al. (2019) question |
+
+## Main table (Arm A, N = 348, baseline R² = 0.152)
+| Measure | Coef (pp/yr per SD) | SE | p | ΔR² | Arm B ΔR² | In-sample-only ΔR² |
+|---|---|---|---|---|---|---|
+| eci_continuous | 1.29 | 0.28 | <0.001 | 0.090 | 0.074 | 0.074 |
+| eci_harvard | 1.08 | 0.29 | <0.001 | 0.061 | 0.045 | 0.050 |
+| eci_hs4_matched17 | 0.83 | 0.28 | 0.003 | 0.039 | 0.024 | 0.029 |
+| entropy | 0.73 | 0.26 | 0.004 | 0.033 | 0.016 | 0.027 |
+| **eci_hs4** | **0.75** | 0.27 | 0.006 | **0.032** | 0.019 | 0.025 |
+| eci_hs2 | 0.46 | 0.18 | 0.008 | 0.019 | 0.009 | 0.006 |
+| hhi | −0.51 | 0.20 | 0.010 | 0.019 | 0.006 | 0.017 |
+| eci_groups17_goods | 0.39 | 0.18 | 0.033 | 0.017 | 0.007 | 0.006 |
+| eci_groups18_goods | 0.37 | 0.16 | 0.022 | 0.015 | 0.005 | 0.005 |
+| **diversity** | **0.35** | 0.24 | 0.147 | **0.011** | 0.004 | 0.010 |
+| eci_hs4 resid. on diversity | 0.24 | 0.18 | 0.181 | 0.007 | 0.005 | 0.005 |
+| log_fitness200 † | 0.22 | 0.22 | 0.321 | 0.007 | 0.004 | 0.029 |
+| log_fitness500 † | 0.18 | 0.21 | 0.377 | 0.005 | 0.003 | 0.026 |
+
+† Finite-iteration Fitness, not converged in any year (`juliawang/outputs/project3/full/fitness_diagnostics.csv`).
+Aiden's converged Fitness (`log_fitness_conv`) was not delivered, so Fitness is "unresolved" as SPEC §4 says.
+
+## Findings
+1. **Every ECI variant is positive and most are significant, but the gains are modest.** HS4 ECI: +0.75 pp/yr
+   per SD (p = 0.006), ΔR² = +0.032. That is about 40% of the Project 1 SITC gain over 1974–2024 with rents as the control
+   (+0.078, `willbetts/project1/README.md` finding 2). The HS era includes the commodity-boom decade, where ECI was weakest in Project 1.
+   Source: `in_sample_table.csv`, design `A_main`.
+2. **ECI beats diversity, and the gap is not about the count of products.** With both in the model, ECI is
+   0.72 (p = 0.013) and diversity is 0.05 (p = 0.85). ECI adds ΔR² = +0.021 over a diversity-only model. The
+   pattern holds in every design (ECI p ≤ 0.03, diversity p ≥ 0.76). Residualizing ECI on diversity
+   alone gives a weaker, non-significant term (0.24 per SD of the residual, p = 0.18). That residual is cleaned
+   of diversity but not of income, and is entered without diversity in the model. The joint model is the
+   proper test of "ECI beyond diversity" (by Frisch–Waugh it partials out diversity *and* the controls).
+   Source: rows `eci_hs4 + diversity` and `eci_hs4 residualized on diversity`.
+3. **The lab's grouped indexes lose most of the signal.** The 18-group ECI's ΔR² is 0.015, half of HS4's.
+   In Arm B the grouped indexes are no longer significant (p = 0.14–0.16). This matches Will's Q04 and Julia's
+   out-of-time results. HS4 ECI restricted to the products the 17 groups cover (`eci_hs4_matched17`, ΔR² 0.039) does
+   *as well as* HS4, so the loss comes from grouping, not from the product coverage.
+4. **Continuous-RCA ECI and Harvard's published ECI fit best in-sample** (ΔR² 0.090 and 0.061). This is the
+   opposite of the out-of-time ranking, where continuous ECI did worse than binary (Julia: RMSE 2.220 vs 2.115).
+   In-sample fit doesn't guarantee forecast value, which is the reason for §5.
+5. **The resource control matters, as in the forecast reconciliation.** Adding start-year resource export
+   share (Arm B) cuts HS4 ECI's ΔR² from 0.032 to 0.019. ECI stays significant (0.64, p = 0.024). The Atlas
+   decade-change control raises the baseline R² from 0.15 to 0.26, but ECI's coefficient barely moves
+   (0.66, p = 0.009). It also turns Fitness significant (0.48, p = 0.003), because the non-converged Fitness
+   scores are extreme for oil exporters (AGO, GNQ, IRQ, LBY…), whose commodity shock this control absorbs.
+
+**Robustness.** Every start year 1995–2014 (N = 2,314, overlapping windows, clustered SEs): HS4 ECI 0.84
+(p = 0.001), ΔR² 0.036. Diversity 0.34 (p = 0.17). Constant-US$ outcome: ECI 0.83, ΔR² 0.039. The ranking of
+measures is essentially the same in all five designs.
+
+## What this does not show
+In-sample fit is not forecasting skill: these regressions use the whole period to estimate the coefficients.
+Whether ECI improves *out-of-time* forecasts is §5 (Julia's master table under SPEC §7). These are also
+associations, not causal effects (Project 4).
+
+## Files and how to run
+- `in_sample_horse_race.py`: the whole analysis. Reads only committed repo files.
+- `in_sample_table.csv`: one row per design × model, with columns coef, se, p, r2, adj_r2, baseline_r2,
+  delta_r2, delta_adj_r2, n, countries, and for the joint model div_coef/div_p/delta_r2_vs_diversity. Rank
+  stability (mean and min year-to-year Spearman) comes from Julia's `stability.csv`.
+- `sample_coverage.csv`: N per design and start year, before and after complete cases.
+
+```
+python3 maitreemody/project3/in_sample_horse_race.py
+```
+
+Inputs: `juliawang/outputs/project3/full/all_measures.csv`, `juliawang/outputs/project3/full/stability.csv`,
+`willbetts/project1/data/derived/country_year_p1.csv`, `willbetts/nightly/external-data/derived/score_panel.csv`.
