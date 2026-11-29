@@ -1,0 +1,7 @@
+pipeline,window,ECI start,ECI end,ECI change %,[increased/decreased],[ECI growth quality],[Overall quality],peer standing (abs),rank of n (end),pos among peers (end),peer changes %,countries with any change,fields changed (of 70),word fields changed (of 35),number fields changed (of 35)
+NB,2019-2022,7,7,7,0,1,1,0,5,0,7,7,35,2,33
+NB,2019-2023,7,7,7,0,0,0,0,5,0,7,7,33,0,33
+OC,2019-2022,7,7,7,0,1,1,0,4,0,7,7,34,2,32
+OC,2019-2023,7,7,7,0,0,0,0,4,0,7,7,32,0,32
+OR,2019-2022,6,6,7,0,1,0,1,4,0,7,7,32,2,30
+OR,2019-2023,6,5,7,1,0,0,0,3,1,7,7,30,2,28
