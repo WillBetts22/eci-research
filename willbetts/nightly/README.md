@@ -1,12 +1,12 @@
 # Nightly ECI Research
 
-An automated research cycle. Every night a cloud Claude agent picks **one** question from `QUEUE.md`, runs a small experiment on the repo's data, writes the result up as an executed notebook, and opens a PR titled `Nightly research YYYY-MM-DD — <QID>: …`. Will reviews it in the morning and merges.
+An automated research cycle. Every night a cloud Claude agent picks **one** question from `QUEUE.md`, draws a random N from 2–5, splits the work into N self-contained parts, and opens N PRs titled `Nightly research YYYY-MM-DD — <QID> (part K/N): …`, each with its own executed notebook. Will reviews it in the morning and merges.
 
 | File / folder | What it is | Who edits |
 |---|---|---|
 | `PROTOCOL.md` | The exact procedure the agent follows | Will |
 | `QUEUE.md` | Prioritized questions. Reorder it to steer the agent | Will |
-| `runs/<date>_<QID>-<slug>/notebook.ipynb` | One executed write-up per night | Agent (new files only) |
+| `runs/<date>_<QID>-pK-<slug>/notebook.ipynb` | One executed write-up per part (N = 2–5 parts a night) | Agent (new files only) |
 | `proposals/<date>.md` | New research avenues the agent found | Agent → Will promotes to `QUEUE.md` |
 | `data-requests/<date>-<slug>.md` | Data problems found, external data needed | Agent → Will fulfills |
 | `lib/eci.py` | Shared ECI helpers (created by Q01) | Agent, when a question calls for it |
