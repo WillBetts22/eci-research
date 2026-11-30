@@ -1,0 +1,36 @@
+year,country,top-3 SDV (NB PCI),same under ref PCI,top-3 if PCI were flipped
+2019,CAN,Textile | Transportation | Weapons,True,"Animals and By-products | Vegetables, Fruits and Plants | Food and Preparations"
+2019,DEU,Chemical Manufacturing | Raw Manufacturing | Wood Products,True,Chemicals | Food and Preparations | Clothing and Accessories
+2019,POL,"Energy Drilling and Mining | Precious Stones | Vegetables, Fruits and Plants",True,High-complexity Products | Chemical Manufacturing | Chemicals
+2019,SGP,Weapons | Energy Drilling and Mining | Chemicals,True,High-complexity Products | Raw Manufacturing | Food and Preparations
+2019,ARE,High-complexity Products | Transportation | Machinery and Construction,True,"Vegetables, Fruits and Plants | Food and Preparations | Animals and By-products"
+2019,GBR,Transportation | Machinery and Construction | Daily Instruments,True,"Animals and By-products | Vegetables, Fruits and Plants | Metals"
+2019,VNM,Precious Stones | Energy Drilling and Mining | Services and Utilities,True,Machinery and Construction | Metals | Animals and By-products
+2020,CAN,Textile | Clothing and Accessories | Transportation,True,"Animals and By-products | Vegetables, Fruits and Plants | Food and Preparations"
+2020,DEU,Chemical Manufacturing | Wood Products | Machinery and Construction,True,"Vegetables, Fruits and Plants | Food and Preparations | Raw Manufacturing"
+2020,POL,Energy Drilling and Mining | Textile | Precious Stones,True,Transportation | High-complexity Products | Chemical Manufacturing
+2020,SGP,Machinery and Construction | Chemical Manufacturing | Weapons,True,"Food and Preparations | Vegetables, Fruits and Plants | Animals and By-products"
+2020,ARE,High-complexity Products | Transportation | Machinery and Construction,True,"Vegetables, Fruits and Plants | Food and Preparations | Animals and By-products"
+2020,GBR,Transportation | Daily Instruments | Machinery and Construction,True,"Vegetables, Fruits and Plants | Food and Preparations | Animals and By-products"
+2020,VNM,High-complexity Products | Precious Stones | Food and Preparations,True,"Metals | Animals and By-products | Vegetables, Fruits and Plants"
+2021,CAN,Clothing and Accessories | Textile | Chemicals,True,"Animals and By-products | Vegetables, Fruits and Plants | Food and Preparations"
+2021,DEU,Chemical Manufacturing | Raw Manufacturing | Wood Products,True,"Chemicals | Vegetables, Fruits and Plants | Food and Preparations"
+2021,POL,Energy Drilling and Mining | Textile | Precious Stones,True,"Transportation | Animals and By-products | Vegetables, Fruits and Plants"
+2021,SGP,Machinery and Construction | Chemical Manufacturing | Chemicals,True,"Vegetables, Fruits and Plants | Food and Preparations | Animals and By-products"
+2021,ARE,High-complexity Products | Transportation | Chemicals,True,"Vegetables, Fruits and Plants | Food and Preparations | Animals and By-products"
+2021,GBR,Machinery and Construction | Chemicals | Chemical Manufacturing,True,"Vegetables, Fruits and Plants | Food and Preparations | Animals and By-products"
+2021,VNM,Energy Drilling and Mining | Food and Preparations | Precious Stones,True,Chemicals | Machinery and Construction | Animals and By-products
+2022,CAN,High-complexity Products | Services and Utilities | Textile,True,"Animals and By-products | Vegetables, Fruits and Plants | Food and Preparations"
+2022,DEU,Chemical Manufacturing | Raw Manufacturing | Wood Products,True,"Services and Utilities | Food and Preparations | Vegetables, Fruits and Plants"
+2022,POL,Energy Drilling and Mining | Textile | Precious Stones,True,High-complexity Products | Services and Utilities | Animals and By-products
+2022,SGP,Chemicals | Transportation | Daily Instruments,True,"Vegetables, Fruits and Plants | Animals and By-products | Food and Preparations"
+2022,ARE,High-complexity Products | Services and Utilities | Transportation,True,"Vegetables, Fruits and Plants | Textile | Animals and By-products"
+2022,GBR,Transportation | Chemical Manufacturing | Precious Stones,True,"Vegetables, Fruits and Plants | Animals and By-products | Food and Preparations"
+2022,VNM,Energy Drilling and Mining | Food and Preparations | Services and Utilities,True,"Animals and By-products | Vegetables, Fruits and Plants | Raw Manufacturing"
+2023,CAN,Textile | Clothing and Accessories | Chemicals,True,"Animals and By-products | Vegetables, Fruits and Plants | Food and Preparations"
+2023,DEU,Chemical Manufacturing | Raw Manufacturing | Wood Products,True,"Services and Utilities | Food and Preparations | Vegetables, Fruits and Plants"
+2023,POL,Energy Drilling and Mining | Precious Stones | Textile,True,High-complexity Products | Services and Utilities | Animals and By-products
+2023,SGP,Machinery and Construction | Chemical Manufacturing | Energy Drilling and Mining,True,"Vegetables, Fruits and Plants | Food and Preparations | Animals and By-products"
+2023,ARE,High-complexity Products | Transportation | Machinery and Construction,True,"Vegetables, Fruits and Plants | Food and Preparations | Animals and By-products"
+2023,GBR,High-complexity Products | Transportation | Machinery and Construction,True,"Vegetables, Fruits and Plants | Energy Drilling and Mining | Animals and By-products"
+2023,VNM,Precious Stones | Energy Drilling and Mining | Food and Preparations,True,"Machinery and Construction | Animals and By-products | Vegetables, Fruits and Plants"
