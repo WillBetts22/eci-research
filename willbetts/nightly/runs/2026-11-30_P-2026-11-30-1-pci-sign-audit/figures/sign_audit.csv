@@ -1,0 +1,26 @@
+year,matrix,n,k,anchor group,mpp eig rank,PCI,corr PCI,anchor ref PCI,mcc eig rank,ECI,corr ECI
+2019,"A1 cleaned, drop-any-zero",121,18,High-complexity Products,2,ok,1.0,1.7476,2,ok,1.0
+2019,"A2 cleaned, sdv filter",161,18,High-complexity Products,2,ok,1.0,1.9169,2,ok,1.0
+2019,A3 rebuilt L0,125,18,High-complexity Products,2,ok,1.0,1.7683,2,FLIPPED,-1.0
+2019,A4 rebuilt F1,125,18,High-complexity Products,2,ok,1.0,1.822,2,FLIPPED,-1.0
+2019,"A5 cleaned, HCP dropped",121,17,Precious Stones,2,FLIPPED,-1.0,-1.4575,2,ok,1.0
+2020,"A1 cleaned, drop-any-zero",121,18,High-complexity Products,2,ok,1.0,1.8546,2,ok,1.0
+2020,"A2 cleaned, sdv filter",155,18,High-complexity Products,2,ok,1.0,2.055,2,FLIPPED,-1.0
+2020,A3 rebuilt L0,127,18,High-complexity Products,2,ok,1.0,1.6743,2,ok,1.0
+2020,A4 rebuilt F1,127,18,High-complexity Products,2,ok,1.0,1.5428,2,ok,1.0
+2020,"A5 cleaned, HCP dropped",121,17,Precious Stones,2,FLIPPED,-1.0,-1.4516,2,ok,1.0
+2021,"A1 cleaned, drop-any-zero",106,18,High-complexity Products,2,ok,1.0,1.4174,2,FLIPPED,-1.0
+2021,"A2 cleaned, sdv filter",137,18,High-complexity Products,2,ok,1.0,1.6499,2,FLIPPED,-1.0
+2021,A3 rebuilt L0,121,18,High-complexity Products,2,ok,1.0,1.6639,2,ok,1.0
+2021,A4 rebuilt F1,121,18,High-complexity Products,2,ok,1.0,1.6364,2,ok,1.0
+2021,"A5 cleaned, HCP dropped",106,17,Precious Stones,2,FLIPPED,-1.0,-1.5228,2,FLIPPED,-1.0
+2022,"A1 cleaned, drop-any-zero",121,18,High-complexity Products,2,ok,1.0,1.7589,2,FLIPPED,-1.0
+2022,"A2 cleaned, sdv filter",142,18,High-complexity Products,2,ok,1.0,2.0291,2,FLIPPED,-1.0
+2022,A3 rebuilt L0,120,18,High-complexity Products,2,ok,1.0,1.7534,2,ok,1.0
+2022,A4 rebuilt F1,120,18,High-complexity Products,2,ok,1.0,1.7901,2,ok,1.0
+2022,"A5 cleaned, HCP dropped",121,17,Precious Stones,2,FLIPPED,-1.0,-1.5283,2,FLIPPED,-1.0
+2023,"A1 cleaned, drop-any-zero",123,18,High-complexity Products,2,ok,1.0,2.0048,2,FLIPPED,-1.0
+2023,"A2 cleaned, sdv filter",155,18,High-complexity Products,2,ok,1.0,2.0338,2,ok,1.0
+2023,A3 rebuilt L0,122,18,High-complexity Products,2,ok,1.0,1.7822,2,ok,1.0
+2023,A4 rebuilt F1,122,18,High-complexity Products,2,ok,1.0,1.7225,2,ok,1.0
+2023,"A5 cleaned, HCP dropped",123,17,Precious Stones,2,FLIPPED,-1.0,-2.0964,2,FLIPPED,-1.0
