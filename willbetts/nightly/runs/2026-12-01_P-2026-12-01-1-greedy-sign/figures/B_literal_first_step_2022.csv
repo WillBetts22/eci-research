@@ -1,0 +1,8 @@
+country,literal group,spend (share units),NB ECI before,NB ECI after,OC ECI change,notebook PCI of group,"PCI rank of group (1=most complex, of 18)",vectorised same group,max|vec - literal matrix|,sec
+CAN,Textile,6.0,0.5642,0.6081,-0.0438,-0.972,15,True,0.0,110.1
+DEU,Machinery and Construction,1.0,-1.4377,-1.3705,-0.0672,0.564,5,True,0.0,21.4
+POL,Machinery and Construction,3.0,-0.404,-0.3355,-0.0685,0.564,5,True,0.0,33.5
+SGP,Chemicals,1.0,-1.6987,-1.6329,-0.0658,0.385,7,True,0.0,24.8
+ARE,"Vegetables, Fruits and Plants",5.0,1.4565,1.4718,-0.0153,-1.119,17,True,0.0,355.9
+GBR,Food and Preparations,2.0,-2.008,-1.4476,-0.5604,-0.772,13,True,0.0,24.8
+VNM,Food and Preparations,12.0,-0.2238,-0.2209,-0.0029,-0.772,13,True,0.0,130.9

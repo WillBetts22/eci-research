@@ -1,0 +1,36 @@
+year,NB flipped,country,NB group,NB PCI rank,NB spend (shares),dOC of NB step,OC group,OC PCI rank,OC spend (shares),dOC of OC step,same group
+2019,False,CAN,Machinery and Construction,3,1.0,0.3612,Machinery and Construction,3,1.0,0.3612,True
+2019,False,DEU,Machinery and Construction,3,3.0,0.091,Machinery and Construction,3,3.0,0.091,True
+2019,False,POL,Chemical Manufacturing,6,6.0,0.059,Chemical Manufacturing,6,6.0,0.059,True
+2019,False,SGP,Machinery and Construction,3,2.0,0.232,Machinery and Construction,3,2.0,0.232,True
+2019,False,ARE,Machinery and Construction,3,2.0,1.5283,Machinery and Construction,3,2.0,1.5283,True
+2019,False,GBR,Machinery and Construction,3,1.0,0.4156,Machinery and Construction,3,1.0,0.4156,True
+2019,False,VNM,Machinery and Construction,3,1.0,0.2728,Machinery and Construction,3,1.0,0.2728,True
+2020,True,CAN,Textile,14,6.0,-0.0514,Machinery and Construction,3,1.0,0.2962,False
+2020,True,DEU,Metals,11,1.0,-0.2374,Machinery and Construction,3,1.0,0.011,False
+2020,True,POL,Textile,14,3.0,-0.1317,Clothing and Accessories,12,3.0,0.0103,False
+2020,True,SGP,Textile,14,6.0,-0.3154,Daily Instruments,5,1.0,0.2289,False
+2020,True,ARE,Clothing and Accessories,12,2.0,-0.0118,Machinery and Construction,3,2.0,1.483,False
+2020,True,GBR,Food and Preparations,13,1.0,-0.5433,Machinery and Construction,3,1.0,0.2354,False
+2020,True,VNM,Metals,11,5.0,-0.0348,Machinery and Construction,3,1.0,0.2935,False
+2021,True,CAN,Services and Utilities,5,2.0,-0.025,Machinery and Construction,6,1.0,0.2367,False
+2021,True,DEU,Metals,10,1.0,-0.1852,Chemicals,3,2.0,0.0905,False
+2021,True,POL,Textile,13,4.0,-0.0931,Transportation,1,1.0,0.3658,False
+2021,True,SGP,Chemicals,3,1.0,-0.0462,Daily Instruments,4,4.0,0.1198,False
+2021,True,ARE,Chemicals,3,1.0,-0.0456,Machinery and Construction,6,2.0,1.2446,False
+2021,True,GBR,Food and Preparations,14,2.0,-0.7838,Machinery and Construction,6,24.0,0.0663,False
+2021,True,VNM,Wood Products,11,1.0,-0.08,Machinery and Construction,6,1.0,0.1727,False
+2022,True,CAN,Textile,15,6.0,-0.0438,Services and Utilities,2,1.0,0.4622,False
+2022,True,DEU,Machinery and Construction,5,1.0,-0.0672,Services and Utilities,2,3.0,0.2316,False
+2022,True,POL,Machinery and Construction,5,3.0,-0.0685,High-complexity Products,1,17.0,0.1589,False
+2022,True,SGP,Chemicals,7,1.0,-0.0658,High-complexity Products,1,8.0,0.4665,False
+2022,True,ARE,"Vegetables, Fruits and Plants",17,5.0,-0.0153,Machinery and Construction,5,2.0,0.9589,False
+2022,True,GBR,Food and Preparations,13,2.0,-0.5604,Chemical Manufacturing,6,8.0,0.0452,False
+2022,True,VNM,Food and Preparations,13,12.0,-0.0029,Machinery and Construction,5,1.0,0.1518,False
+2023,False,CAN,Machinery and Construction,3,1.0,0.2762,Machinery and Construction,3,1.0,0.2762,True
+2023,False,DEU,Machinery and Construction,3,2.0,0.0129,Machinery and Construction,3,2.0,0.0129,True
+2023,False,POL,Chemical Manufacturing,7,11.0,0.062,Chemical Manufacturing,7,11.0,0.062,True
+2023,False,SGP,Machinery and Construction,3,2.0,0.2157,Machinery and Construction,3,2.0,0.2157,True
+2023,False,ARE,Services and Utilities,4,1.0,1.3849,Services and Utilities,4,1.0,1.3849,True
+2023,False,GBR,Machinery and Construction,3,2.0,2.2624,Machinery and Construction,3,2.0,2.2624,True
+2023,False,VNM,Machinery and Construction,3,1.0,0.2361,Machinery and Construction,3,1.0,0.2361,True
