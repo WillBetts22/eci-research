@@ -1,0 +1,8 @@
+country,as written,add fix only,sign fix only,both fixed,overlap as written vs fixed (of 3)
+CAN,Textile | Animals & By-products | Clothing & Accessories,Machinery & Constructi | Textile | Precious Stones,High-complexity Prod. | Weapons | Services & Utilities,High-complexity Prod. | Textile | Chemical Manuf.,1
+DEU,"Textile | Vegetables, Fruits & P | Precious Stones","Vegetables, Fruits & P | Precious Stones | Textile",Services & Utilities | High-complexity Prod. | Machinery & Constructi,Machinery & Constructi | Services & Utilities | Raw Manuf.,0
+POL,Machinery & Constructi | Clothing & Accessories | Precious Stones,Animals & By-products | Weapons | Textile,"High-complexity Prod. | Vegetables, Fruits & P | Chemicals",Textile | Services & Utilities | High-complexity Prod.,0
+SGP,Wood Prod. | Precious Stones | Animals & By-products,Precious Stones | Animals & By-products | Energy Drilling & Mini,High-complexity Prod. | Services & Utilities | Raw Manuf.,High-complexity Prod. | Precious Stones | Services & Utilities,1
+ARE,"Vegetables, Fruits & P | High-complexity Prod. | Textile",Food & Preparations | High-complexity Prod. | Chemicals,Daily Instruments | Weapons | Chemicals,Services & Utilities | Chemicals | Precious Stones,0
+GBR,"Wood Prod. | Food & Preparations | Vegetables, Fruits & P","Energy Drilling & Mini | Textile | Vegetables, Fruits & P",Energy Drilling & Mini | Services & Utilities | Chemical Manuf.,Services & Utilities | High-complexity Prod. | Precious Stones,0
+VNM,Precious Stones | Food & Preparations | Chemical Manuf.,Animals & By-products | Food & Preparations | Precious Stones,Weapons | Chemicals | Services & Utilities,"Services & Utilities | Chemicals | Vegetables, Fruits & P",0
