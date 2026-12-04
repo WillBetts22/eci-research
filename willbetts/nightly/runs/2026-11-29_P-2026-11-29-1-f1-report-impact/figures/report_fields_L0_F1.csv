@@ -1,0 +1,85 @@
+pipeline,map,window,country,peers used,ECI start,ECI end,ECI change (SD),ECI change %,[increased/decreased],[ECI growth quality],[Overall quality],peer standing (abs),rank of n (end),pos among peers (end),peer changes %
+NB,L0,2019-2022,CAN,3,-0.8527,0.6432,1.496,175.43,increased,increased,positive,above,35/121,2/4,USA -193.00 / AUS +206.15 / GBR -394.41
+NB,L0,2019-2022,DEU,3,1.9884,-1.593,-3.5814,-180.12,decreased,decreased,mixed,below,115/121,4/4,FRA -157.77 / GBR -394.41 / ITA -178.45
+NB,L0,2019-2022,POL,3,0.951,-0.6219,-1.5729,-165.4,decreased,increased,positive,above,87/121,1/4,DEU -180.12 / CZE -188.21 / HUN -196.18
+NB,L0,2019-2022,SGP,3,0.7639,-1.5179,-2.2818,-298.71,decreased,decreased,mixed,above,113/121,2/4,KOR -165.61 / JPN -203.32 / DEU -180.12
+NB,L0,2019-2022,ARE,1,-2.0786,1.9917,4.0704,195.82,increased,similar,mixed,above,4/121,2/2,KWT +1140.36
+NB,L0,2019-2022,GBR,3,0.5088,-1.4978,-2.0066,-394.41,decreased,decreased,mixed,above,111/121,3/4,DEU -180.12 / FRA -157.77 / ITA -178.45
+NB,L0,2019-2022,VNM,2,0.7409,-0.5074,-1.2482,-168.48,decreased,increased,positive,above,83/121,1/3,SGP -298.71 / MYS -189.70
+NB,L0,2019-2023,CAN,3,-0.8527,0.373,1.2257,143.74,increased,decreased,mixed,above,45/123,3/4,USA -237.58 / AUS +204.43 / GBR +414.57
+NB,L0,2019-2023,DEU,3,1.9884,-1.5049,-3.4933,-175.68,decreased,decreased,mixed,below,115/123,4/4,FRA -116.49 / GBR +414.57 / ITA -181.74
+NB,L0,2019-2023,POL,3,0.951,-0.6351,-1.5861,-166.79,decreased,increased,positive,above,93/123,1/4,DEU -175.68 / CZE -186.04 / HUN -219.12
+NB,L0,2019-2023,SGP,3,0.7639,-1.0962,-1.8601,-243.49,decreased,increased,positive,above,109/123,2/4,KOR -163.05 / JPN -188.05 / DEU -175.68
+NB,L0,2019-2023,ARE,2,-2.0786,2.2282,4.3069,207.2,increased,increased,positive,above,2/123,1/3,SAU -255.86 / KWT +992.35
+NB,L0,2019-2023,GBR,3,0.5088,2.6179,2.1092,414.57,increased,increased,positive,above,1/123,1/4,DEU -175.68 / FRA -116.49 / ITA -181.74
+NB,L0,2019-2023,VNM,2,0.7409,-0.459,-1.1999,-161.96,decreased,increased,positive,above,86/123,1/3,SGP -243.49 / MYS -168.04
+NB,F1,2019-2022,CAN,3,-0.8609,0.6544,1.5153,176.01,increased,increased,positive,above,32/121,2/4,USA -186.21 / AUS +207.64 / GBR -371.72
+NB,F1,2019-2022,DEU,3,2.0517,-1.585,-3.6366,-177.25,decreased,decreased,mixed,below,114/121,4/4,FRA -155.23 / GBR -371.72 / ITA -176.04
+NB,F1,2019-2022,POL,3,0.9902,-0.6097,-1.5999,-161.58,decreased,increased,positive,above,87/121,1/4,DEU -177.25 / CZE -184.92 / HUN -193.35
+NB,F1,2019-2022,SGP,3,0.8011,-1.2566,-2.0577,-256.87,decreased,increased,positive,above,105/121,2/4,KOR -172.75 / JPN -206.92 / DEU -177.25
+NB,F1,2019-2022,ARE,1,-2.0911,2.0226,4.1136,196.72,increased,similar,mixed,above,3/121,2/2,KWT +1102.29
+NB,F1,2019-2022,GBR,3,0.5626,-1.5286,-2.0912,-371.72,decreased,decreased,mixed,above,113/121,3/4,DEU -177.25 / FRA -155.23 / ITA -176.04
+NB,F1,2019-2022,VNM,2,0.8189,-0.4828,-1.3017,-158.96,decreased,increased,positive,above,83/121,1/3,SGP -256.87 / MYS -182.00
+NB,F1,2019-2023,CAN,3,-0.8609,0.362,1.2229,142.04,increased,decreased,mixed,above,42/123,3/4,USA -230.87 / AUS +200.57 / GBR +348.94
+NB,F1,2019-2023,DEU,3,2.0517,-1.5154,-3.5671,-173.86,decreased,decreased,mixed,below,115/123,4/4,FRA -117.01 / GBR +348.94 / ITA -181.49
+NB,F1,2019-2023,POL,3,0.9902,-0.6862,-1.6764,-169.3,decreased,increased,positive,above,95/123,1/4,DEU -173.86 / CZE -183.92 / HUN -208.10
+NB,F1,2019-2023,SGP,3,0.8011,-1.1618,-1.9629,-245.03,decreased,increased,positive,above,111/123,2/4,KOR -159.19 / JPN -186.89 / DEU -173.86
+NB,F1,2019-2023,ARE,2,-2.0911,2.1896,4.2807,204.71,increased,increased,positive,above,3/123,1/3,SAU -243.78 / KWT +971.94
+NB,F1,2019-2023,GBR,3,0.5626,2.5256,1.963,348.94,increased,increased,positive,above,1/123,1/4,DEU -173.86 / FRA -117.01 / ITA -181.49
+NB,F1,2019-2023,VNM,2,0.8189,-0.5402,-1.3591,-165.97,decreased,increased,positive,above,91/123,1/3,SGP -245.03 / MYS -172.83
+OC,L0,2019-2022,CAN,3,-0.8492,-0.6406,0.2086,24.57,increased,decreased,mixed,below,87/121,3/4,USA -7.00 / AUS -6.15 / GBR +194.41
+OC,L0,2019-2022,DEU,3,1.9801,1.5864,-0.3937,-19.88,decreased,increased,mixed,below,7/121,1/4,FRA -42.23 / GBR +194.41 / ITA -21.55
+OC,L0,2019-2022,POL,3,0.947,0.6194,-0.3276,-34.6,decreased,decreased,mixed,below,35/121,4/4,DEU -19.88 / CZE -11.79 / HUN -3.82
+OC,L0,2019-2022,SGP,3,0.7607,1.5116,0.7509,98.71,increased,increased,positive,above,9/121,3/4,KOR -34.39 / JPN +3.32 / DEU -19.88
+OC,L0,2019-2022,ARE,1,-2.07,-1.9835,0.0866,4.18,increased,increased,positive,above,118/121,1/2,KWT -940.36
+OC,L0,2019-2022,GBR,3,0.5067,1.4916,0.985,194.41,increased,increased,mixed,above,11/121,2/4,DEU -19.88 / FRA -42.23 / ITA -21.55
+OC,L0,2019-2022,VNM,2,0.7378,0.5053,-0.2325,-31.52,decreased,similar,mixed,below,39/121,3/3,SGP +98.71 / MYS -10.30
+OC,L0,2019-2023,CAN,3,-0.8492,-0.3714,0.4778,56.26,increased,increased,positive,above,79/123,2/4,USA +37.59 / AUS -4.44 / GBR -614.60
+OC,L0,2019-2023,DEU,3,1.9801,1.4988,-0.4814,-24.31,decreased,increased,positive,above,9/123,1/4,FRA -83.51 / GBR -614.60 / ITA -18.26
+OC,L0,2019-2023,POL,3,0.947,0.6325,-0.3145,-33.21,decreased,decreased,mixed,below,31/123,4/4,DEU -24.31 / CZE -13.95 / HUN +19.13
+OC,L0,2019-2023,SGP,3,0.7607,1.0917,0.331,43.5,increased,similar,mixed,above,15/123,3/4,KOR -36.94 / JPN -11.94 / DEU -24.31
+OC,L0,2019-2023,ARE,2,-2.07,-2.2192,-0.1491,-7.2,decreased,decreased,mixed,above,121/123,3/3,SAU +55.87 / KWT -792.41
+OC,L0,2019-2023,GBR,3,0.5067,-2.6072,-3.1139,-614.6,decreased,decreased,mixed,below,123/123,4/4,DEU -24.31 / FRA -83.51 / ITA -18.26
+OC,L0,2019-2023,VNM,2,0.7378,0.4572,-0.2806,-38.03,decreased,similar,mixed,below,38/123,3/3,SGP +43.50 / MYS -31.95
+OC,F1,2019-2022,CAN,3,-0.8574,-0.6517,0.2057,23.99,increased,decreased,mixed,below,90/121,3/4,USA -13.79 / AUS -7.64 / GBR +171.72
+OC,F1,2019-2022,DEU,3,2.0432,1.5784,-0.4648,-22.75,decreased,increased,mixed,below,8/121,1/4,FRA -44.77 / GBR +171.72 / ITA -23.96
+OC,F1,2019-2022,POL,3,0.9861,0.6072,-0.3789,-38.42,decreased,decreased,mixed,below,35/121,4/4,DEU -22.75 / CZE -15.08 / HUN -6.65
+OC,F1,2019-2022,SGP,3,0.7978,1.2514,0.4536,56.87,increased,similar,mixed,above,17/121,3/4,KOR -27.25 / JPN +6.92 / DEU -22.75
+OC,F1,2019-2022,ARE,1,-2.0824,-2.0142,0.0682,3.28,increased,increased,positive,above,118/121,1/2,KWT -902.29
+OC,F1,2019-2022,GBR,3,0.5602,1.5223,0.9621,171.72,increased,increased,mixed,above,9/121,2/4,DEU -22.75 / FRA -44.77 / ITA -23.96
+OC,F1,2019-2022,VNM,2,0.8155,0.4808,-0.3347,-41.04,decreased,similar,mixed,below,39/121,3/3,SGP +56.87 / MYS -18.00
+OC,F1,2019-2023,CAN,3,-0.8574,-0.3605,0.4969,57.95,increased,increased,positive,above,82/123,2/4,USA +30.88 / AUS -0.57 / GBR -548.97
+OC,F1,2019-2023,DEU,3,2.0432,1.5093,-0.5339,-26.13,decreased,increased,positive,above,9/123,1/4,FRA -82.99 / GBR -548.97 / ITA -18.50
+OC,F1,2019-2023,POL,3,0.9861,0.6834,-0.3027,-30.7,decreased,decreased,mixed,below,29/123,4/4,DEU -26.13 / CZE -16.07 / HUN +8.11
+OC,F1,2019-2023,SGP,3,0.7978,1.157,0.3593,45.04,increased,similar,mixed,above,13/123,3/4,KOR -40.81 / JPN -13.11 / DEU -26.13
+OC,F1,2019-2023,ARE,2,-2.0824,-2.1807,-0.0983,-4.72,decreased,decreased,mixed,above,121/123,3/3,SAU +43.79 / KWT -772.00
+OC,F1,2019-2023,GBR,3,0.5602,-2.5153,-3.0756,-548.97,decreased,decreased,mixed,below,123/123,4/4,DEU -26.13 / FRA -82.99 / ITA -18.50
+OC,F1,2019-2023,VNM,2,0.8155,0.538,-0.2775,-34.02,decreased,similar,mixed,below,33/123,3/3,SGP +45.04 / MYS -27.16
+OR,L0,2019-2022,CAN,3,-0.79,-0.4851,0.3049,38.59,increased,decreased,mixed,above,80/120,3/4,USA -24.13 / AUS -14.40 / GBR +172.63
+OR,L0,2019-2022,DEU,3,2.18,1.6359,-0.544,-24.96,decreased,increased,mixed,below,8/120,1/4,FRA -52.99 / GBR +172.63 / ITA -24.92
+OR,L0,2019-2022,POL,3,0.6095,0.3668,-0.2428,-39.83,decreased,decreased,mixed,above,41/120,4/4,DEU -24.96 / CZE -20.60 / HUN +1.54
+OR,L0,2019-2022,SGP,3,0.8887,1.6336,0.7449,83.82,increased,similar,mixed,above,9/120,4/4,KOR +29.45 / JPN -3.59 / DEU -24.96
+OR,L0,2019-2022,ARE,1,-1.9166,-1.8494,0.0672,3.51,increased,increased,positive,above,117/120,1/2,KWT -506.27
+OR,L0,2019-2022,GBR,3,0.5441,1.4834,0.9393,172.63,increased,increased,mixed,above,13/120,2/4,DEU -24.96 / FRA -52.99 / ITA -24.92
+OR,L0,2019-2022,VNM,2,0.6908,0.4755,-0.2153,-31.17,decreased,similar,mixed,below,37/120,3/3,SGP +83.82 / MYS -20.89
+OR,L0,2019-2023,CAN,3,-0.79,-0.158,0.632,80.0,increased,increased,positive,above,66/122,2/4,USA +15.82 / AUS -20.94 / GBR -598.13
+OR,L0,2019-2023,DEU,3,2.18,1.4649,-0.7151,-32.8,decreased,increased,positive,above,9/122,1/4,FRA -44.25 / GBR -598.13 / ITA -14.73
+OR,L0,2019-2023,POL,3,0.6095,0.6509,0.0414,6.79,increased,decreased,mixed,above,31/122,4/4,DEU -32.80 / CZE -22.73 / HUN +15.75
+OR,L0,2019-2023,SGP,3,0.8887,1.1403,0.2517,28.32,increased,similar,mixed,above,15/122,4/4,KOR -3.55 / JPN -17.37 / DEU -32.80
+OR,L0,2019-2023,ARE,2,-1.9166,-2.3489,-0.4324,-22.56,decreased,decreased,mixed,above,120/122,3/3,SAU +8.04 / KWT -497.50
+OR,L0,2019-2023,GBR,3,0.5441,-2.7104,-3.2546,-598.13,decreased,decreased,mixed,below,121/122,4/4,DEU -32.80 / FRA -44.25 / ITA -14.73
+OR,L0,2019-2023,VNM,2,0.6908,0.4994,-0.1913,-27.7,decreased,similar,mixed,below,40/122,3/3,SGP +28.32 / MYS -37.43
+OR,F1,2019-2022,CAN,3,-0.7608,-0.4937,0.2671,35.11,increased,decreased,mixed,above,81/120,3/4,USA -35.24 / AUS -17.82 / GBR +146.28
+OR,F1,2019-2022,DEU,3,2.1844,1.5995,-0.5848,-26.77,decreased,increased,mixed,below,8/120,1/4,FRA -52.34 / GBR +146.28 / ITA -15.32
+OR,F1,2019-2022,POL,3,0.978,0.5942,-0.3838,-39.24,decreased,decreased,mixed,below,35/120,4/4,DEU -26.77 / CZE -22.01 / HUN +3.99
+OR,F1,2019-2022,SGP,3,0.9218,1.5672,0.6454,70.02,increased,similar,mixed,above,10/120,4/4,KOR +57.13 / JPN -0.72 / DEU -26.77
+OR,F1,2019-2022,ARE,1,-1.9687,-1.8703,0.0984,5.0,increased,increased,positive,above,117/120,1/2,KWT -511.53
+OR,F1,2019-2022,GBR,3,0.6121,1.5075,0.8954,146.28,increased,increased,mixed,above,13/120,2/4,DEU -26.77 / FRA -52.34 / ITA -15.32
+OR,F1,2019-2022,VNM,2,0.6747,0.4325,-0.2422,-35.9,decreased,decreased,mixed,below,40/120,3/3,SGP +70.02 / MYS -24.34
+OR,F1,2019-2023,CAN,3,-0.7608,-0.157,0.6038,79.37,increased,increased,positive,above,69/122,2/4,USA +0.10 / AUS -14.96 / GBR -490.74
+OR,F1,2019-2023,DEU,3,2.1844,1.4563,-0.7281,-33.33,decreased,increased,positive,above,10/122,1/4,FRA -42.11 / GBR -490.74 / ITA -12.26
+OR,F1,2019-2023,POL,3,0.978,0.6952,-0.2828,-28.92,decreased,decreased,mixed,above,31/122,4/4,DEU -33.33 / CZE -22.68 / HUN +14.21
+OR,F1,2019-2023,SGP,3,0.9218,1.1093,0.1875,20.34,increased,similar,mixed,above,15/122,4/4,KOR +12.96 / JPN -18.05 / DEU -33.33
+OR,F1,2019-2023,ARE,2,-1.9687,-2.2737,-0.305,-15.49,decreased,decreased,mixed,above,120/122,3/3,SAU -5.14 / KWT -549.10
+OR,F1,2019-2023,GBR,3,0.6121,-2.3918,-3.0039,-490.74,decreased,decreased,mixed,below,121/122,4/4,DEU -33.33 / FRA -42.11 / ITA -12.26
+OR,F1,2019-2023,VNM,2,0.6747,0.5655,-0.1093,-16.19,decreased,similar,mixed,below,38/122,2/3,SGP +20.34 / MYS -33.64
