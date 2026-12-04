@@ -1,6 +1,6 @@
 # Project 3, §4: in-sample horse race of complexity measures
 
-Maitree Mody, 2026-11-24. Spec: `willbetts/project3/SPEC.md`. Task: `willbetts/project3-paper-plan.md` §3.
+Maitree Mody, 2026-11-24. Spec: `project3-horse-race/SPEC.md`. Task: `project3-horse-race/PLAN.md` §3.
 
 **Question.** Using the Project 1 growth regression, which complexity measure explains 10-year growth best
 once income and resources are held fixed? And does ECI add anything beyond plain diversity?
@@ -100,11 +100,11 @@ Whether ECI improves *out-of-time* forecasts is §5 (Julia's master table under 
 associations, not causal effects (Project 4).
 
 ## Files and how to run
-- `in_sample_horse_race.py`: the whole analysis. Reads only committed repo files.
+- `maitreemody/project3/in_sample_horse_race.py`: the whole analysis. Writes the two CSVs below into this folder. Reads only committed repo files.
 - `in_sample_table.csv`: one row per design × model, with columns coef, se, p, r2, adj_r2, baseline_r2,
   delta_r2, delta_adj_r2, n, countries, and for the joint model div_coef/div_p/delta_r2_vs_diversity. Rank
   stability (mean and min year-to-year Spearman) comes from Julia's `stability.csv`.
-- `robustness_checks.py`: the extra checks above (single decades, outliers, dropped countries, data match).
+- `maitreemody/project3/robustness_checks.py`: the extra checks above (single decades, outliers, dropped countries, data match).
 - `sample_coverage.csv`: N per design and start year, before and after complete cases.
 
 ```

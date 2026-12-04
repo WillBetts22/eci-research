@@ -25,7 +25,7 @@ import pandas as pd
 import statsmodels.formula.api as smf
 
 ROOT = Path(__file__).resolve().parents[2]
-OUT = Path(__file__).resolve().parent
+OUT = ROOT / 'project3-horse-race/maitree'  # section packet (PLAN.md §3)
 
 MEASURES = ['diversity', 'entropy', 'hhi', 'eci_hs4', 'eci_hs2', 'eci_groups18_goods',
             'eci_groups17_goods', 'eci_hs4_matched17', 'eci_continuous', 'log_fitness200',
