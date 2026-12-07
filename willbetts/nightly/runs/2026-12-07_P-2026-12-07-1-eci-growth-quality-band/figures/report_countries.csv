@@ -1,0 +1,19 @@
+rule,window,robust of 7 (all 18),robust of 7 (12-06 4-cond),changes NB->C-NF,changes B-F->C-NF,C-NF words
+R0,2019-2022,1,5,7,4,CAN:sim DEU:inc POL:sim SGP:inc ARE:dec GBR:sim VNM:sim
+R0,2019-2023,3,5,6,2,CAN:inc DEU:inc POL:sim SGP:inc ARE:dec GBR:dec VNM:sim
+R1,2019-2022,1,5,6,4,CAN:sim DEU:inc POL:sim SGP:inc ARE:dec GBR:sim VNM:sim
+R1,2019-2023,3,5,6,2,CAN:inc DEU:inc POL:sim SGP:inc ARE:dec GBR:dec VNM:sim
+R2,2019-2022,2,6,4,1,CAN:sim DEU:inc POL:dec SGP:sim ARE:sim GBR:sim VNM:dec
+R2,2019-2023,4,7,5,2,CAN:sim DEU:inc POL:dec SGP:sim ARE:sim GBR:dec VNM:sim
+R3@0.25,2019-2022,2,6,6,3,CAN:sim DEU:inc POL:dec SGP:sim ARE:dec GBR:sim VNM:dec
+R3@0.25,2019-2023,3,6,7,2,CAN:sim DEU:inc POL:dec SGP:sim ARE:dec GBR:dec VNM:sim
+R3@0.1,2019-2022,3,4,5,3,CAN:dec DEU:inc POL:dec SGP:inc ARE:dec GBR:dec VNM:dec
+R3@0.1,2019-2023,5,7,7,2,CAN:sim DEU:inc POL:dec SGP:sim ARE:dec GBR:dec VNM:dec
+R3@0.5,2019-2022,0,6,5,3,CAN:sim DEU:inc POL:dec SGP:sim ARE:dec GBR:sim VNM:sim
+R3@0.5,2019-2023,5,6,5,1,CAN:sim DEU:inc POL:dec SGP:sim ARE:dec GBR:dec VNM:sim
+R4@0.1,2019-2022,0,1,3,3,CAN:inc DEU:dec POL:sim SGP:inc ARE:dec GBR:inc VNM:sim
+R4@0.1,2019-2023,2,4,3,1,CAN:inc DEU:inc POL:dec SGP:inc ARE:inc GBR:dec VNM:inc
+R4@0.25,2019-2022,0,4,6,4,CAN:sim DEU:sim POL:sim SGP:inc ARE:dec GBR:sim VNM:sim
+R4@0.25,2019-2023,0,5,5,3,CAN:inc DEU:sim POL:sim SGP:inc ARE:inc GBR:dec VNM:sim
+R5,2019-2022,3,5,5,2,CAN:dec DEU:inc POL:dec SGP:inc ARE:dec GBR:dec VNM:dec
+R5,2019-2023,6,7,6,1,CAN:inc DEU:inc POL:dec SGP:inc ARE:dec GBR:dec VNM:dec
