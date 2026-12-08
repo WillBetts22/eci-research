@@ -1,0 +1,6 @@
+year,greedy sample n,mcc col1 eig rank,NB sign vs O4 (greedy sample),"corr(NB ECI, diversity)","corr(NB PCI, ref PCI)",ECI-section sample n,NB sign vs O4 (ECI-section sample)
+2019,161,2,ok,0.343,1.0,121,ok
+2020,155,2,FLIPPED,-0.238,1.0,121,ok
+2021,137,2,FLIPPED,-0.33,1.0,106,FLIPPED
+2022,142,2,FLIPPED,-0.266,1.0,121,FLIPPED
+2023,155,2,ok,0.357,1.0,123,FLIPPED
