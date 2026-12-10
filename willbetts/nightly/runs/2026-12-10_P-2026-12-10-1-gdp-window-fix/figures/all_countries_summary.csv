@@ -1,0 +1,3 @@
+window,countries with a rate under L and W,GDP word differs L vs W,GDP word differs L vs W1,GDP word differs L vs WC,contrast filter >0.3 flips (L vs W),contrast filter <0.15 flips (L vs W),share passing >0.3: L,share passing >0.3: W,share passing <0.15: L,share passing <0.15: W,median rate L,median rate W
+2019-2022,202,82,66,75,18,18,0.955,0.876,0.045,0.114,6.75,3.31
+2019-2023,202,38,31,45,8,8,0.955,0.926,0.045,0.064,6.75,4.62
