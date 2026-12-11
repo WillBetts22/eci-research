@@ -1,0 +1,9 @@
+arm,reference,model,status,mse_reduction,ci_low,ci_high,gain_pct_vs_reference,cw_p
+A,diversity,eci_hs4,SPEC,0.0098,-0.2702,0.3126,0.1898,
+A,diversity,eci_hs4 + diversity,SPEC,0.0249,-0.2459,0.3189,0.4837,0.098
+A,log_diversity,eci_hs4,post-hoc,-0.2041,-0.4764,0.0609,-4.1413,
+A,log_diversity,eci_hs4 + log_diversity,post-hoc,-0.0726,-0.2584,0.119,-1.4729,0.3528
+B,diversity,eci_hs4,SPEC,-0.0213,-0.3034,0.2869,-0.412,
+B,diversity,eci_hs4 + diversity,SPEC,-0.0169,-0.2785,0.2726,-0.3262,0.1499
+B,log_diversity,eci_hs4,post-hoc,-0.19,-0.4827,0.092,-3.7983,
+B,log_diversity,eci_hs4 + log_diversity,post-hoc,-0.0939,-0.2798,0.0997,-1.8772,0.4073

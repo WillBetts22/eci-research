@@ -1,0 +1,11 @@
+arm,measure,n_test,countries,origins,mse_gain_pct,origins_won,cw_stat,cw_p,cw_p_percentile
+A,log_diversity,1300,140,10,5.5086,10,0.4939,0.0145,0.0035
+A,eci_hs4 + log_diversity,1300,140,10,4.1169,9,0.5022,0.0205,0.0065
+A,fitness_rank_z (converged ranks),1300,140,10,0.69,7,0.1548,0.1169,0.1105
+A,diversity_rank_z,1300,140,10,-0.8112,4,0.0721,0.2639,0.278
+A,eci_rank_z,1300,140,10,1.1374,7,0.2753,0.076,0.056
+B,log_diversity,1300,140,10,2.5178,8,0.3063,0.0595,0.043
+B,eci_hs4 + log_diversity,1300,140,10,0.6879,7,0.2883,0.1029,0.0855
+B,fitness_rank_z (converged ranks),1300,140,10,-2.3175,4,-0.0078,0.5112,0.5375
+B,diversity_rank_z,1300,140,10,-3.7412,2,-0.0883,0.7761,0.7755
+B,eci_rank_z,1300,140,10,-1.5564,3,0.1099,0.2359,0.2465

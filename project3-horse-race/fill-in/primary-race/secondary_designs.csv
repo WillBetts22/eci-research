@@ -1,0 +1,53 @@
+design,arm,measure,n_test,mse_gain_pct
+primary_1998_2008,A,diversity,129,2.9252
+primary_1998_2008,A,entropy,129,2.1647
+primary_1998_2008,A,hhi,129,3.2832
+primary_1998_2008,A,eci_hs4,129,4.5493
+primary_1998_2008,A,eci_hs2,129,3.6782
+primary_1998_2008,A,eci_groups18_goods,129,-0.6297
+primary_1998_2008,A,eci_groups17_goods,129,0.7512
+primary_1998_2008,A,eci_hs4_matched17,129,4.2865
+primary_1998_2008,A,eci_continuous,129,-5.1945
+primary_1998_2008,A,log_fitness200,129,-12.2097
+primary_1998_2008,A,log_fitness500,129,-12.9012
+primary_1998_2008,A,eci_harvard,129,2.5814
+primary_1998_2008,A,eci_hs4 + diversity,129,4.7836
+julia_3_origins,A,diversity,382,2.8937
+julia_3_origins,A,entropy,382,6.5889
+julia_3_origins,A,hhi,382,2.5419
+julia_3_origins,A,eci_hs4,382,4.2423
+julia_3_origins,A,eci_hs2,382,1.9934
+julia_3_origins,A,eci_groups18_goods,382,2.0543
+julia_3_origins,A,eci_groups17_goods,382,1.2969
+julia_3_origins,A,eci_hs4_matched17,382,4.5842
+julia_3_origins,A,eci_continuous,382,4.2067
+julia_3_origins,A,log_fitness200,382,-2.0875
+julia_3_origins,A,log_fitness500,382,-2.4892
+julia_3_origins,A,eci_harvard,382,9.7446
+julia_3_origins,A,eci_hs4 + diversity,382,4.7266
+primary_1998_2008,B,diversity,129,0.6869
+primary_1998_2008,B,entropy,129,6.3542
+primary_1998_2008,B,hhi,129,8.4565
+primary_1998_2008,B,eci_hs4,129,3.4339
+primary_1998_2008,B,eci_hs2,129,0.0079
+primary_1998_2008,B,eci_groups18_goods,129,1.2402
+primary_1998_2008,B,eci_groups17_goods,129,0.8926
+primary_1998_2008,B,eci_hs4_matched17,129,5.8891
+primary_1998_2008,B,eci_continuous,129,11.1111
+primary_1998_2008,B,log_fitness200,129,-21.6434
+primary_1998_2008,B,log_fitness500,129,-24.1176
+primary_1998_2008,B,eci_harvard,129,7.6153
+primary_1998_2008,B,eci_hs4 + diversity,129,3.5051
+julia_3_origins,B,diversity,382,0.1518
+julia_3_origins,B,entropy,382,0.9278
+julia_3_origins,B,hhi,382,-0.6994
+julia_3_origins,B,eci_hs4,382,0.8046
+julia_3_origins,B,eci_hs2,382,-0.9316
+julia_3_origins,B,eci_groups18_goods,382,-0.2468
+julia_3_origins,B,eci_groups17_goods,382,-1.5094
+julia_3_origins,B,eci_hs4_matched17,382,1.5235
+julia_3_origins,B,eci_continuous,382,1.7068
+julia_3_origins,B,log_fitness200,382,-3.0661
+julia_3_origins,B,log_fitness500,382,-3.5244
+julia_3_origins,B,eci_harvard,382,7.247
+julia_3_origins,B,eci_hs4 + diversity,382,0.9997

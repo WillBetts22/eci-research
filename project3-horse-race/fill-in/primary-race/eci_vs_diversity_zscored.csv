@@ -1,0 +1,5 @@
+arm,reference,model,mse_reduction,ci_low,ci_high
+A,diversity,eci_hs4,0.1623,-0.1245,0.484
+A,log_diversity,eci_hs4,0.1422,-0.1141,0.4316
+B,diversity,eci_hs4,0.1313,-0.1579,0.4581
+B,log_diversity,eci_hs4,0.2009,-0.0779,0.4995

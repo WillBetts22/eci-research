@@ -1,0 +1,10 @@
+arm,check,value,detail
+A,"leave-one-country-out gain, min",-0.3298,GNQ
+A,"leave-one-country-out gain, max",2.4537,LBR
+A,gain without the 5 most influential countries,-1.064,GNQ SDN CHN LBR JPN
+B,"leave-one-country-out gain, min",-3.3638,GNQ
+B,"leave-one-country-out gain, max",-0.508,LBR
+B,gain without the 5 most influential countries,-3.6219,GNQ CHN LBR JPN GRC
+A,SPEC section 2 sample (no resource-share requirement): gain,1.5955,N=1300
+A,same: unadjusted Clark-West p,0.0525,
+A,same: MSE reduction vs diversity,0.0098,"95% CI [-0.270, 0.313]"
