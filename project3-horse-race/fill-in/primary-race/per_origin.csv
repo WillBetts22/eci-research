@@ -1,0 +1,361 @@
+arm,measure,origin,n_train,n_test,gain_pct
+A,diversity,2005,97,118,1.039
+A,diversity,2006,192,121,1.1423
+A,diversity,2007,291,128,0.2334
+A,diversity,2008,386,129,0.2524
+A,diversity,2009,481,131,-0.4565
+A,diversity,2010,584,131,0.5458
+A,diversity,2011,685,134,-0.7286
+A,diversity,2012,790,136,-0.0919
+A,diversity,2013,898,137,4.2394
+A,diversity,2014,1014,135,5.9978
+A,entropy,2005,97,118,4.6571
+A,entropy,2006,192,121,4.0267
+A,entropy,2007,291,128,1.2119
+A,entropy,2008,386,129,1.2555
+A,entropy,2009,481,131,0.3815
+A,entropy,2010,584,131,1.5081
+A,entropy,2011,685,134,-2.3705
+A,entropy,2012,790,136,-4.2928
+A,entropy,2013,898,137,8.4641
+A,entropy,2014,1014,135,11.6215
+A,hhi,2005,97,118,1.2164
+A,hhi,2006,192,121,0.5272
+A,hhi,2007,291,128,0.4921
+A,hhi,2008,386,129,1.0692
+A,hhi,2009,481,131,1.5602
+A,hhi,2010,584,131,0.7061
+A,hhi,2011,685,134,-2.5341
+A,hhi,2012,790,136,-5.5231
+A,hhi,2013,898,137,4.1701
+A,hhi,2014,1014,135,4.4711
+A,eci_hs4,2005,97,118,3.5127
+A,eci_hs4,2006,192,121,3.3241
+A,eci_hs4,2007,291,128,3.145
+A,eci_hs4,2008,386,129,4.1922
+A,eci_hs4,2009,481,131,1.6226
+A,eci_hs4,2010,584,131,-1.109
+A,eci_hs4,2011,685,134,-2.4364
+A,eci_hs4,2012,790,136,-1.0435
+A,eci_hs4,2013,898,137,1.6246
+A,eci_hs4,2014,1014,135,4.7741
+A,eci_hs2,2005,97,118,0.5696
+A,eci_hs2,2006,192,121,3.0225
+A,eci_hs2,2007,291,128,1.9713
+A,eci_hs2,2008,386,129,4.4674
+A,eci_hs2,2009,481,131,2.5114
+A,eci_hs2,2010,584,131,0.8641
+A,eci_hs2,2011,685,134,-5.1398
+A,eci_hs2,2012,790,136,-3.0617
+A,eci_hs2,2013,898,137,-1.3666
+A,eci_hs2,2014,1014,135,1.2393
+A,eci_groups18_goods,2005,97,118,0.3856
+A,eci_groups18_goods,2006,192,121,1.198
+A,eci_groups18_goods,2007,291,128,2.6084
+A,eci_groups18_goods,2008,386,129,3.0506
+A,eci_groups18_goods,2009,481,131,2.9861
+A,eci_groups18_goods,2010,584,131,1.8254
+A,eci_groups18_goods,2011,685,134,-0.4549
+A,eci_groups18_goods,2012,790,136,-0.3801
+A,eci_groups18_goods,2013,898,137,1.5052
+A,eci_groups18_goods,2014,1014,135,2.4967
+A,eci_groups17_goods,2005,97,118,-2.0608
+A,eci_groups17_goods,2006,192,121,0.9415
+A,eci_groups17_goods,2007,291,128,2.2224
+A,eci_groups17_goods,2008,386,129,2.3372
+A,eci_groups17_goods,2009,481,131,2.597
+A,eci_groups17_goods,2010,584,131,1.6198
+A,eci_groups17_goods,2011,685,134,0.2088
+A,eci_groups17_goods,2012,790,136,-0.1454
+A,eci_groups17_goods,2013,898,137,2.2929
+A,eci_groups17_goods,2014,1014,135,2.859
+A,eci_hs4_matched17,2005,97,118,3.5416
+A,eci_hs4_matched17,2006,192,121,2.8334
+A,eci_hs4_matched17,2007,291,128,3.7735
+A,eci_hs4_matched17,2008,386,129,4.1143
+A,eci_hs4_matched17,2009,481,131,2.0618
+A,eci_hs4_matched17,2010,584,131,0.1168
+A,eci_hs4_matched17,2011,685,134,-0.2316
+A,eci_hs4_matched17,2012,790,136,-0.3013
+A,eci_hs4_matched17,2013,898,137,2.2103
+A,eci_hs4_matched17,2014,1014,135,5.6218
+A,eci_continuous,2005,97,118,6.5752
+A,eci_continuous,2006,192,121,2.4765
+A,eci_continuous,2007,291,128,-2.2434
+A,eci_continuous,2008,386,129,-6.0256
+A,eci_continuous,2009,481,131,-9.3595
+A,eci_continuous,2010,584,131,-6.308
+A,eci_continuous,2011,685,134,-9.7059
+A,eci_continuous,2012,790,136,-2.699
+A,eci_continuous,2013,898,137,2.7634
+A,eci_continuous,2014,1014,135,9.7241
+A,log_fitness200,2005,97,118,-5.7145
+A,log_fitness200,2006,192,121,-0.791
+A,log_fitness200,2007,291,128,-0.5974
+A,log_fitness200,2008,386,129,-2.1706
+A,log_fitness200,2009,481,131,-0.4087
+A,log_fitness200,2010,584,131,0.0017
+A,log_fitness200,2011,685,134,-0.0518
+A,log_fitness200,2012,790,136,-0.0077
+A,log_fitness200,2013,898,137,0.0878
+A,log_fitness200,2014,1014,135,0.4409
+A,log_fitness500,2005,97,118,-5.8607
+A,log_fitness500,2006,192,121,-0.8111
+A,log_fitness500,2007,291,128,-0.5634
+A,log_fitness500,2008,386,129,-2.2192
+A,log_fitness500,2009,481,131,-0.337
+A,log_fitness500,2010,584,131,0.0393
+A,log_fitness500,2011,685,134,-0.1511
+A,log_fitness500,2012,790,136,-0.3764
+A,log_fitness500,2013,898,137,-0.256
+A,log_fitness500,2014,1014,135,-0.3807
+A,eci_harvard,2005,97,118,3.298
+A,eci_harvard,2006,192,121,3.4911
+A,eci_harvard,2007,291,128,0.7421
+A,eci_harvard,2008,386,129,1.4068
+A,eci_harvard,2009,481,131,-9.1696
+A,eci_harvard,2010,584,131,3.8082
+A,eci_harvard,2011,685,134,-0.7836
+A,eci_harvard,2012,790,136,8.3712
+A,eci_harvard,2013,898,137,14.8811
+A,eci_harvard,2014,1014,135,19.9464
+A,eci_hs4 + diversity,2005,97,118,3.5103
+A,eci_hs4 + diversity,2006,192,121,2.7291
+A,eci_hs4 + diversity,2007,291,128,3.1597
+A,eci_hs4 + diversity,2008,386,129,4.2205
+A,eci_hs4 + diversity,2009,481,131,1.6222
+A,eci_hs4 + diversity,2010,584,131,-0.9074
+A,eci_hs4 + diversity,2011,685,134,-2.31
+A,eci_hs4 + diversity,2012,790,136,-0.8112
+A,eci_hs4 + diversity,2013,898,137,2.7134
+A,eci_hs4 + diversity,2014,1014,135,5.9077
+A,log_diversity,2005,97,118,2.9378
+A,log_diversity,2006,192,121,3.5219
+A,log_diversity,2007,291,128,1.3381
+A,log_diversity,2008,386,129,2.853
+A,log_diversity,2009,481,131,3.3396
+A,log_diversity,2010,584,131,2.8819
+A,log_diversity,2011,685,134,0.0645
+A,log_diversity,2012,790,136,3.8574
+A,log_diversity,2013,898,137,12.8477
+A,log_diversity,2014,1014,135,16.2499
+A,eci_hs4 + log_diversity,2005,97,118,3.7214
+A,eci_hs4 + log_diversity,2006,192,121,3.469
+A,eci_hs4 + log_diversity,2007,291,128,3.1257
+A,eci_hs4 + log_diversity,2008,386,129,4.4036
+A,eci_hs4 + log_diversity,2009,481,131,2.5023
+A,eci_hs4 + log_diversity,2010,584,131,0.5521
+A,eci_hs4 + log_diversity,2011,685,134,-1.7982
+A,eci_hs4 + log_diversity,2012,790,136,1.3378
+A,eci_hs4 + log_diversity,2013,898,137,8.6992
+A,eci_hs4 + log_diversity,2014,1014,135,12.9855
+A,fitness_rank_z (converged ranks),2005,97,118,2.6775
+A,fitness_rank_z (converged ranks),2006,192,121,3.5437
+A,fitness_rank_z (converged ranks),2007,291,128,1.3961
+A,fitness_rank_z (converged ranks),2008,386,129,2.0302
+A,fitness_rank_z (converged ranks),2009,481,131,1.833
+A,fitness_rank_z (converged ranks),2010,584,131,-0.9458
+A,fitness_rank_z (converged ranks),2011,685,134,-4.9157
+A,fitness_rank_z (converged ranks),2012,790,136,-2.5663
+A,fitness_rank_z (converged ranks),2013,898,137,0.8599
+A,fitness_rank_z (converged ranks),2014,1014,135,4.5142
+A,diversity_rank_z,2005,97,118,1.6881
+A,diversity_rank_z,2006,192,121,1.2214
+A,diversity_rank_z,2007,291,128,-1.2327
+A,diversity_rank_z,2008,386,129,-1.3664
+A,diversity_rank_z,2009,481,131,-0.7225
+A,diversity_rank_z,2010,584,131,-2.7543
+A,diversity_rank_z,2011,685,134,-5.5024
+A,diversity_rank_z,2012,790,136,-3.5585
+A,diversity_rank_z,2013,898,137,0.4357
+A,diversity_rank_z,2014,1014,135,3.9942
+A,eci_rank_z,2005,97,118,3.4467
+A,eci_rank_z,2006,192,121,1.8834
+A,eci_rank_z,2007,291,128,2.0973
+A,eci_rank_z,2008,386,129,4.0893
+A,eci_rank_z,2009,481,131,1.3062
+A,eci_rank_z,2010,584,131,-1.8526
+A,eci_rank_z,2011,685,134,-2.3017
+A,eci_rank_z,2012,790,136,-2.2596
+A,eci_rank_z,2013,898,137,1.6931
+A,eci_rank_z,2014,1014,135,4.7354
+B,diversity,2005,97,118,0.576
+B,diversity,2006,192,121,0.2821
+B,diversity,2007,291,128,-0.5417
+B,diversity,2008,386,129,-1.533
+B,diversity,2009,481,131,-2.3673
+B,diversity,2010,584,131,-1.5643
+B,diversity,2011,685,134,-2.3588
+B,diversity,2012,790,136,-1.3754
+B,diversity,2013,898,137,0.0148
+B,diversity,2014,1014,135,1.0955
+B,entropy,2005,97,118,4.5367
+B,entropy,2006,192,121,2.5133
+B,entropy,2007,291,128,-0.0206
+B,entropy,2008,386,129,-1.4618
+B,entropy,2009,481,131,-4.6992
+B,entropy,2010,584,131,-5.2239
+B,entropy,2011,685,134,-8.5613
+B,entropy,2012,790,136,-9.5252
+B,entropy,2013,898,137,-1.8689
+B,entropy,2014,1014,135,0.002
+B,hhi,2005,97,118,1.5981
+B,hhi,2006,192,121,0.3556
+B,hhi,2007,291,128,0.2446
+B,hhi,2008,386,129,0.5487
+B,hhi,2009,481,131,0.5316
+B,hhi,2010,584,131,-2.2705
+B,hhi,2011,685,134,-5.4979
+B,hhi,2012,790,136,-8.676
+B,hhi,2013,898,137,-2.2605
+B,hhi,2014,1014,135,-3.365
+B,eci_hs4,2005,97,118,3.0253
+B,eci_hs4,2006,192,121,1.3125
+B,eci_hs4,2007,291,128,1.8131
+B,eci_hs4,2008,386,129,1.8024
+B,eci_hs4,2009,481,131,-0.2261
+B,eci_hs4,2010,584,131,-3.8031
+B,eci_hs4,2011,685,134,-4.5219
+B,eci_hs4,2012,790,136,-2.6217
+B,eci_hs4,2013,898,137,-3.7502
+B,eci_hs4,2014,1014,135,-1.6157
+B,eci_hs2,2005,97,118,-0.0456
+B,eci_hs2,2006,192,121,2.4671
+B,eci_hs2,2007,291,128,1.3707
+B,eci_hs2,2008,386,129,2.9853
+B,eci_hs2,2009,481,131,1.2643
+B,eci_hs2,2010,584,131,-0.938
+B,eci_hs2,2011,685,134,-6.6284
+B,eci_hs2,2012,790,136,-4.2422
+B,eci_hs2,2013,898,137,-5.8411
+B,eci_hs2,2014,1014,135,-4.5353
+B,eci_groups18_goods,2005,97,118,-0.1473
+B,eci_groups18_goods,2006,192,121,0.45
+B,eci_groups18_goods,2007,291,128,1.914
+B,eci_groups18_goods,2008,386,129,1.6118
+B,eci_groups18_goods,2009,481,131,2.0043
+B,eci_groups18_goods,2010,584,131,0.1637
+B,eci_groups18_goods,2011,685,134,-1.6661
+B,eci_groups18_goods,2012,790,136,-1.2345
+B,eci_groups18_goods,2013,898,137,-1.6728
+B,eci_groups18_goods,2014,1014,135,-1.7152
+B,eci_groups17_goods,2005,97,118,-3.3844
+B,eci_groups17_goods,2006,192,121,-0.119
+B,eci_groups17_goods,2007,291,128,1.4691
+B,eci_groups17_goods,2008,386,129,0.5202
+B,eci_groups17_goods,2009,481,131,1.2458
+B,eci_groups17_goods,2010,584,131,-0.3511
+B,eci_groups17_goods,2011,685,134,-1.2586
+B,eci_groups17_goods,2012,790,136,-1.1779
+B,eci_groups17_goods,2013,898,137,-1.3889
+B,eci_groups17_goods,2014,1014,135,-1.6193
+B,eci_hs4_matched17,2005,97,118,3.079
+B,eci_hs4_matched17,2006,192,121,0.935
+B,eci_hs4_matched17,2007,291,128,2.6665
+B,eci_hs4_matched17,2008,386,129,2.1113
+B,eci_hs4_matched17,2009,481,131,0.7981
+B,eci_hs4_matched17,2010,584,131,-2.2036
+B,eci_hs4_matched17,2011,685,134,-2.007
+B,eci_hs4_matched17,2012,790,136,-1.6655
+B,eci_hs4_matched17,2013,898,137,-2.5017
+B,eci_hs4_matched17,2014,1014,135,-0.0884
+B,eci_continuous,2005,97,118,9.4455
+B,eci_continuous,2006,192,121,2.0217
+B,eci_continuous,2007,291,128,-1.8629
+B,eci_continuous,2008,386,129,-5.0628
+B,eci_continuous,2009,481,131,-9.9812
+B,eci_continuous,2010,584,131,-9.6646
+B,eci_continuous,2011,685,134,-12.124
+B,eci_continuous,2012,790,136,-4.5209
+B,eci_continuous,2013,898,137,-4.6171
+B,eci_continuous,2014,1014,135,0.955
+B,log_fitness200,2005,97,118,-8.0827
+B,log_fitness200,2006,192,121,-0.8003
+B,log_fitness200,2007,291,128,-0.4614
+B,log_fitness200,2008,386,129,-2.016
+B,log_fitness200,2009,481,131,-0.3751
+B,log_fitness200,2010,584,131,0.0582
+B,log_fitness200,2011,685,134,-0.0489
+B,log_fitness200,2012,790,136,-0.1557
+B,log_fitness200,2013,898,137,-0.104
+B,log_fitness200,2014,1014,135,-0.076
+B,log_fitness500,2005,97,118,-8.6617
+B,log_fitness500,2006,192,121,-0.8637
+B,log_fitness500,2007,291,128,-0.4381
+B,log_fitness500,2008,386,129,-2.1179
+B,log_fitness500,2009,481,131,-0.3351
+B,log_fitness500,2010,584,131,0.0964
+B,log_fitness500,2011,685,134,-0.1142
+B,log_fitness500,2012,790,136,-0.4734
+B,log_fitness500,2013,898,137,-0.3343
+B,log_fitness500,2014,1014,135,-0.7107
+B,eci_harvard,2005,97,118,5.911
+B,eci_harvard,2006,192,121,3.2442
+B,eci_harvard,2007,291,128,0.7087
+B,eci_harvard,2008,386,129,1.393
+B,eci_harvard,2009,481,131,-9.5762
+B,eci_harvard,2010,584,131,1.1585
+B,eci_harvard,2011,685,134,-2.9559
+B,eci_harvard,2012,790,136,7.0907
+B,eci_harvard,2013,898,137,8.6385
+B,eci_harvard,2014,1014,135,12.6419
+B,eci_hs4 + diversity,2005,97,118,3.0127
+B,eci_hs4 + diversity,2006,192,121,0.9794
+B,eci_hs4 + diversity,2007,291,128,1.8534
+B,eci_hs4 + diversity,2008,386,129,1.6866
+B,eci_hs4 + diversity,2009,481,131,-0.4107
+B,eci_hs4 + diversity,2010,584,131,-3.759
+B,eci_hs4 + diversity,2011,685,134,-4.5935
+B,eci_hs4 + diversity,2012,790,136,-2.5623
+B,eci_hs4 + diversity,2013,898,137,-3.194
+B,eci_hs4 + diversity,2014,1014,135,-1.031
+B,log_diversity,2005,97,118,3.4995
+B,log_diversity,2006,192,121,2.6535
+B,log_diversity,2007,291,128,0.5256
+B,log_diversity,2008,386,129,1.4958
+B,log_diversity,2009,481,131,1.6272
+B,log_diversity,2010,584,131,-0.4319
+B,log_diversity,2011,685,134,-2.9681
+B,log_diversity,2012,790,136,1.979
+B,log_diversity,2013,898,137,6.601
+B,log_diversity,2014,1014,135,8.9036
+B,eci_hs4 + log_diversity,2005,97,118,3.8532
+B,eci_hs4 + log_diversity,2006,192,121,1.8989
+B,eci_hs4 + log_diversity,2007,291,128,1.8486
+B,eci_hs4 + log_diversity,2008,386,129,2.2138
+B,eci_hs4 + log_diversity,2009,481,131,0.8785
+B,eci_hs4 + log_diversity,2010,584,131,-2.9895
+B,eci_hs4 + log_diversity,2011,685,134,-4.9762
+B,eci_hs4 + log_diversity,2012,790,136,-0.7653
+B,eci_hs4 + log_diversity,2013,898,137,1.6068
+B,eci_hs4 + log_diversity,2014,1014,135,4.6429
+B,fitness_rank_z (converged ranks),2005,97,118,2.935
+B,fitness_rank_z (converged ranks),2006,192,121,2.8118
+B,fitness_rank_z (converged ranks),2007,291,128,0.5687
+B,fitness_rank_z (converged ranks),2008,386,129,0.4248
+B,fitness_rank_z (converged ranks),2009,481,131,-0.1874
+B,fitness_rank_z (converged ranks),2010,584,131,-4.0289
+B,fitness_rank_z (converged ranks),2011,685,134,-7.7727
+B,fitness_rank_z (converged ranks),2012,790,136,-4.735
+B,fitness_rank_z (converged ranks),2013,898,137,-5.7605
+B,fitness_rank_z (converged ranks),2014,1014,135,-3.1664
+B,diversity_rank_z,2005,97,118,1.6068
+B,diversity_rank_z,2006,192,121,0.2021
+B,diversity_rank_z,2007,291,128,-2.2674
+B,diversity_rank_z,2008,386,129,-3.4841
+B,diversity_rank_z,2009,481,131,-3.1957
+B,diversity_rank_z,2010,584,131,-5.8658
+B,diversity_rank_z,2011,685,134,-8.1336
+B,diversity_rank_z,2012,790,136,-5.5386
+B,diversity_rank_z,2013,898,137,-5.4425
+B,diversity_rank_z,2014,1014,135,-2.6575
+B,eci_rank_z,2005,97,118,2.8576
+B,eci_rank_z,2006,192,121,-0.1357
+B,eci_rank_z,2007,291,128,0.7357
+B,eci_rank_z,2008,386,129,1.7276
+B,eci_rank_z,2009,481,131,-0.4472
+B,eci_rank_z,2010,584,131,-4.5035
+B,eci_rank_z,2011,685,134,-4.249
+B,eci_rank_z,2012,790,136,-3.7581
+B,eci_rank_z,2013,898,137,-3.3526
+B,eci_rank_z,2014,1014,135,-1.4339

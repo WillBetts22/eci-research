@@ -1067,9 +1067,27 @@ maitreemody/outputs/correlations.csv,,other,,,archive,1106
 maitreemody/outputs/country_year_metrics.csv,,other,,,archive,113377
 maitreemody/outputs/regressions_2019.csv,,other,,,archive,749
 maitreemody/outputs/worldbank_gdp_per_capita_2019_2023.csv,,other,,,archive,70614
+maitreemody/project3/in_sample_horse_race.py,,other,,,archive,8353
+maitreemody/project3/robustness_checks.py,,other,,,archive,2331
 presentations/Updated Consolidated ECI Presentation.pptx,6. Results Presentations/Updated Consolidated ECI Presentation.pptx,presentation,,,current,60242538
 presentations/archive/2020_2021 Economic Complexity.pptx,6. Results Presentations/_Older V/2020_2021 Economic Complexity.pptx,presentation,,,archive,30682003
 presentations/archive/2021 Fall - Economic Complexity.pptx,6. Results Presentations/_Older V/2021 Fall - Economic Complexity.pptx,presentation,,,archive,28787057
+project3-horse-race/fill-in/fitness/convergence_log.csv,,other,,,archive,2890
+project3-horse-race/fill-in/fitness/fitness_converged.csv,,other,,,archive,149954
+project3-horse-race/fill-in/fitness/fitness_converged.py,,other,,,archive,6138
+project3-horse-race/fill-in/primary-race/eci_vs_diversity.csv,,other,,,archive,641
+project3-horse-race/fill-in/primary-race/eci_vs_diversity_zscored.csv,,other,,,archive,224
+project3-horse-race/fill-in/primary-race/master_table.csv,,other,,,archive,2289
+project3-horse-race/fill-in/primary-race/output.txt,,other,,,archive,15653
+project3-horse-race/fill-in/primary-race/per_origin.csv,,other,,,archive,13491
+project3-horse-race/fill-in/primary-race/post_freeze_measures.csv,,other,,,archive,730
+project3-horse-race/fill-in/primary-race/primary_race.py,,other,,,archive,14909
+project3-horse-race/fill-in/primary-race/sample_mean_by_year.csv,,other,,,archive,744
+project3-horse-race/fill-in/primary-race/scale_check.csv,,other,,,archive,1496
+project3-horse-race/fill-in/primary-race/secondary_designs.csv,,other,,,archive,2301
+project3-horse-race/fill-in/primary-race/sensitivity.csv,,other,,,archive,547
+project3-horse-race/maitree/in_sample_table.csv,,other,,,archive,12433
+project3-horse-race/maitree/sample_coverage.csv,,other,,,archive,253
 project3-horse-race/will/spec_curve.csv,,other,,,archive,6641
 project3-horse-race/will/spec_curve.png,,other,,,archive,118532
 project3-horse-race/will/spec_curve.py,,other,,,archive,8108
@@ -1246,7 +1264,7 @@ reports/2024-fall/Senegal/output for Senegal/SenegalHigh-complexity Products.xls
 reports/2024-fall/Senegal/output for Senegal/Senegal_contingency.xlsx,3. Country Reports/9. 2024 - Fall/Senegal/output for Senegal/Senegal_contingency.xlsx,country-report,2024-fall,Senegal,archive,9050
 reports/2024-fall/Senegal/output for Senegal/sequential vector of Burkina Faso.xls,3. Country Reports/9. 2024 - Fall/Senegal/output for Senegal/sequential vector of Burkina Faso.xls,country-report,2024-fall,Burkina Faso,archive,5632
 reports/2024-fall/Senegal/output for Senegal/sequential vector of Ethiopia.xls,3. Country Reports/9. 2024 - Fall/Senegal/output for Senegal/sequential vector of Ethiopia.xls,country-report,2024-fall,Ethiopia,archive,5632
-reports/2024-fall/Senegal/output for Senegal/sequential vector of Nigeria.xls,3. Country Reports/9. 2024 - Fall/Senegal/output for Senegal/sequential vector of Nigeria.xls,country-report,2024-fall,Nigeria,archive,5632
+reports/2024-fall/Senegal/output for Senegal/sequential vector of Nigeria.xls,3. Country Reports/9. 2024 - Fall/Senegal/output for Senegal/sequential vector of Nigeria.xls,country-report,2024-fall,Senegal,archive,5632
 reports/2024-fall/Senegal/output for Senegal/sequential vector of Senegal and comparable countries.xls,3. Country Reports/9. 2024 - Fall/Senegal/output for Senegal/sequential vector of Senegal and comparable countries.xls,country-report,2024-fall,Senegal,archive,28160
 reports/2024-fall/Senegal/output for Senegal/sequential vector of Senegal.xls,3. Country Reports/9. 2024 - Fall/Senegal/output for Senegal/sequential vector of Senegal.xls,country-report,2024-fall,Senegal,archive,5632
 reports/2024-fall/Senegal/output for Senegal/sequential vector.png,3. Country Reports/9. 2024 - Fall/Senegal/output for Senegal/sequential vector.png,country-report,2024-fall,Senegal,archive,834613
@@ -1424,12 +1442,12 @@ reports/2024-spring/Sri Lanka/comparable_countries_gdp.txt,3. Country Reports/8.
 reports/2024-spring/Sri Lanka/more_countries_RID3.xlsx,3. Country Reports/8. 2024 - Spring/Sri Lanka/more_countries_RID3.xlsx,country-report,2024-spring,Sri Lanka,archive,6459
 reports/2024-spring/Sri Lanka/sdv_emerging_countries_RID2-2.xlsx,3. Country Reports/8. 2024 - Spring/Sri Lanka/sdv_emerging_countries_RID2-2.xlsx,country-report,2024-spring,Sri Lanka,archive,5923
 reports/2024-spring/Sri Lanka/sdv_leading_countries_RID1-2.xlsx,3. Country Reports/8. 2024 - Spring/Sri Lanka/sdv_leading_countries_RID1-2.xlsx,country-report,2024-spring,Sri Lanka,archive,6471
-reports/2024-spring/Sri Lanka/sequential strategy of Argentina.xls,3. Country Reports/8. 2024 - Spring/Sri Lanka/sequential strategy of Argentina.xls,country-report,2024-spring,Argentina,archive,26112
+reports/2024-spring/Sri Lanka/sequential strategy of Argentina.xls,3. Country Reports/8. 2024 - Spring/Sri Lanka/sequential strategy of Argentina.xls,country-report,2024-spring,Sri Lanka,archive,26112
 reports/2024-spring/Sri Lanka/sequential strategy of Bolivia.xls,3. Country Reports/8. 2024 - Spring/Sri Lanka/sequential strategy of Bolivia.xls,country-report,2024-spring,Sri Lanka,archive,17920
 reports/2024-spring/Sri Lanka/sequential strategy of Chile.xls,3. Country Reports/8. 2024 - Spring/Sri Lanka/sequential strategy of Chile.xls,country-report,2024-spring,Sri Lanka,archive,17920
 reports/2024-spring/Sri Lanka/sequential strategy of Sri Lanka.xls,3. Country Reports/8. 2024 - Spring/Sri Lanka/sequential strategy of Sri Lanka.xls,country-report,2024-spring,Sri Lanka,archive,22016
 reports/2024-spring/Sri Lanka/sequential strategy of Timor-Leste.xls,3. Country Reports/8. 2024 - Spring/Sri Lanka/sequential strategy of Timor-Leste.xls,country-report,2024-spring,Timor-Leste,archive,17920
-reports/2024-spring/Sri Lanka/sequential vector of Argentina.xls,3. Country Reports/8. 2024 - Spring/Sri Lanka/sequential vector of Argentina.xls,country-report,2024-spring,Argentina,archive,5632
+reports/2024-spring/Sri Lanka/sequential vector of Argentina.xls,3. Country Reports/8. 2024 - Spring/Sri Lanka/sequential vector of Argentina.xls,country-report,2024-spring,Sri Lanka,archive,5632
 reports/2024-spring/Sri Lanka/sequential vector of Bolivia.xls,3. Country Reports/8. 2024 - Spring/Sri Lanka/sequential vector of Bolivia.xls,country-report,2024-spring,Sri Lanka,archive,5632
 reports/2024-spring/Sri Lanka/sequential vector of Chile.xls,3. Country Reports/8. 2024 - Spring/Sri Lanka/sequential vector of Chile.xls,country-report,2024-spring,Sri Lanka,archive,5632
 reports/2024-spring/Sri Lanka/sequential vector of Sri Lanka.xls,3. Country Reports/8. 2024 - Spring/Sri Lanka/sequential vector of Sri Lanka.xls,country-report,2024-spring,Sri Lanka,archive,5632
@@ -1489,7 +1507,7 @@ reports/2024-spring/Tunisia/newplot-2.png,3. Country Reports/8. 2024 - Spring/Tu
 reports/2024-spring/Tunisia/newplot.png,3. Country Reports/8. 2024 - Spring/Tunisia/newplot.png,country-report,2024-spring,Tunisia,archive,85882
 reports/2024-spring/Tunisia/sdv_emerging_countries_RID2.xlsx,3. Country Reports/8. 2024 - Spring/Tunisia/sdv_emerging_countries_RID2.xlsx,country-report,2024-spring,Tunisia,archive,5923
 reports/2024-spring/Tunisia/sequential vector of Morocco.xls,3. Country Reports/8. 2024 - Spring/Tunisia/sequential vector of Morocco.xls,country-report,2024-spring,Morocco,archive,5632
-reports/2024-spring/Tunisia/sequential vector of Senegal.xls,3. Country Reports/8. 2024 - Spring/Tunisia/sequential vector of Senegal.xls,country-report,2024-spring,Senegal,archive,5632
+reports/2024-spring/Tunisia/sequential vector of Senegal.xls,3. Country Reports/8. 2024 - Spring/Tunisia/sequential vector of Senegal.xls,country-report,2024-spring,Tunisia,archive,5632
 reports/2024-spring/Tunisia/sequential vector of Timor-Leste.xls,3. Country Reports/8. 2024 - Spring/Tunisia/sequential vector of Timor-Leste.xls,country-report,2024-spring,Timor-Leste,archive,5632
 reports/2024-spring/Tunisia/sequential vector of Tunisia.xls,3. Country Reports/8. 2024 - Spring/Tunisia/sequential vector of Tunisia.xls,country-report,2024-spring,Tunisia,archive,27648
 reports/2024-spring/Tunisia/tableau Tunisia 2022.xls,3. Country Reports/8. 2024 - Spring/Tunisia/tableau Tunisia 2022.xls,country-report,2024-spring,Tunisia,archive,27648
@@ -2046,6 +2064,77 @@ willbetts/nightly/runs/2026-11-13_P-2026-11-13-1-hs6-localization/figures/regula
 willbetts/nightly/runs/2026-11-13_P-2026-11-13-1-hs6-localization/figures/ubiquity_sweep_2019.csv,,other,,,archive,1772
 willbetts/nightly/runs/2026-11-13_P-2026-11-13-1-hs6-localization/figures/variants_by_year.csv,,other,,,archive,4657
 willbetts/nightly/runs/2026-11-13_P-2026-11-13-1-hs6-localization/notebook.ipynb,,other,,,archive,40809
+willbetts/nightly/runs/2026-11-14_P-2026-11-14-1-report-claims-hs4/figures/eci_paths_report_countries.png,,other,,,archive,114693
+willbetts/nightly/runs/2026-11-14_P-2026-11-14-1-report-claims-hs4/notebook.ipynb,,other,,,archive,105429
+willbetts/nightly/runs/2026-11-14_P-2026-11-14-1-report-claims-hs4/report_claims_by_variant.csv,,other,,,archive,9613
+willbetts/nightly/runs/2026-11-15_P-2026-11-15-1-unchanged-band/figures/atlas_agreement_vs_band.png,,other,,,archive,66311
+willbetts/nightly/runs/2026-11-15_P-2026-11-15-1-unchanged-band/figures/focus_bands_2019_2022.csv,,other,,,archive,2438
+willbetts/nightly/runs/2026-11-15_P-2026-11-15-1-unchanged-band/figures/sign_confidence_vs_delta.png,,other,,,archive,73962
+willbetts/nightly/runs/2026-11-15_P-2026-11-15-1-unchanged-band/figures/summary.json,,other,,,archive,875
+willbetts/nightly/runs/2026-11-15_P-2026-11-15-1-unchanged-band/notebook.ipynb,,other,,,archive,74799
+willbetts/nightly/runs/2026-11-16_P-2026-11-16-1-noise-models/figures/report_country_words_2019_2022.csv,,other,,,archive,1171
+willbetts/nightly/runs/2026-11-16_P-2026-11-16-1-noise-models/figures/sign_confidence_by_noise_model.png,,other,,,archive,76333
+willbetts/nightly/runs/2026-11-16_P-2026-11-16-1-noise-models/figures/summary.json,,other,,,archive,3293
+willbetts/nightly/runs/2026-11-16_P-2026-11-16-1-noise-models/notebook.ipynb,,other,,,archive,53496
+willbetts/nightly/runs/2026-11-17_P-2026-11-17-1-services-column/figures/leave_one_group_out.png,,other,,,archive,76654
+willbetts/nightly/runs/2026-11-17_P-2026-11-17-1-services-column/notebook.ipynb,,other,,,archive,80528
+willbetts/nightly/runs/2026-11-18_P-2026-11-18-1-axis-switch/figures/sensitivity_vnm_2023.png,,other,,,archive,66455
+willbetts/nightly/runs/2026-11-18_P-2026-11-18-1-axis-switch/notebook.ipynb,,other,,,archive,73045
+willbetts/nightly/runs/2026-11-19_P-2026-11-19-1-drop-commodity-columns/figures/primary_metrics.png,,other,,,archive,84861
+willbetts/nightly/runs/2026-11-19_P-2026-11-19-1-drop-commodity-columns/notebook.ipynb,,other,,,archive,49880
+willbetts/nightly/runs/2026-11-19_P-2026-11-19-1-drop-commodity-columns/primary_metrics.csv,,other,,,archive,1134
+willbetts/nightly/runs/2026-11-20_P-2026-11-20-1-hs4-commodity-drop/figures/delta_metrics.png,,other,,,archive,99881
+willbetts/nightly/runs/2026-11-20_P-2026-11-20-1-hs4-commodity-drop/notebook.ipynb,,other,,,archive,55727
+willbetts/nightly/runs/2026-11-20_P-2026-11-20-1-hs4-commodity-drop/primary_metrics.csv,,other,,,archive,2646
+willbetts/nightly/runs/2026-11-21_P-2026-11-21-1-resource-correction/figures/delta_metrics.png,,other,,,archive,153894
+willbetts/nightly/runs/2026-11-21_P-2026-11-21-1-resource-correction/notebook.ipynb,,other,,,archive,61483
+willbetts/nightly/runs/2026-11-21_P-2026-11-21-1-resource-correction/primary_metrics.csv,,other,,,archive,3933
+willbetts/nightly/runs/2026-11-22_P-2026-11-22-1-vietnam-hs4-fall/figures/rank_fall_vs_resource.png,,other,,Vietnam,archive,38701
+willbetts/nightly/runs/2026-11-22_P-2026-11-22-1-vietnam-hs4-fall/h1m_metrics.csv,,other,,Vietnam,archive,825
+willbetts/nightly/runs/2026-11-22_P-2026-11-22-1-vietnam-hs4-fall/notebook.ipynb,,other,,Vietnam,archive,55519
+willbetts/nightly/runs/2026-11-23_P-2026-11-23-1-threshold-fragility/figures/fragility_2019.png,,other,,,archive,70894
+willbetts/nightly/runs/2026-11-23_P-2026-11-23-1-threshold-fragility/notebook.ipynb,,other,,,archive,59455
+willbetts/nightly/runs/2026-11-24_P-2026-11-24-1-nigeria-congo-grouped/figures/baskets_2019.png,,other,,Nigeria,archive,68903
+willbetts/nightly/runs/2026-11-24_P-2026-11-24-1-nigeria-congo-grouped/figures/delta_metrics.png,,other,,Nigeria,archive,82170
+willbetts/nightly/runs/2026-11-24_P-2026-11-24-1-nigeria-congo-grouped/figures/primary_metrics.csv,,other,,Nigeria,archive,1613
+willbetts/nightly/runs/2026-11-24_P-2026-11-24-1-nigeria-congo-grouped/notebook.ipynb,,other,,Nigeria,archive,71889
+willbetts/nightly/runs/2026-11-25_P-2026-11-25-1-ch99-aggregate/figures/delta_metrics.png,,other,,,archive,103104
+willbetts/nightly/runs/2026-11-25_P-2026-11-25-1-ch99-aggregate/figures/primary_metrics.csv,,other,,,archive,2106
+willbetts/nightly/runs/2026-11-25_P-2026-11-25-1-ch99-aggregate/notebook.ipynb,,other,,,archive,62599
+willbetts/nightly/runs/2026-11-26_P-2026-11-26-1-999999-reassignment/figures/delta_metrics.png,,other,,,archive,97575
+willbetts/nightly/runs/2026-11-26_P-2026-11-26-1-999999-reassignment/figures/primary_metrics.csv,,other,,,archive,2295
+willbetts/nightly/runs/2026-11-26_P-2026-11-26-1-999999-reassignment/notebook.ipynb,,other,,,archive,71507
+willbetts/nightly/runs/2026-11-27_P-2026-11-27-1-dedup-denominator/figures/delta_metrics.png,,other,,,archive,89536
+willbetts/nightly/runs/2026-11-27_P-2026-11-27-1-dedup-denominator/figures/primary_metrics.csv,,other,,,archive,2566
+willbetts/nightly/runs/2026-11-27_P-2026-11-27-1-dedup-denominator/notebook.ipynb,,other,,,archive,61958
+willbetts/nightly/runs/2026-11-28_P-2026-11-28-1-dd-plus-f1/figures/delta_metrics.png,,other,,,archive,100840
+willbetts/nightly/runs/2026-11-28_P-2026-11-28-1-dd-plus-f1/figures/primary_metrics.csv,,other,,,archive,2212
+willbetts/nightly/runs/2026-11-28_P-2026-11-28-1-dd-plus-f1/figures/report_countries.csv,,other,,,archive,1102
+willbetts/nightly/runs/2026-11-28_P-2026-11-28-1-dd-plus-f1/figures/rule_a_verdicts.csv,,other,,,archive,1496
+willbetts/nightly/runs/2026-11-28_P-2026-11-28-1-dd-plus-f1/notebook.ipynb,,other,,,archive,64362
+willbetts/nightly/runs/2026-11-29_P-2026-11-29-1-f1-report-impact/figures/change_counts.csv,,other,,,archive,546
+willbetts/nightly/runs/2026-11-29_P-2026-11-29-1-f1-report-impact/figures/eci_paths_L0_F1.png,,other,,,archive,118841
+willbetts/nightly/runs/2026-11-29_P-2026-11-29-1-f1-report-impact/figures/industry_rca_L0_F1.csv,,other,,,archive,2151
+willbetts/nightly/runs/2026-11-29_P-2026-11-29-1-f1-report-impact/figures/report_fields_L0_F1.csv,,other,,,archive,10954
+willbetts/nightly/runs/2026-11-29_P-2026-11-29-1-f1-report-impact/notebook.ipynb,,other,,,archive,81726
+willbetts/nightly/runs/2026-11-30_P-2026-11-30-1-pci-sign-audit/figures/change_counts_NB_OC.csv,,other,,,archive,253
+willbetts/nightly/runs/2026-11-30_P-2026-11-30-1-pci-sign-audit/figures/report_fields_NB_OC.csv,,other,,,archive,2562
+willbetts/nightly/runs/2026-11-30_P-2026-11-30-1-pci-sign-audit/figures/sdv_top3.csv,,other,,,archive,5405
+willbetts/nightly/runs/2026-11-30_P-2026-11-30-1-pci-sign-audit/figures/sign_audit.csv,,other,,,archive,2235
+willbetts/nightly/runs/2026-11-30_P-2026-11-30-1-pci-sign-audit/figures/sign_audit.png,,other,,,archive,23087
+willbetts/nightly/runs/2026-11-30_P-2026-11-30-1-pci-sign-audit/notebook.ipynb,,other,,,archive,59999
+willbetts/nightly/runs/2026-12-01_P-2026-12-01-1-greedy-sign/figures/A_sign_by_sample.csv,,other,,,archive,362
+willbetts/nightly/runs/2026-12-01_P-2026-12-01-1-greedy-sign/figures/B_literal_first_step_2022.csv,,other,,,archive,733
+willbetts/nightly/runs/2026-12-01_P-2026-12-01-1-greedy-sign/figures/C_first_step_nb_vs_oc.csv,,other,,,archive,3343
+willbetts/nightly/runs/2026-12-01_P-2026-12-01-1-greedy-sign/figures/first_step_sign.png,,other,,,archive,31941
+willbetts/nightly/runs/2026-12-01_P-2026-12-01-1-greedy-sign/notebook.ipynb,,other,,,archive,53649
+willbetts/nightly/runs/2026-12-02_P-2026-12-02-1-full-greedy-2x2/figures/A_full_runs_2022.csv,,other,,,archive,7761
+willbetts/nightly/runs/2026-12-02_P-2026-12-02-1-full-greedy-2x2/figures/B_pie_tv_distance.csv,,other,,,archive,839
+willbetts/nightly/runs/2026-12-02_P-2026-12-02-1-full-greedy-2x2/figures/B_pies_5pct_2022.csv,,other,,,archive,2944
+willbetts/nightly/runs/2026-12-02_P-2026-12-02-1-full-greedy-2x2/figures/C_industry_top3.csv,,other,,,archive,1719
+willbetts/nightly/runs/2026-12-02_P-2026-12-02-1-full-greedy-2x2/figures/D_all_years_5pct.csv,,other,,,archive,2027
+willbetts/nightly/runs/2026-12-02_P-2026-12-02-1-full-greedy-2x2/figures/pies_and_dOC_2022.png,,other,,,archive,48171
+willbetts/nightly/runs/2026-12-02_P-2026-12-02-1-full-greedy-2x2/notebook.ipynb,,other,,,archive,87203
 willbetts/project1/.gitignore,,other,,,archive,41
 willbetts/project1/build_panel.py,,other,,,archive,3748
 willbetts/project1/data/derived/country_year_p1.csv,,other,,,archive,3371787
