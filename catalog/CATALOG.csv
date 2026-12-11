@@ -1072,9 +1072,9 @@ maitreemody/project3/robustness_checks.py,,other,,,archive,2331
 presentations/Updated Consolidated ECI Presentation.pptx,6. Results Presentations/Updated Consolidated ECI Presentation.pptx,presentation,,,current,60242538
 presentations/archive/2020_2021 Economic Complexity.pptx,6. Results Presentations/_Older V/2020_2021 Economic Complexity.pptx,presentation,,,archive,30682003
 presentations/archive/2021 Fall - Economic Complexity.pptx,6. Results Presentations/_Older V/2021 Fall - Economic Complexity.pptx,presentation,,,archive,28787057
-project3-horse-race/fill-in/fitness/convergence_log.csv,,other,,,archive,2890
-project3-horse-race/fill-in/fitness/fitness_converged.csv,,other,,,archive,149954
-project3-horse-race/fill-in/fitness/fitness_converged.py,,other,,,archive,6138
+project3-horse-race/fill-in/fitness/convergence_log.csv,,other,,,archive,2862
+project3-horse-race/fill-in/fitness/fitness_converged.csv,,other,,,archive,149966
+project3-horse-race/fill-in/fitness/fitness_converged.py,,other,,,archive,6175
 project3-horse-race/fill-in/primary-race/eci_vs_diversity.csv,,other,,,archive,641
 project3-horse-race/fill-in/primary-race/eci_vs_diversity_zscored.csv,,other,,,archive,224
 project3-horse-race/fill-in/primary-race/master_table.csv,,other,,,archive,2289
@@ -1086,6 +1086,13 @@ project3-horse-race/fill-in/primary-race/sample_mean_by_year.csv,,other,,,archiv
 project3-horse-race/fill-in/primary-race/scale_check.csv,,other,,,archive,1496
 project3-horse-race/fill-in/primary-race/secondary_designs.csv,,other,,,archive,2301
 project3-horse-race/fill-in/primary-race/sensitivity.csv,,other,,,archive,547
+project3-horse-race/fill-in/review/granularity_forecast_test.csv,,other,,,archive,1016
+project3-horse-race/fill-in/review/recheck_fitness.csv,,other,,,archive,1424
+project3-horse-race/fill-in/review/recheck_fitness.py,,other,,,archive,2840
+project3-horse-race/fill-in/review/recheck_primary_race.csv,,other,,,archive,2316
+project3-horse-race/fill-in/review/recheck_primary_race.py,,other,,,archive,6871
+project3-horse-race/fill-in/review/recheck_primary_race.txt,,other,,,archive,7950
+project3-horse-race/fill-in/review/within_origin.csv,,other,,,archive,1099
 project3-horse-race/maitree/in_sample_table.csv,,other,,,archive,12433
 project3-horse-race/maitree/sample_coverage.csv,,other,,,archive,253
 project3-horse-race/will/spec_curve.csv,,other,,,archive,6641
@@ -1442,12 +1449,12 @@ reports/2024-spring/Sri Lanka/comparable_countries_gdp.txt,3. Country Reports/8.
 reports/2024-spring/Sri Lanka/more_countries_RID3.xlsx,3. Country Reports/8. 2024 - Spring/Sri Lanka/more_countries_RID3.xlsx,country-report,2024-spring,Sri Lanka,archive,6459
 reports/2024-spring/Sri Lanka/sdv_emerging_countries_RID2-2.xlsx,3. Country Reports/8. 2024 - Spring/Sri Lanka/sdv_emerging_countries_RID2-2.xlsx,country-report,2024-spring,Sri Lanka,archive,5923
 reports/2024-spring/Sri Lanka/sdv_leading_countries_RID1-2.xlsx,3. Country Reports/8. 2024 - Spring/Sri Lanka/sdv_leading_countries_RID1-2.xlsx,country-report,2024-spring,Sri Lanka,archive,6471
-reports/2024-spring/Sri Lanka/sequential strategy of Argentina.xls,3. Country Reports/8. 2024 - Spring/Sri Lanka/sequential strategy of Argentina.xls,country-report,2024-spring,Sri Lanka,archive,26112
+reports/2024-spring/Sri Lanka/sequential strategy of Argentina.xls,3. Country Reports/8. 2024 - Spring/Sri Lanka/sequential strategy of Argentina.xls,country-report,2024-spring,Argentina,archive,26112
 reports/2024-spring/Sri Lanka/sequential strategy of Bolivia.xls,3. Country Reports/8. 2024 - Spring/Sri Lanka/sequential strategy of Bolivia.xls,country-report,2024-spring,Sri Lanka,archive,17920
 reports/2024-spring/Sri Lanka/sequential strategy of Chile.xls,3. Country Reports/8. 2024 - Spring/Sri Lanka/sequential strategy of Chile.xls,country-report,2024-spring,Sri Lanka,archive,17920
 reports/2024-spring/Sri Lanka/sequential strategy of Sri Lanka.xls,3. Country Reports/8. 2024 - Spring/Sri Lanka/sequential strategy of Sri Lanka.xls,country-report,2024-spring,Sri Lanka,archive,22016
 reports/2024-spring/Sri Lanka/sequential strategy of Timor-Leste.xls,3. Country Reports/8. 2024 - Spring/Sri Lanka/sequential strategy of Timor-Leste.xls,country-report,2024-spring,Timor-Leste,archive,17920
-reports/2024-spring/Sri Lanka/sequential vector of Argentina.xls,3. Country Reports/8. 2024 - Spring/Sri Lanka/sequential vector of Argentina.xls,country-report,2024-spring,Sri Lanka,archive,5632
+reports/2024-spring/Sri Lanka/sequential vector of Argentina.xls,3. Country Reports/8. 2024 - Spring/Sri Lanka/sequential vector of Argentina.xls,country-report,2024-spring,Argentina,archive,5632
 reports/2024-spring/Sri Lanka/sequential vector of Bolivia.xls,3. Country Reports/8. 2024 - Spring/Sri Lanka/sequential vector of Bolivia.xls,country-report,2024-spring,Sri Lanka,archive,5632
 reports/2024-spring/Sri Lanka/sequential vector of Chile.xls,3. Country Reports/8. 2024 - Spring/Sri Lanka/sequential vector of Chile.xls,country-report,2024-spring,Sri Lanka,archive,5632
 reports/2024-spring/Sri Lanka/sequential vector of Sri Lanka.xls,3. Country Reports/8. 2024 - Spring/Sri Lanka/sequential vector of Sri Lanka.xls,country-report,2024-spring,Sri Lanka,archive,5632
@@ -1507,7 +1514,7 @@ reports/2024-spring/Tunisia/newplot-2.png,3. Country Reports/8. 2024 - Spring/Tu
 reports/2024-spring/Tunisia/newplot.png,3. Country Reports/8. 2024 - Spring/Tunisia/newplot.png,country-report,2024-spring,Tunisia,archive,85882
 reports/2024-spring/Tunisia/sdv_emerging_countries_RID2.xlsx,3. Country Reports/8. 2024 - Spring/Tunisia/sdv_emerging_countries_RID2.xlsx,country-report,2024-spring,Tunisia,archive,5923
 reports/2024-spring/Tunisia/sequential vector of Morocco.xls,3. Country Reports/8. 2024 - Spring/Tunisia/sequential vector of Morocco.xls,country-report,2024-spring,Morocco,archive,5632
-reports/2024-spring/Tunisia/sequential vector of Senegal.xls,3. Country Reports/8. 2024 - Spring/Tunisia/sequential vector of Senegal.xls,country-report,2024-spring,Tunisia,archive,5632
+reports/2024-spring/Tunisia/sequential vector of Senegal.xls,3. Country Reports/8. 2024 - Spring/Tunisia/sequential vector of Senegal.xls,country-report,2024-spring,Senegal,archive,5632
 reports/2024-spring/Tunisia/sequential vector of Timor-Leste.xls,3. Country Reports/8. 2024 - Spring/Tunisia/sequential vector of Timor-Leste.xls,country-report,2024-spring,Timor-Leste,archive,5632
 reports/2024-spring/Tunisia/sequential vector of Tunisia.xls,3. Country Reports/8. 2024 - Spring/Tunisia/sequential vector of Tunisia.xls,country-report,2024-spring,Tunisia,archive,27648
 reports/2024-spring/Tunisia/tableau Tunisia 2022.xls,3. Country Reports/8. 2024 - Spring/Tunisia/tableau Tunisia 2022.xls,country-report,2024-spring,Tunisia,archive,27648
@@ -1553,7 +1560,7 @@ reports/2025-fall/Singapore/(Final) ECI Auto Report Test/img/kix.we5usefgy5tx.pn
 reports/2025-fall/Singapore/(Naythan) All Code_v03_12_23.ipynb,Singapore 2025/(Naythan) All Code_v03_12_23.ipynb,country-report,2025-fall,Singapore,archive,1310953
 reports/2025-fall/Singapore/(Reference) Singapore_2021.docx,Singapore 2025/(Reference) Singapore_2021.docx,country-report,2025-fall,Singapore,archive,3055076
 reports/2025-fall/Singapore/New_result_update/sdv_and_sidsChina.txt,Singapore 2025/New_result_update/sdv_and_sidsChina.txt,country-report,2025-fall,Singapore,archive,8995
-reports/2025-fall/Singapore/New_result_update/sdv_and_sidsIndonesia.txt,Singapore 2025/New_result_update/sdv_and_sidsIndonesia.txt,country-report,2025-fall,Singapore,archive,4845
+reports/2025-fall/Singapore/New_result_update/sdv_and_sidsIndonesia.txt,Singapore 2025/New_result_update/sdv_and_sidsIndonesia.txt,country-report,2025-fall,Indonesia,archive,4845
 reports/2025-fall/Singapore/New_result_update/sdv_and_sidsSingapore.txt,Singapore 2025/New_result_update/sdv_and_sidsSingapore.txt,country-report,2025-fall,Singapore,archive,1413
 reports/2025-fall/Singapore/New_result_update/sdv_and_sidsThailand.txt,Singapore 2025/New_result_update/sdv_and_sidsThailand.txt,country-report,2025-fall,Singapore,archive,5986
 reports/2025-fall/Singapore/Singapore_2023.docx,Singapore 2025/Singapore_2023.docx,country-report,2025-fall,Singapore,archive,2335386

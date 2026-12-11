@@ -33,13 +33,11 @@ def lse(a, M):
     k = a.max()
     with np.errstate(all='ignore'):          # numpy 2 + Accelerate emits spurious matmul warnings
         s = M @ np.exp(a - k)
-    if (s > 0).all():
+    if (s > 1e-280).all():                   # below ~1e-308 doubles go subnormal and lose precision before reaching 0
         return k + np.log(s)
-    out = np.empty(M.shape[0])               # underflow: redo row by row with its own offset
-    for i, row in enumerate(M > 0):
-        r = a[row]
-        out[i] = r.max() + np.log(np.exp(r - r.max()).sum())
-    return out
+    A = np.where(M > 0, a, -np.inf)          # so redo every row with its own offset
+    k = A.max(axis=1)
+    return k + np.log(np.exp(A - k[:, None]).sum(axis=1))
 
 
 def lmean(a):
