@@ -1,0 +1,36 @@
+year,country,printed top-3 slots already RCA>1,candidates with OG > 0,held groups in top-3,top-3 if held groups excluded
+2019,CAN,0,10,,Textile | Transportation | Weapons
+2019,DEU,3,0,"Chemical Manufacturing, Raw Manufacturing, Wood Products",Textile | Energy Drilling and Mining | Services and Utilities
+2019,POL,0,6,,"Energy Drilling and Mining | Precious Stones | Vegetables, Fruits and Plants"
+2019,SGP,2,1,"Energy Drilling and Mining, Chemicals",Weapons | Machinery and Construction | Textile
+2019,ARE,0,12,,High-complexity Products | Transportation | Machinery and Construction
+2019,GBR,0,7,,Transportation | Machinery and Construction | Daily Instruments
+2019,VNM,0,9,,Precious Stones | Energy Drilling and Mining | Services and Utilities
+2020,CAN,0,9,,Textile | Clothing and Accessories | Transportation
+2020,DEU,3,0,"Chemical Manufacturing, Wood Products, Machinery and Construction",Chemicals | Services and Utilities | Textile
+2020,POL,0,6,,Energy Drilling and Mining | Textile | Precious Stones
+2020,SGP,0,5,,Machinery and Construction | Chemical Manufacturing | Weapons
+2020,ARE,0,11,,High-complexity Products | Transportation | Machinery and Construction
+2020,GBR,0,4,,Transportation | Daily Instruments | Machinery and Construction
+2020,VNM,0,10,,High-complexity Products | Precious Stones | Food and Preparations
+2021,CAN,0,9,,Clothing and Accessories | Textile | Chemicals
+2021,DEU,3,0,"Chemical Manufacturing, Raw Manufacturing, Wood Products",Textile | Clothing and Accessories | Precious Stones
+2021,POL,0,8,,Energy Drilling and Mining | Textile | Precious Stones
+2021,SGP,1,2,Chemicals,Machinery and Construction | Chemical Manufacturing | Daily Instruments
+2021,ARE,0,10,,High-complexity Products | Transportation | Chemicals
+2021,GBR,2,1,"Chemicals, Chemical Manufacturing",Machinery and Construction | Transportation | Weapons
+2021,VNM,0,8,,Energy Drilling and Mining | Food and Preparations | Precious Stones
+2022,CAN,0,10,,High-complexity Products | Services and Utilities | Textile
+2022,DEU,3,0,"Chemical Manufacturing, Raw Manufacturing, Wood Products",Textile | Energy Drilling and Mining | Clothing and Accessories
+2022,POL,0,6,,Energy Drilling and Mining | Textile | Precious Stones
+2022,SGP,2,1,"Transportation, Daily Instruments",Chemicals | Chemical Manufacturing | Machinery and Construction
+2022,ARE,0,10,,High-complexity Products | Services and Utilities | Transportation
+2022,GBR,2,1,"Chemical Manufacturing, Precious Stones",Transportation | Daily Instruments | Chemicals
+2022,VNM,0,10,,Energy Drilling and Mining | Food and Preparations | Services and Utilities
+2023,CAN,0,9,,Textile | Clothing and Accessories | Chemicals
+2023,DEU,3,0,"Chemical Manufacturing, Raw Manufacturing, Wood Products",Energy Drilling and Mining | Precious Stones | Textile
+2023,POL,0,6,,Energy Drilling and Mining | Precious Stones | Textile
+2023,SGP,1,2,Energy Drilling and Mining,Machinery and Construction | Chemical Manufacturing | Weapons
+2023,ARE,0,11,,High-complexity Products | Transportation | Machinery and Construction
+2023,GBR,0,9,,High-complexity Products | Transportation | Machinery and Construction
+2023,VNM,0,9,,Precious Stones | Energy Drilling and Mining | Food and Preparations
