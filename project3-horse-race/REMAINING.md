@@ -1,6 +1,6 @@
-# Project 3: what is left before the paper
+# Project 3: status
 
-As of 2026-12-11. **The teammates' steps are done as stand-ins.** What is left needs Will. Will and Maitree delivered their own packets; nothing from Julia, Aiden or Towa for this stage was found, so their parts, and the missing text for Maitree's section 8, were drafted by Claude for Will. All of it is in [`fill-in/`](fill-in/README.md), labelled as stand-in work.
+As of 2026-12-12. **The paper is written: [`paper/horse_race.pdf`](paper/README.md).** The teammates' steps were done as stand-ins. Will and Maitree delivered their own packets; nothing from Julia, Aiden or Towa for this stage was found, so their parts, and the missing text for Maitree's section 8, were drafted by Claude for Will. All of it is in [`fill-in/`](fill-in/README.md), labelled as stand-in work.
 
 ## Status by person
 
@@ -12,11 +12,11 @@ As of 2026-12-11. **The teammates' steps are done as stand-ins.** What is left n
 | Aiden | Converged Fitness | No | Fitness, review, section 7 text |
 | Towa | Prior horse races, section 2 draft | No | Table and section 2 draft; sources checked except one |
 
-## Decisions for Will
-1. **Headline.** SPEC section 7 gives "No forecast value", but a second clause could point to "depends on the resource control". *Suggested: "No forecast value", with the resource control second.*
-2. **SPEC sign-off.** Julia's box is still empty, and nobody can tick it for them. *Suggested: if they do not reply, keep the sentence in section 10 saying one author froze the spec.*
-3. **Post-freeze checks.** *Suggested: main text, labelled, as drafted in section 5.*
-4. **Authorship and credit** for sections built on stand-ins. Ask the teammates before putting their names on text they have not read.
+## Decisions
+1. **Headline: "No forecast value"** (Will, 2026-12-12), with the resource control as the second finding.
+2. **SPEC sign-off.** Julia's box is still empty, and nobody can tick it for them. The paper's limitations section says only one author signed. Remove that sentence if Julia signs.
+3. **Post-freeze checks:** main text, labelled, and outside the verdict.
+4. **Authorship: all five members**, listed alphabetically (Will, 2026-12-12).
 
 ## Steps left
 - [x] Review the primary race and Fitness ([`review.md`](fill-in/review/review.md); one Fitness error fixed)
@@ -24,8 +24,9 @@ As of 2026-12-11. **The teammates' steps are done as stand-ins.** What is left n
 - [x] Draft sections 3, 5, 7, 8 and 10
 - [ ] Tell Julia, Aiden, Towa and Maitree that stand-ins exist, and ask for changes or their own version
 - [ ] Get Tacchella et al. (2018) through Columbia Library (optional; the draft is safe without it)
-- [ ] Settle decisions 1-4
-- [ ] Write sections 1 and 9, turn the findings for 4 and 6 into text, and assemble the paper
+- [x] Settle the headline and authorship
+- [x] Write sections 1 and 9, turn the findings for 4 and 6 into text, and assemble the paper
+- [ ] Send the paper to the co-authors before it is submitted or posted
 
 ## Paper section map
 
