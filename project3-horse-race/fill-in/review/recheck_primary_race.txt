@@ -1,0 +1,63 @@
+arm             measure  n_test  countries   gain  cw_p_analytic  cw_p_boot  holm_analytic  holm_boot  n_test_ref  mse_gain_pct  cw_p  cw_p_holm  gain_diff
+  A           diversity    1300        140  1.408          0.052      0.062          0.380      0.457        1300         1.408 0.055      0.432       -0.0
+  A             entropy    1300        140  2.835          0.019      0.025          0.205      0.273        1300         2.835 0.019      0.209       -0.0
+  A                 hhi    1300        140  0.634          0.160      0.163          0.640      0.651        1300         0.634 0.146      0.584       -0.0
+  A             eci_hs4    1300        140  1.595          0.043      0.055          0.380      0.457        1300         1.596 0.052      0.432       -0.0
+  A             eci_hs2    1300        140  0.249          0.170      0.173          0.640      0.651        1300         0.249 0.166      0.584        0.0
+  A  eci_groups18_goods    1300        140  1.471          0.042      0.051          0.380      0.457        1300         1.470 0.048      0.432        0.0
+  A  eci_groups17_goods    1300        140  1.330          0.061      0.070          0.380      0.457        1300         1.330 0.068      0.432        0.0
+  A   eci_hs4_matched17    1300        140  2.277          0.031      0.043          0.311      0.434        1300         2.277 0.038      0.375       -0.0
+  A      eci_continuous    1300        140 -1.277          0.043      0.053          0.380      0.457        1300        -1.277 0.052      0.432        0.0
+  A      log_fitness200    1300        140 -0.754          0.828      0.839          1.000      1.000        1300        -0.754 0.835      1.000       -0.0
+  A      log_fitness500    1300        140 -0.954          0.855      0.862          1.000      1.000        1300        -0.954 0.862      1.000       -0.0
+  A         eci_harvard    1300        140  5.570          0.002      0.004          0.018      0.053        1300         5.570 0.002      0.024        0.0
+  A eci_hs4 + diversity    1300        140  1.885          0.034      0.046            NaN        NaN        1300         1.885 0.040        NaN        0.0
+  B           diversity    1300        140 -0.770          0.355      0.358          1.000      1.000        1300        -0.770 0.344      1.000        0.0
+  B             entropy    1300        140 -2.765          0.265      0.267          1.000      1.000        1300        -2.765 0.261      1.000       -0.0
+  B                 hhi    1300        140 -2.228          0.727      0.717          1.000      1.000        1300        -2.228 0.711      1.000       -0.0
+  B             eci_hs4    1300        140 -1.185          0.193      0.188          1.000      1.000        1300        -1.185 0.183      1.000        0.0
+  B             eci_hs2    1300        140 -1.818          0.509      0.504          1.000      1.000        1300        -1.818 0.493      1.000        0.0
+  B  eci_groups18_goods    1300        140 -0.194          0.380      0.355          1.000      1.000        1300        -0.194 0.362      1.000        0.0
+  B  eci_groups17_goods    1300        140 -0.692          0.504      0.481          1.000      1.000        1300        -0.692 0.491      1.000        0.0
+  B   eci_hs4_matched17    1300        140 -0.139          0.125      0.125          1.000      1.000        1300        -0.139 0.126      1.000        0.0
+  B      eci_continuous    1300        140 -3.812          0.116      0.123          1.000      1.000        1300        -3.812 0.128      1.000       -0.0
+  B      log_fitness200    1300        140 -1.062          0.911      0.911          1.000      1.000        1300        -1.062 0.906      1.000       -0.0
+  B      log_fitness500    1300        140 -1.262          0.906      0.906          1.000      1.000        1300        -1.262 0.899      1.000       -0.0
+  B         eci_harvard    1300        140  3.294          0.004      0.007          0.042      0.089        1300         3.294 0.006      0.078       -0.0
+  B eci_hs4 + diversity    1300        140 -1.098          0.185      0.185            NaN        NaN        1300        -1.098 0.177        NaN       -0.0
+
+Largest absolute gap in gain: 0.000049 pp; same N: True
+
+WITHIN-ORIGIN (each origin's mean error removed; added in review, post-freeze)
+arm                comparison  gain_within_origin_pct  mse_reduction  ci_low  ci_high  origins_won  gain_without_GNQ  gain_without_top5                top5
+  A       eci_hs4 vs baseline                   3.771          0.163  -0.109    0.477         10.0             1.827             -0.971 GNQ CHN SDN LBR ETH
+  A     diversity vs baseline                   0.376          0.016  -0.170    0.219          6.0             0.034              0.171 CHN IRL SDN LBY SGP
+  A log_diversity vs baseline                   4.895          0.211  -0.095    0.567         10.0             2.832              0.298 GNQ CHN SDN IRL TCD
+  A   eci_harvard vs baseline                  -2.065         -0.089  -0.584    0.489          4.0            -5.045             -9.245 SDN GNQ CHN MMR LBR
+  A      eci_hs4 vs diversity                   3.408          0.146  -0.071    0.395          NaN               NaN                NaN                 NaN
+  A  eci_hs4 vs log_diversity                  -1.182         -0.048  -0.255    0.167          NaN               NaN                NaN                 NaN
+  B       eci_hs4 vs baseline                   1.673          0.072  -0.167    0.354          8.0            -0.497             -2.576 GNQ CHN IND LBR GRC
+  B     diversity vs baseline                  -1.280         -0.055  -0.240    0.139          2.0            -1.734             -1.566 CHN IRL IND SYR SGP
+  B log_diversity vs baseline                   2.943          0.126  -0.186    0.474          8.0             0.526              1.680 GNQ IRL SYR CHN AGO
+  B   eci_harvard vs baseline                  -3.503         -0.150  -0.597    0.367          4.0            -6.663             -9.806 GNQ CHN SDN MMR KHM
+  B      eci_hs4 vs diversity                   2.916          0.126  -0.092    0.376          NaN               NaN                NaN                 NaN
+  B  eci_hs4 vs log_diversity                  -1.308         -0.054  -0.281    0.182          NaN               NaN                NaN                 NaN
+
+GRANULARITY: finer vs coarser index, paired country bootstrap (added in review, post-freeze)
+arm             finer            coarser        errors  mse_reduction  ci_low  ci_high
+  A           eci_hs4 eci_groups18_goods          SPEC          0.007  -0.230    0.271
+  A           eci_hs4 eci_groups18_goods within origin          0.038  -0.164    0.268
+  A           eci_hs4 eci_groups17_goods          SPEC          0.014  -0.221    0.266
+  A           eci_hs4 eci_groups17_goods within origin          0.031  -0.167    0.254
+  A           eci_hs4            eci_hs2          SPEC          0.070  -0.173    0.326
+  A           eci_hs4            eci_hs2 within origin          0.077  -0.128    0.298
+  A eci_hs4_matched17 eci_groups17_goods          SPEC          0.049  -0.189    0.312
+  A eci_hs4_matched17 eci_groups17_goods within origin          0.059  -0.147    0.288
+  B           eci_hs4 eci_groups18_goods          SPEC         -0.051  -0.277    0.198
+  B           eci_hs4 eci_groups18_goods within origin          0.007  -0.184    0.221
+  B           eci_hs4 eci_groups17_goods          SPEC         -0.025  -0.252    0.224
+  B           eci_hs4 eci_groups17_goods within origin          0.012  -0.182    0.224
+  B           eci_hs4            eci_hs2          SPEC          0.032  -0.190    0.268
+  B           eci_hs4            eci_hs2 within origin          0.050  -0.137    0.255
+  B eci_hs4_matched17 eci_groups17_goods          SPEC          0.028  -0.202    0.285
+  B eci_hs4_matched17 eci_groups17_goods within origin          0.049  -0.152    0.269

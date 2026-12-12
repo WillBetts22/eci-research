@@ -12,7 +12,7 @@ The lab's reports tell countries to raise their Economic Complexity Index (ECI).
 4. **The lab's 18-group ECI is a weak version of the index.** It explains about 16% of income differences between countries, against 58% for the product-level (HS4) version.
 5. **The report notebook has bugs that change what reports say.** The most serious flips the sign of ECI in some years, so the budget optimizer can recommend the *least* complex industries.
 
-**Project 3, the one with assigned parts, is not finished.** Two of five parts were delivered. Stand-ins for the other three are drafted and need review: see [`project3-horse-race/REMAINING.md`](../project3-horse-race/REMAINING.md).
+**Project 3, the one with assigned parts, is not finished.** Two of five parts were delivered by the people assigned. Stand-ins now cover the rest, and the paper still has to be written: see [`project3-horse-race/REMAINING.md`](../project3-horse-race/REMAINING.md).
 
 ## Who did what
 
@@ -71,7 +71,7 @@ Source: `maitreemody/eci_growth/SUMMARY.md`
 | Specification curve | Will | Done | ECI improves forecasts in 42 of 96 reasonable setups and beats diversity in 49 of 96 |
 | Primary forecast race | Julia | **Stand-in drafted** | "No forecast value" under the rule fixed in advance: gain +1.60%, adjusted p = 0.43. With the resource export share added: -1.18% |
 | Converged Fitness | Aiden | **Stand-in drafted** | Country rankings converge, Fitness values never do. Fitness does not improve forecasts |
-| Prior literature | Towa | **Stand-in drafted** | None of the papers read in full reports out-of-sample growth errors for ECI against diversity |
+| Prior literature | Towa | **Stand-in drafted** | None of the papers we could read reports out-of-sample growth errors for ECI against diversity |
 
 **A trap to avoid:** Harvard's published ECI looks like the winner of the forecast race (+5.6%). That gain comes from its average drifting over time, not from telling countries apart. With the drift removed it turns negative (-2.1%).
 
