@@ -1,0 +1,15 @@
+year,country,groups RCA<=1,18-group density top-3,HS4-agg density top-3
+2019,CAN,10,Textile | Clothing and Accessories | Chemical Manufacturing,Chemical Manufacturing | Machinery and Construction | Raw Manufacturing
+2019,DEU,11,Services and Utilities | Chemicals | Raw Manufacturing,Metals | Raw Manufacturing | Chemicals
+2019,POL,10,"Textile | Vegetables, Fruits and Plants | Chemical Manufacturing","Vegetables, Fruits and Plants | Chemical Manufacturing | High-complexity Products"
+2019,SGP,11,High-complexity Products | Weapons | Machinery and Construction,High-complexity Products | Weapons | Raw Manufacturing
+2019,ARE,16,"Vegetables, Fruits and Plants | Animals and By-products | Metals","Vegetables, Fruits and Plants | Food and Preparations | Animals and By-products"
+2019,GBR,14,"Services and Utilities | Vegetables, Fruits and Plants | Animals and By-products",Chemicals | Daily Instruments | Energy Drilling and Mining
+2019,VNM,11,Food and Preparations | Machinery and Construction | Wood Products,Food and Preparations | Precious Stones | Wood Products
+2022,CAN,11,Precious Stones | Clothing and Accessories | Textile,Precious Stones | Chemical Manufacturing | Machinery and Construction
+2022,DEU,10,Services and Utilities | Chemicals | Metals,Metals | Chemicals | Animals and By-products
+2022,POL,9,Textile | Energy Drilling and Mining | Weapons,Chemical Manufacturing | High-complexity Products | Energy Drilling and Mining
+2022,SGP,14,High-complexity Products | Chemicals | Raw Manufacturing,Chemicals | High-complexity Products | Chemical Manufacturing
+2022,ARE,16,"Animals and By-products | Vegetables, Fruits and Plants | Food and Preparations","Vegetables, Fruits and Plants | Food and Preparations | Animals and By-products"
+2022,GBR,14,Chemicals | Daily Instruments | Transportation,Energy Drilling and Mining | Daily Instruments | Chemicals
+2022,VNM,10,Food and Preparations | Machinery and Construction | Metals,Food and Preparations | Machinery and Construction | Metals
