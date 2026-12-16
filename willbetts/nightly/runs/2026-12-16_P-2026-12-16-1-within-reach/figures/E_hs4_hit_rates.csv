@@ -1,0 +1,7 @@
+HS4 list,slots,hits,hit rate,lift vs base,recall
+within reach 0.5<=RCA<=1 (all),11631,2210,0.19,5.6416,0.5507
+top-10 by own RCA,1150,391,0.34,10.095,0.0974
+top-10 by density,1150,168,0.1461,4.3375,0.0419
+top-25 by own RCA,2875,869,0.3023,8.9745,0.2165
+top-25 by density,2875,346,0.1203,3.5733,0.0862
+base rate,119151,4013,0.0337,1.0,1.0
