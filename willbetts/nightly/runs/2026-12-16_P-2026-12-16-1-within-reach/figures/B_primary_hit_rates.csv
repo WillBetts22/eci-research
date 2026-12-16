@@ -1,0 +1,7 @@
+list,slots,countries w/ >=1 slot,hits,hit rate,lift vs base,recall (share of all entries),mean group PCI
+SDV-U lab top-3 (unmasked),366,125,11,0.0301,0.6663,0.1447,0.5493
+SDV-M top-3 (held groups masked),417,139,13,0.0312,0.6912,0.1711,0.4704
+"W  within reach (0.5<=RCA<=1, all)",452,121,53,0.1173,2.5997,0.6974,0.1017
+W3 3 highest-RCA candidates,417,139,52,0.1247,2.7647,0.6842,0.0839
+"W-OG3 within reach, top-3 by OG",290,121,35,0.1207,2.6758,0.4605,0.0161
+base rate (all candidates),1685,139,76,0.0451,1.0,1.0,0.1464
