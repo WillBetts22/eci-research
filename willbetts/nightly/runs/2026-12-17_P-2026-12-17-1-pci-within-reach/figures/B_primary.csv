@@ -1,0 +1,9 @@
+list,slots,hits,hit rate,mean PCI (std),mean PCI (lab),mean RCA0
+SDV-M top-3 (held masked),417,13,0.0312,0.4704,0.4704,0.2923
+W all within reach,452,53,0.1173,0.1017,0.1017,0.7333
+W-RCA3 (top-3 RCA in W),290,44,0.1517,0.0675,0.0675,0.7816
+W-PCI3 (top-3 PCI in W),290,28,0.0966,0.4593,0.4593,0.7226
+W-PCIlab3 (lab PCI),290,28,0.0966,0.4593,0.4593,0.7226
+W-OG3 (top-3 OG in W),290,35,0.1207,0.0161,0.0161,0.7228
+W-combo3 (z RCA + z PCI),290,35,0.1207,0.3346,0.3346,0.762
+base rate (all candidates),1685,76,0.0451,0.1464,0.1464,0.3109

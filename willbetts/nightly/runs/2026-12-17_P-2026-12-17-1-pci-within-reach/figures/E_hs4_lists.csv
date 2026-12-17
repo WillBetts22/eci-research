@@ -1,0 +1,6 @@
+HS4 list (within reach),slots,hits,hit rate,mean PCI
+top-10 by RCA,1124,389,0.3461,-0.2133
+top-10 by PCI,1124,183,0.1628,1.0947
+top-25 by RCA,2693,855,0.3175,-0.1402
+top-25 by PCI,2693,493,0.1831,0.743
+all within reach,11631,2210,0.19,0.0065
