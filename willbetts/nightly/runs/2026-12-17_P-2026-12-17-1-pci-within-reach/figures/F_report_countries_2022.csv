@@ -1,0 +1,8 @@
+country,n within reach,W-RCA3 (RCA),W-PCI3 (PCI),same set
+CAN,7,"Services and Utilities (0.98), Machinery and Construction (0.84), Chemical Manufacturing (0.77)","High-complexity Products (+2.03), Services and Utilities (+1.97), Transportation (+1.04)",False
+DEU,5,"Services and Utilities (0.90), Chemicals (0.87), Animals and By-products (0.72)","Services and Utilities (+1.97), Chemicals (+0.38), Clothing and Accessories (-0.57)",False
+POL,4,"High-complexity Products (0.92), Chemical Manufacturing (0.79), Weapons (0.61)","High-complexity Products (+2.03), Chemical Manufacturing (+0.56), Weapons (-0.05)",True
+SGP,6,"Chemicals (0.97), High-complexity Products (0.96), Energy Drilling and Mining (0.96)","High-complexity Products (+2.03), Chemical Manufacturing (+0.56), Chemicals (+0.38)",False
+ARE,5,"Metals (0.82), Wood Products (0.67), Food and Preparations (0.61)","Transportation (+1.04), Raw Manufacturing (+0.11), Metals (-0.13)",False
+GBR,11,"Chemicals (0.94), Food and Preparations (0.92), Daily Instruments (0.91)","Transportation (+1.04), Daily Instruments (+0.78), Machinery and Construction (+0.56)",False
+VNM,2,"Metals (0.89), Machinery and Construction (0.85)","Machinery and Construction (+0.56), Metals (-0.13)",True
