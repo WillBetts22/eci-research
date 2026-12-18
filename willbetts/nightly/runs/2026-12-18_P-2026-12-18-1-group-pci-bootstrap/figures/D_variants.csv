@@ -1,0 +1,4 @@
+,fragile groups,median width,P(HCP rank 1),mean P(same tier)
+"primary: sdv sample, resample countries",12.0,6.5,0.679,0.8379
+v1: notebook drop-any-zero sample,14.0,8.0,0.451,0.7816
+"v2: RCA fixed, resample rows of M",10.0,6.0,0.763,0.8498
