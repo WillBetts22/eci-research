@@ -1,0 +1,8 @@
+country,"SDV top-3 (2022, point)",P(top-1 same),P(top-3 set same),P(top-3 same order),P(own M row same),P(top-1 same | own M same),most common alternative top-1
+CAN,"High-complexity Products, Services and Utilities, Textile",0.103,0.046,0.007,0.131,0.2137,{'Services and Utilities': 276}
+DEU,"Textile, Energy Drilling and Mining, Clothing and Accessories",0.245,0.056,0.015,0.189,0.3915,{'Chemicals': 293}
+POL,"Energy Drilling and Mining, Textile, Precious Stones",0.622,0.49,0.191,0.386,0.6528,{'Textile': 256}
+SGP,"Chemicals, Chemical Manufacturing, Machinery and Construction",0.278,0.068,0.013,0.136,0.3088,{'Chemical Manufacturing': 326}
+ARE,"High-complexity Products, Services and Utilities, Transportation",0.671,0.427,0.221,0.998,0.6723,{'Services and Utilities': 257}
+GBR,"Transportation, Daily Instruments, Chemicals",0.652,0.148,0.04,0.203,0.8177,{'Chemicals': 94}
+VNM,"Energy Drilling and Mining, Food and Preparations, Services and Utilities",0.331,0.061,0.011,0.667,0.2759,{'Services and Utilities': 210}
