@@ -1,0 +1,6 @@
+set,O0 hits,share-backed (O1),share-backed %,clear >1.25 (O2),clear %,strict (O3) %
+W hits,53,47,0.8868,21,0.3962,0.3585
+W3 hits,52,46,0.8846,25,0.4808,0.4423
+SDV-M hits,13,13,1.0,7,0.5385,0.5385
+entries outside W,23,22,0.9565,16,0.6957,0.6957
+all entries,76,69,0.9079,37,0.4868,0.4605
