@@ -1,0 +1,11 @@
+country,group,window,origin,RCA 2019,RCA 2020,RCA 2021,RCA 2022,RCA 2023
+CAN,Weapons,2019->2020,shallow,0.978,1.08,1.192,1.053,1.142
+POL,"Vegetables, Fruits and Plants",2019->2020,shallow,0.954,1.04,1.055,1.16,1.176
+GBR,Chemicals,2019->2020,shallow,0.996,1.245,1.0,0.945,0.464
+DEU,Raw Manufacturing,2020->2021,shallow,1.004,0.998,1.008,1.033,1.158
+GBR,Services and Utilities,2020->2021,shallow,0.813,0.994,1.834,1.079,0.003
+VNM,Metals,2020->2021,shallow,0.811,0.843,1.064,0.887,0.957
+DEU,Metals,2021->2022,shallow,1.005,0.994,0.975,1.016,1.039
+POL,Transportation,2021->2022,shallow,1.011,0.967,0.998,1.012,1.099
+SGP,Daily Instruments,2021->2022,shallow,1.021,0.974,0.909,1.02,1.047
+VNM,Wood Products,2021->2022,shallow,0.989,0.968,0.994,1.18,1.214

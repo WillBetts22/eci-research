@@ -1,0 +1,2 @@
+sample,shallow n,shallow survived,shallow rate,deep n,deep survived,deep rate,shallow-deep,CI lo,CI hi
+S2 2019->20 entries @2022,34,14,0.4118,12,3,0.25,0.1618,-0.1872,0.4706

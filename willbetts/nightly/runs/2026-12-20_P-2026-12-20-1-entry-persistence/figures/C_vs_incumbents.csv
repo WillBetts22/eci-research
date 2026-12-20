@@ -1,0 +1,4 @@
+group,n,survival,level-matched incumbent survival,gap,CI lo,CI hi
+all entries,103,0.5631,0.8123,-0.2492,-0.3615,-0.1397
+shallow,87,0.5862,0.7848,-0.1986,-0.32,-0.0732
+deep,16,0.4375,0.9618,-0.5243,-0.7579,-0.3016
