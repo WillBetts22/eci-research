@@ -1,0 +1,4 @@
+sample,shallow n,shallow surv,deep n,deep surv,shallow-deep (raw),CI lo,CI hi,median landing shallow,median landing deep
+S1 pooled,3211,0.6415,1705,0.478,0.1635,0.1256,0.1979,1.1818,1.6548
+  2019->20 @2021,1572,0.6291,826,0.4564,0.1727,0.1244,0.2151,1.1828,1.6364
+  2020->21 @2022,1639,0.6534,879,0.4983,0.1552,0.1092,0.2014,1.1798,1.6765
