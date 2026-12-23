@@ -1,0 +1,22 @@
+,,country,shown RCA>1,new (N),provisional (P),barely above (L),P or L
+groups_2022,0,CAN,8,0,0,2,2
+groups_2022,1,DEU,9,1,0,3,3
+groups_2022,2,POL,10,1,0,1,1
+groups_2022,3,SGP,4,1,0,1,1
+groups_2022,4,ARE,2,0,0,0,0
+groups_2022,5,GBR,4,0,0,1,1
+groups_2022,6,VNM,8,1,0,0,0
+hs4_2022,0,CAN,261,18,4,21,23
+hs4_2022,1,DEU,511,34,2,42,44
+hs4_2022,2,POL,453,49,15,39,53
+hs4_2022,3,SGP,142,20,4,17,20
+hs4_2022,4,ARE,104,23,7,14,20
+hs4_2022,5,GBR,311,27,5,37,42
+hs4_2022,6,VNM,265,33,3,19,21
+groups_2023_suspect,0,CAN,9,1,0,2,2
+groups_2023_suspect,1,DEU,9,0,0,3,3
+groups_2023_suspect,2,POL,10,0,0,1,1
+groups_2023_suspect,3,SGP,5,2,0,1,1
+groups_2023_suspect,4,ARE,2,0,0,0,0
+groups_2023_suspect,5,GBR,1,0,0,0,0
+groups_2023_suspect,6,VNM,8,0,0,0,0
