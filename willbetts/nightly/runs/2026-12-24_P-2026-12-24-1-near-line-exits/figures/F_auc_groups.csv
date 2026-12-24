@@ -1,0 +1,11 @@
+level,sample,fit->score,model,n test,AUC,dAUC vs V0,lo,hi,coefs (std)
+groups,near,A->B,V0 level,47,0.6196,0.0,0.0,0.0,lvl=-0.97
+groups,near,A->B,M1 = V0+V1 (RCA trend),47,0.6392,0.0196,-0.0043,0.0496,"lvl=-0.97, V1=-0.10"
+groups,near,A->B,"M2 = V0+V2+V3 (share, size)",47,0.651,0.0314,-0.1399,0.2361,"lvl=-1.11, V2=-0.62, V3=-1.27"
+groups,near,A->B,"M3 = V0+V4+V5 (value, world)",47,0.6667,0.0471,-0.0353,0.138,"lvl=-1.03, V4=-0.48, V5=+0.35"
+groups,near,A->B,M4 = V0+V1+V5,47,0.6471,0.0275,0.0,0.0584,"lvl=-1.00, V1=-0.13, V5=+0.14"
+groups,all,A->B,V0 level,670,0.8872,0.0,0.0,0.0,lvl=-1.67
+groups,all,A->B,M1 = V0+V1 (RCA trend),670,0.8113,-0.076,-0.1172,-0.0309,"lvl=-1.58, V1=-0.37"
+groups,all,A->B,"M2 = V0+V2+V3 (share, size)",670,0.7614,-0.1258,-0.2453,-0.0186,"lvl=-1.79, V2=-0.53, V3=-0.49"
+groups,all,A->B,"M3 = V0+V4+V5 (value, world)",670,0.7813,-0.106,-0.1859,-0.0237,"lvl=-1.60, V4=-0.68, V5=+0.12"
+groups,all,A->B,M4 = V0+V1+V5,670,0.8005,-0.0867,-0.1362,-0.0356,"lvl=-1.58, V1=-0.37, V5=-0.16"
