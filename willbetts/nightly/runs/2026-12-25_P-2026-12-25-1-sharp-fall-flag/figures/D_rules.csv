@@ -1,0 +1,37 @@
+test,stat,point,lo,hi
+S0 on B (PRIMARY),exit|flag,0.3399,0.2894,0.3957
+S0 on B (PRIMARY),level-matched exp,0.1536,0.1303,0.1827
+S0 on B (PRIMARY),R1 diff,0.1862,0.1323,0.2437
+S0 on B (PRIMARY),prec flag,0.3399,0.2894,0.3957
+S0 on B (PRIMARY),prec E125,0.2376,0.203,0.2803
+S0 on B (PRIMARY),R2 diff,0.1023,0.0469,0.1581
+S0 on B (PRIMARY),F1 L|flag,0.358,0.3297,0.3888
+S0 on B (PRIMARY),F1 L,0.2985,0.2672,0.328
+S0 on B (PRIMARY),R3 diff,0.0595,0.041,0.0814
+S* on B,exit|flag,0.3173,0.2698,0.3676
+S* on B,level-matched exp,0.1474,0.1253,0.1756
+S* on B,R1 diff,0.1699,0.1195,0.2219
+S* on B,prec flag,0.3173,0.2698,0.3676
+S* on B,prec E125,0.2376,0.203,0.2803
+S* on B,R2 diff,0.0798,0.0301,0.1303
+S* on B,F1 L|flag,0.3647,0.3364,0.3954
+S* on B,F1 L,0.2985,0.2672,0.328
+S* on B,R3 diff,0.0662,0.0448,0.091
+S0 on A (seen),exit|flag,0.3531,0.3028,0.4042
+S0 on A (seen),level-matched exp,0.1431,0.1176,0.1768
+S0 on A (seen),R1 diff,0.21,0.1649,0.251
+S0 on A (seen),prec flag,0.3531,0.3028,0.4042
+S0 on A (seen),prec E125,0.2299,0.1928,0.276
+S0 on A (seen),R2 diff,0.1232,0.0774,0.1648
+S0 on A (seen),F1 L|flag,0.3443,0.3068,0.3808
+S0 on A (seen),F1 L,0.2754,0.2285,0.318
+S0 on A (seen),R3 diff,0.0689,0.0495,0.0881
+S0 on OOT 2022@2023 (suspect),exit|flag,0.3063,0.2585,0.3595
+S0 on OOT 2022@2023 (suspect),level-matched exp,0.2509,0.1941,0.3125
+S0 on OOT 2022@2023 (suspect),R1 diff,0.0554,0.0021,0.1111
+S0 on OOT 2022@2023 (suspect),prec flag,0.3063,0.2585,0.3595
+S0 on OOT 2022@2023 (suspect),prec E125,0.3195,0.2699,0.3747
+S0 on OOT 2022@2023 (suspect),R2 diff,-0.0132,-0.0631,0.038
+S0 on OOT 2022@2023 (suspect),F1 L|flag,0.248,0.2133,0.2875
+S0 on OOT 2022@2023 (suspect),F1 L,0.2002,0.1644,0.2418
+S0 on OOT 2022@2023 (suspect),R3 diff,0.0478,0.0369,0.0603
