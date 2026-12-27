@@ -1,0 +1,5 @@
+shown year,countries (k >= 1 and enough non-F held cells),fragile mask: V1 set changed,placebo mask: V1 set changed,difference,95% CI lo,95% CI hi
+2020,82,0.561,0.5671,-0.0061,-0.0796,0.0646
+2021,67,0.6716,0.6141,0.0575,-0.0312,0.1459
+2022,61,0.6557,0.6602,-0.0044,-0.0713,0.0666
+2023,67,0.7164,0.6813,0.0351,-0.0347,0.1108
