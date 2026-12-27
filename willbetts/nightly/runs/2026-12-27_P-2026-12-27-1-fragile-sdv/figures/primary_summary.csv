@@ -1,0 +1,5 @@
+,countries scored,with >= 1 fragile cell,V1 list changed (all),V1 set changed (all),V1 top-1 changed (all),V1 set changed | has F,V1 fragile group entered | has F,V1 reshuffle-only | has F,V2 list changed (all),countries with 0 positive cand. base,... after,"median Spearman OG, common candidates | has F"
+2020,152.0,84.0,0.3618,0.3158,0.1908,0.5714,0.2024,0.369,0.3553,9.0,4.0,0.8821
+2021,134.0,72.0,0.4179,0.3507,0.2761,0.6528,0.2639,0.3889,0.3955,15.0,7.0,0.8706
+2022,123.0,63.0,0.4065,0.3415,0.252,0.6667,0.2222,0.4444,0.3902,9.0,8.0,0.8182
+2023,137.0,75.0,0.438,0.4015,0.2701,0.7333,0.32,0.4133,0.4234,10.0,8.0,0.7818

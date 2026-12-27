@@ -1,0 +1,21 @@
+shown year,variant,with >= 1 fragile cell,V1 set changed (all),V1 set changed | has F,V1 top-1 changed (all),V2 list changed (all),"corr(PCI global, PCI base)"
+2020,"NEW only, own row",47.0,0.1382,0.4468,0.0921,0.1842,
+2020,"NEAR only, own row",42.0,0.1842,0.6667,0.0987,0.1974,
+2020,"S0 only, own row",11.0,0.0263,0.3636,0.0132,0.0263,
+2020,"F = NEW|NEAR|S0 (primary), own row",84.0,0.3158,0.5714,0.1908,0.3553,
+2020,"F, global recompute",84.0,0.8553,0.9286,0.4474,0.9605,0.9708
+2021,"NEW only, own row",45.0,0.194,0.5778,0.1493,0.2463,
+2021,"NEAR only, own row",37.0,0.1642,0.5946,0.1194,0.1716,
+2021,"S0 only, own row",8.0,0.0299,0.5,0.0075,0.0373,
+2021,"F = NEW|NEAR|S0 (primary), own row",72.0,0.3507,0.6528,0.2761,0.3955,
+2021,"F, global recompute",72.0,0.9851,0.9861,0.7015,1.0,0.2687
+2022,"NEW only, own row",41.0,0.2033,0.6098,0.1545,0.2276,
+2022,"NEAR only, own row",31.0,0.1382,0.5484,0.0894,0.1789,
+2022,"S0 only, own row",4.0,0.0163,0.5,0.0081,0.0325,
+2022,"F = NEW|NEAR|S0 (primary), own row",63.0,0.3415,0.6667,0.252,0.3902,
+2022,"F, global recompute",63.0,0.9187,0.9365,0.4309,0.8943,0.9892
+2023,"NEW only, own row",55.0,0.2774,0.6909,0.1752,0.3066,
+2023,"NEAR only, own row",29.0,0.1679,0.7931,0.0949,0.146,
+2023,"S0 only, own row",15.0,0.0657,0.6,0.0219,0.0803,
+2023,"F = NEW|NEAR|S0 (primary), own row",75.0,0.4015,0.7333,0.2701,0.4234,
+2023,"F, global recompute",75.0,0.6861,0.7733,0.5182,0.9124,0.9465
