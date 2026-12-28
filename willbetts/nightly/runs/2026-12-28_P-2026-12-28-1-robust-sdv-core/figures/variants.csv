@@ -1,0 +1,21 @@
+year,variant,countries,slots,slots robust,countries with empty core,countries with full core
+2019,"V1 LOO, all masks (primary)",160,480,0.6708,0.0875,0.3688
+2019,"V1 LOO, >= 80% of masks",160,480,0.7208,0.0375,0.4
+2019,V1 two-sided (drop or add one),160,480,0.4,0.4062,0.225
+2019,"V2 LOO, all masks",146,429,0.69,0.1096,0.411
+2020,"V1 LOO, all masks (primary)",154,462,0.6883,0.0584,0.4026
+2020,"V1 LOO, >= 80% of masks",154,462,0.7424,0.0325,0.4351
+2020,V1 two-sided (drop or add one),154,462,0.4113,0.3247,0.1688
+2020,"V2 LOO, all masks",145,422,0.7133,0.0621,0.4621
+2021,"V1 LOO, all masks (primary)",136,408,0.6225,0.1176,0.3382
+2021,"V1 LOO, >= 80% of masks",136,408,0.6985,0.0588,0.3971
+2021,V1 two-sided (drop or add one),136,408,0.1863,0.5662,0.0
+2021,"V2 LOO, all masks",121,350,0.66,0.1488,0.3967
+2022,"V1 LOO, all masks (primary)",141,423,0.6643,0.0638,0.3617
+2022,"V1 LOO, >= 80% of masks",141,423,0.7352,0.0213,0.4113
+2022,V1 two-sided (drop or add one),141,423,0.5012,0.234,0.234
+2022,"V2 LOO, all masks",131,373,0.7239,0.0611,0.4427
+2023,"V1 LOO, all masks (primary)",154,462,0.6494,0.0909,0.3052
+2023,"V1 LOO, >= 80% of masks",154,462,0.7338,0.0519,0.4156
+2023,V1 two-sided (drop or add one),154,462,0.3615,0.3247,0.026
+2023,"V2 LOO, all masks",144,417,0.6739,0.1111,0.3333

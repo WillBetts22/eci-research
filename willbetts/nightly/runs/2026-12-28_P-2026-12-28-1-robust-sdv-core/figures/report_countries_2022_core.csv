@@ -1,0 +1,22 @@
+iso3,slot,group,n_held,survive,robust,knocked_by
+CAN,1,High-complexity Products,8,1.0,True,
+CAN,2,Services and Utilities,8,1.0,True,
+CAN,3,Textile,8,0.0,False,"Animals and By-products | Vegetables, Fruits and Plants | Food and Preparations | Energy Drilling and Mining | Wood Products | Metals | Weapons | Precious Stones"
+DEU,1,Textile,9,1.0,True,
+DEU,2,Energy Drilling and Mining,9,0.5556,False,Chemical Manufacturing | Wood Products | Metals | Daily Instruments
+DEU,3,Clothing and Accessories,9,0.5556,False,Raw Manufacturing | Transportation | Weapons | High-complexity Products
+POL,1,Energy Drilling and Mining,10,1.0,True,
+POL,2,Textile,10,1.0,True,
+POL,3,Precious Stones,10,0.7,False,"Animals and By-products | Vegetables, Fruits and Plants | Food and Preparations"
+SGP,1,Chemicals,4,0.75,False,Services and Utilities
+SGP,2,Chemical Manufacturing,4,0.75,False,Transportation
+SGP,3,Machinery and Construction,4,0.25,False,Transportation | Daily Instruments | Services and Utilities
+ARE,1,High-complexity Products,2,1.0,True,
+ARE,2,Services and Utilities,2,1.0,True,
+ARE,3,Transportation,2,1.0,True,
+GBR,1,Transportation,4,1.0,True,
+GBR,2,Daily Instruments,4,0.75,False,High-complexity Products
+GBR,3,Chemicals,4,0.75,False,Services and Utilities
+VNM,1,Energy Drilling and Mining,8,0.375,False,"Animals and By-products | Vegetables, Fruits and Plants | Wood Products | Textile | Daily Instruments"
+VNM,2,Food and Preparations,8,0.0,False,"Animals and By-products | Vegetables, Fruits and Plants | Raw Manufacturing | Wood Products | Clothing and Accessories | Textile | Transportation | Daily Instruments"
+VNM,3,Services and Utilities,8,1.0,True,
