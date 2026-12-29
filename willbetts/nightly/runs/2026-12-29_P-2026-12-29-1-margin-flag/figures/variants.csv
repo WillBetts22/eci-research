@@ -1,0 +1,11 @@
+variant,year,cutoff,n,flagged,precision,recall,accuracy,kappa
+"V-a raw margin, precision 0.90 (primary)",2022,0.1199,423,195,0.9231,0.6406,0.7258,0.4652
+"V-a raw margin, precision 0.90 (primary)",2023,0.1199,462,146,0.8562,0.4167,0.5758,0.2355
+V-b margin / year SD of candidate OG,2022,0.5182 SD,423,188,0.9255,0.6192,0.7139,0.448
+V-b margin / year SD of candidate OG,2023,0.5182 SD,462,141,0.8582,0.4033,0.5693,0.2283
+V-c per-slot cut-offs,2022,"s1: 0.0928, s2: 0.1512, s3: nan",423,192,0.9167,0.6263,0.7139,0.4447
+V-c per-slot cut-offs,2023,"s1: 0.0928, s2: 0.1512, s3: nan",462,143,0.8671,0.4133,0.5779,0.2421
+"V-d logit(margin, log n_held)",2022,p >= 0.725,423,243,0.8971,0.7758,0.792,0.5625
+"V-d logit(margin, log n_held)",2023,p >= 0.725,462,225,0.8978,0.6733,0.7381,0.4802
+"V-e raw margin, precision 0.80",2022,0.0604,423,276,0.8043,0.79,0.7329,0.4062
+"V-e raw margin, precision 0.80",2023,0.0604,462,268,0.7761,0.6933,0.671,0.3089
