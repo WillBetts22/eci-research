@@ -1,0 +1,22 @@
+iso3,slot,group,n_held,margin,survive,robust,stable_A
+CAN,1,High-complexity Products,8,0.0557,1.0,True,False
+CAN,2,Services and Utilities,8,0.0484,1.0,True,False
+CAN,3,Textile,8,0.0342,0.0,False,False
+DEU,1,Textile,9,0.0795,1.0,True,False
+DEU,2,Energy Drilling and Mining,9,0.0387,0.5556,False,False
+DEU,3,Clothing and Accessories,9,0.003,0.5556,False,False
+POL,1,Energy Drilling and Mining,10,0.3466,1.0,True,True
+POL,2,Textile,10,0.2106,1.0,True,True
+POL,3,Precious Stones,10,0.1401,0.7,False,True
+SGP,1,Chemicals,4,0.0982,0.75,False,False
+SGP,2,Chemical Manufacturing,4,0.0618,0.75,False,False
+SGP,3,Machinery and Construction,4,0.0434,0.25,False,False
+ARE,1,High-complexity Products,2,0.3548,1.0,True,True
+ARE,2,Services and Utilities,2,0.3131,1.0,True,True
+ARE,3,Transportation,2,0.0574,1.0,True,False
+GBR,1,Transportation,4,0.165,1.0,True,True
+GBR,2,Daily Instruments,4,0.0191,0.75,False,False
+GBR,3,Chemicals,4,0.0186,0.75,False,False
+VNM,1,Energy Drilling and Mining,8,0.0493,0.375,False,False
+VNM,2,Food and Preparations,8,0.0227,0.0,False,False
+VNM,3,Services and Utilities,8,0.0104,1.0,True,False
