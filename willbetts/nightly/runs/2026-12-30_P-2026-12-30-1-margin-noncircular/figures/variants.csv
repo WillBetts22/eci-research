@@ -1,0 +1,17 @@
+variant,outcome,term,n,countries,est,lo,hi,excl0
+"H1 primary, 2019->22",O1,stable,417,139,0.0315,-0.09,0.1465,spans 0
+"H1 outcome O2, 2019->22",O2,stable,417,139,-0.0262,-0.2081,0.1573,spans 0
+"H1 outcome O3, 2019->22",O3,stable,417,139,0.0596,-0.0584,0.1755,spans 0
+"H1 outcome O4, 2019->22",O4,stable,417,139,-0.0087,-0.048,0.0253,spans 0
+"H1 label robust, 2019->22",O1,lab,417,139,0.0029,-0.1118,0.1167,spans 0
+"H1 label stable_D, 2019->22",O1,lab,417,139,-0.0293,-0.1393,0.0785,spans 0
+"H1 + country FE, 2019->22",O1,stable,417,139,-0.089,-0.2609,0.0906,spans 0
+H1 one-year windows pooled 19-22,O1,stable,1227,154,0.0208,-0.0467,0.0895,spans 0
+"H1 one-year windows, O3",O3,stable,1227,154,0.0167,-0.0563,0.0899,spans 0
+H1 suspect 2022->23 (D1),O1,stable,411,137,0.0821,-0.0454,0.2127,spans 0
+"H2 primary, 2019->22",O1,pick,1685,139,-0.0362,-0.0908,0.0193,spans 0
+"H2 outcome O2, 2019->22",O2,pick,1685,139,-0.1035,-0.1916,-0.0145,below 0
+"H2 outcome O3, 2019->22",O3,pick,1685,139,-0.0382,-0.0896,0.0144,spans 0
+"H2 outcome O4, 2019->22",O4,pick,1685,139,-0.0156,-0.0383,0.0076,spans 0
+H2 one-year windows pooled 19-22,O1,pick,4957,154,0.0056,-0.0221,0.0368,spans 0
+H2 suspect 2022->23 (D1),O1,pick,1689,137,0.0164,-0.0425,0.0752,spans 0
