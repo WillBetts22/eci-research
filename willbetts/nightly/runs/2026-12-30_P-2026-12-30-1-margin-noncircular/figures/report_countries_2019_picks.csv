@@ -1,0 +1,22 @@
+iso3,slot,group,margin,stable,robust,rca2019,rca2022,rises,wshare_rises
+CAN,1.0,Textile,0.0739,False,False,0.2081,0.1845,False,False
+CAN,2.0,Transportation,0.029,False,True,0.7947,0.5718,False,False
+CAN,3.0,Weapons,0.0038,False,False,0.9781,1.0529,True,True
+DEU,1.0,Textile,0.0929,False,True,0.4738,0.4799,True,False
+DEU,2.0,Energy Drilling and Mining,0.0039,False,False,0.1992,0.2421,True,True
+DEU,3.0,Services and Utilities,0.0001,False,True,0.7682,0.9042,True,True
+POL,1.0,Energy Drilling and Mining,0.0614,False,False,0.224,0.31,True,True
+POL,2.0,Precious Stones,0.0346,False,False,0.4056,0.3746,False,False
+POL,3.0,"Vegetables, Fruits and Plants",0.0236,False,False,0.9538,1.16,True,True
+SGP,1.0,Weapons,0.0612,False,True,0.3525,0.1561,False,False
+SGP,2.0,Machinery and Construction,0.031,False,True,0.2929,0.2432,False,False
+SGP,3.0,Textile,0.0279,False,False,0.1132,0.1336,True,True
+ARE,1.0,High-complexity Products,0.2493,True,True,0.3067,0.3359,True,True
+ARE,2.0,Transportation,0.1345,True,True,0.5756,0.5469,False,True
+ARE,3.0,Machinery and Construction,0.0418,False,True,0.3352,0.4066,True,True
+GBR,1.0,Transportation,0.1683,True,True,0.8526,0.659,False,False
+GBR,2.0,Machinery and Construction,0.0805,False,True,0.6744,0.624,False,False
+GBR,3.0,Daily Instruments,0.0744,False,False,0.9637,0.9076,False,False
+VNM,1.0,Precious Stones,0.0264,False,False,0.3486,0.1673,False,False
+VNM,2.0,Energy Drilling and Mining,0.0017,False,False,0.2174,0.1339,False,False
+VNM,3.0,Services and Utilities,0.0002,False,True,0.4234,0.464,True,True
