@@ -1,0 +1,10 @@
+predictor,controls,est,lo,hi,n,clusters,verdict
+dens,log RCA_2020 only,0.12419,0.10553,0.14385,118060,114,above 0
+dens,+ log RCA_2019,0.10156,0.08325,0.12019,118060,114,above 0
+dens,log of 2019-20 mean RCA only,0.09487,0.07636,0.11337,118060,114,above 0
+og,log RCA_2020 only,-0.00326,-0.00842,0.00233,118060,114,spans 0
+og,+ log RCA_2019,-0.00105,-0.00614,0.00452,118060,114,spans 0
+og,log of 2019-20 mean RCA only,-0.00062,-0.00568,0.00495,118060,114,spans 0
+pci,log RCA_2020 only,0.01048,0.00494,0.01593,118060,114,above 0
+pci,+ log RCA_2019,0.0104,0.00485,0.01595,118060,114,above 0
+pci,log of 2019-20 mean RCA only,0.00993,0.00451,0.01543,118060,114,above 0
