@@ -1,0 +1,8 @@
+model,term,est,lo,hi,n,clusters
+H1 as pre-stated,"z(PCI), Q5",0.04614,0.03308,0.05975,23823,115
+H1 + product LOO trend,"z(PCI), Q5",0.03925,0.02676,0.05173,23823,115
+all candidates + product LOO trend,z(PCI),0.018,0.01146,0.02482,119019,115
+list + product LOO trend,L_DENS,0.09911,0.06954,0.12876,119019,115
+list + product LOO trend,L_RC50,0.12745,0.09564,0.15891,119019,115
+list + product LOO trend,L_RC100,0.11926,0.08826,0.14957,119019,115
+list + product LOO trend,L_PCI,-0.03501,-0.06448,-0.00574,119019,115

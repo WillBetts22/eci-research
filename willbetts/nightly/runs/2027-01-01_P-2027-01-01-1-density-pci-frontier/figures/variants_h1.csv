@@ -1,0 +1,11 @@
+variant,outcome,est,lo,hi,n,clusters,verdict,rule_lo>-0.02
+primary: Q5 within-country,O1,0.04614,0.03308,0.05975,23823,115,above 0,True
+"O2 Δlog RCA, Q5",O2,0.0921,0.06064,0.12428,23823,115,above 0,True
+"O3 world share rises, Q5",O3,0.05298,0.04003,0.06637,23823,115,above 0,True
+global density quintile 5,O1,0.0169,0.00367,0.03135,23804,61,above 0,True
+top within-country density decile,O1,0.04927,0.03296,0.06524,11941,115,above 0,True
+"Q5, exporting at t (x_t > 0)",O1,0.03251,0.01991,0.04514,19269,115,above 0,True
+"Q5, cell >= US$1m at t",O1,0.0205,0.00483,0.03562,9610,114,above 0,True
+"Q5, pooled one-year windows 19-22 (country-year FE)",O1,0.04487,0.03667,0.05323,78375,133,above 0,True
+"Q5, suspect 2022->23 (D1)",O1,0.04099,0.02935,0.05301,24200,116,above 0,True
+all candidates (no density restriction),O1,0.02582,0.01811,0.03417,119019,115,above 0,True
