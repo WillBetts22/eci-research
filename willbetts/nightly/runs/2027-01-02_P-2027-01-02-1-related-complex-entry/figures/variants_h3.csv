@@ -1,0 +1,7 @@
+variant,list,pick_coef,lo,hi,raw_rate,verdict
+"pooled one-year 19-22, E1",L_DENS,0.0378,0.03005,0.04603,0.07766,above 0
+"pooled one-year 19-22, E1",L_RC50,0.02632,0.01735,0.0357,0.07553,above 0
+"pooled one-year 19-22, E1",L_RC100,0.01855,0.01098,0.02604,0.06649,above 0
+"pooled one-year 19-22, E1",L_SUM,-0.00134,-0.00471,0.00201,0.01117,spans 0
+"pooled one-year 19-22, E1",L_PCI,-0.00065,-0.00348,0.0022,0.00585,spans 0
+"pooled one-year 19-22, E1",L_OG,-0.0009,-0.00518,0.00346,0.01144,spans 0

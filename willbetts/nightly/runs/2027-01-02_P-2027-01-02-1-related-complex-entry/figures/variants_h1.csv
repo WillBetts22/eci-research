@@ -1,0 +1,10 @@
+variant,outcome,est,lo,hi,n,clusters,base,verdict,rule_lo>-0.01
+primary: Q5 within-country,E1,-0.00411,-0.01029,0.00242,23823,115,0.07031,spans 0,False
+global density quintile 5,E1,-0.00445,-0.00813,-0.00076,23804,61,0.07179,below 0,True
+top within-country density decile,E1,-0.00139,-0.01031,0.00769,11941,115,0.08483,spans 0,False
+"Q5, exporting at t (x_t > 0)",E1,-0.00432,-0.01195,0.00371,19269,115,0.08298,spans 0,False
+"Q5, cell >= US$1m at t",E1,-0.00729,-0.01798,0.00308,9610,114,0.1127,spans 0,False
+"Q5, within reach 0.5 <= RCA_t <= 1",E1,-0.0192,-0.03846,-0.00107,4575,115,0.23038,below 0,False
+"Q5, deep origin RCA_t < 0.5",E1,-0.00076,-0.00584,0.0046,19248,115,0.03226,spans 0,True
+"Q5, pooled one-year windows 19-22 (country-year FE)",E1,-0.00318,-0.00612,-0.00031,78375,133,0.04398,below 0,True
+"Q5, suspect 2022->23 (D1)",E1,0.00219,-0.00141,0.00609,24200,116,0.0519,spans 0,True
