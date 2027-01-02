@@ -6,6 +6,7 @@ Shared project folder for the Fall 2026 Project 3 paper (Julia, Will, Maitree, T
 |---|---|
 | [`PLAN.md`](PLAN.md) | Paper plan: findings so far, outline, one to-do per person, calendar, risks |
 | [`SPEC.md`](SPEC.md) | **Frozen** forecast spec and decision rule. Everyone runs on it |
+| [`paper/`](paper/README.md) | **The paper** (PDF and source) |
 | [`REMAINING.md`](REMAINING.md) | **Status:** what is done, what is left, decisions needed |
 | [`fill-in/`](fill-in/README.md) | Stand-ins for undelivered packets, plus the review and section drafts |
 | `<name>/` | Each member's section packet (`findings.md`, tables, figures, reproduce command) |

@@ -1,0 +1,281 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs,graphicx,amsmath,hyperref,caption,float,enumitem,xcolor,array}
+\hypersetup{colorlinks=true,linkcolor=blue!50!black,urlcolor=blue!50!black,citecolor=blue!50!black}
+\graphicspath{{figures/}}
+\setlist{itemsep=2pt,topsep=4pt}
+\captionsetup{font=small,labelfont=bf}
+\newcommand{\file}[1]{\texttt{\small #1}}
+
+\title{Does the Eigenvector Earn Its Keep?\\[4pt]\large A Horse Race of Economic Complexity Measures for Growth Forecasting}
+\author{Will Betts \and Aiden Kim \and Maitree Mody \and Towa Uejima \and Julia Wang\\[4pt]
+\small Columbia Economic Complexity Research Lab\\
+\small Authors listed alphabetically}
+\date{Fall 2026 final project, December 2026}
+
+\begin{document}
+\sloppy
+\maketitle
+
+\begin{abstract}
+\noindent The lab's country reports recommend export strategies that raise a country's Economic Complexity Index (ECI). That advice assumes ECI tells us something about future growth that simpler measures do not. We test this with twelve measures of a country's export basket, including plain diversity (the number of products a country exports competitively), the Fitness index, Harvard's published ECI and the lab's own 18-group index. Each is scored on ten-year growth forecasts for 140 countries, made from ten start years between 2005 and 2014 and using only information available at the time. The test and a decision rule were written down before the main test was run. \textbf{ECI does not reliably improve the forecasts.} Added to a baseline of income and natural resource rents, it lowers squared forecast error by 1.6\% (adjusted $p = 0.43$). Once resource exports are also controlled for, it raises the error by 1.2\%. It cannot be told apart from diversity. Harvard's published ECI appears to do best (+5.6\%), but the gain comes from its average drifting over time, and it disappears when countries are compared within the same year. Across 96 reasonable variations of the design, ECI improves on the baseline in 42 and beats diversity in 49. In-sample, by contrast, ECI is significant, and it adds about 3 points of $R^2$. The lab's 18-group index forecasts about as well as the product-level one, but its country rankings are too unstable to report. We recommend that the reports present ECI as a description of what a country exports rather than as a route to growth, always alongside diversity, and computed on product-level data.
+\end{abstract}
+
+
+%=====================================================================
+\section{Introduction}
+
+Each semester the lab writes reports on individual countries. Their central number is the country's Economic Complexity Index, and their recommendations come from an optimizer that searches for the export mix that would raise it most. That advice makes sense only if two things are true: ECI must carry information about a country's future growth, and raising it must actually help. This paper tests the first claim. The second, causation, is left to a later project.
+
+The first claim is widely accepted. The \emph{Atlas of Economic Complexity} (Hausmann, Hidalgo et al.\ 2013) reports that adding ECI to a regression of ten-year growth on income and resource exports raises the adjusted $R^2$ from 0.29 to 0.47. Our own Project 1 reproduced that result. But a regression that fits past growth well is not the same as a forecast that would have helped. The Atlas judges its model on the same decades it was fitted to, and its resource control is the change in resource exports \emph{during} the decade being explained, which nobody would have known in advance. Nor has ECI been tested out of sample against the simplest alternative: just counting how many products a country exports competitively.
+
+Earlier work in the lab disagreed on exactly this point. Julia found that ECI improved held-out forecasts slightly; Will found that every ECI variant made rolling forecasts worse. Reconciling the two runs showed that neither had a coding error. The difference came from choices: chiefly whether the forecast controls for the share of resources in exports, and which years are scored. So we did not pick a winner in advance. We fixed one primary test and a decision rule on 18 November 2026, before running it, and we also report how the answer moves across 96 alternative designs.
+
+\paragraph{Contributions.}
+\begin{enumerate}
+\item An out-of-time horse race of twelve measures on the same countries, with tests suited to models that add one variable to a baseline, and a correction for testing twelve measures at once (Section~\ref{sec:race}).
+\item A check that separates a measure's ability to rank countries from drift in its average over time. It overturns the apparent winner (Section~\ref{sec:race}).
+\item A specification curve showing how much the answer depends on design choices (Section~\ref{sec:curve}).
+\item Evidence on the lab's own 18-group index and on Fitness (Sections~\ref{sec:alt} and~\ref{sec:gran}).
+\end{enumerate}
+
+%=====================================================================
+\section{Related literature}\label{sec:lit}
+
+The idea that a country's export basket predicts its growth goes back to Hidalgo and Hausmann (2009). They start from diversity and refine it step by step using how common each product is. They report that the later steps predict growth from 1985 to 2005 increasingly well, and better than export concentration or entropy. The \emph{Atlas} (2011; 2013) made the idea famous. It regresses ten-year growth on initial income, the increase in natural resource exports and initial ECI over three decades from 1978 to 2008. Adding ECI raises adjusted $R^2$ from 0.291 to 0.472, and the authors find ECI more informative than governance, education and competitiveness indicators. Export concentration adds nothing once complexity is included. Raw diversity is not tested as a rival. Two features of the design matter here. The comparison is in-sample, and the resource control uses information from inside the forecast decade.
+
+A second line of work proposes rival indices. Tacchella et al.\ (2012) replace the linear averaging behind ECI with a nonlinear calculation, Fitness, in which a product counts as complex only if no weak exporter makes it. Their case rests on the rankings it produces. Later work turned Fitness into a forecasting tool: countries are placed on a plane of Fitness and income, and their growth is predicted from what earlier countries did from the same position. Cristelli et al.\ (2017) test this over six five-year windows and find errors close to the IMF's: a mean absolute error of 2.01 or 1.97, depending on the version, against the IMF's 2.03, over fewer windows. Tacchella, Mazzilli and Pietronero (2018) report a gain of more than 25\% over the IMF. We had access only to that paper's abstract.
+
+Albeaik et al.\ (2017) come closest to a horse race. They compare ECI, Fitness and a new index, ECI+, over 5, 10 and 20 years between 1973 and 2013. ECI+ comes first, only marginally ahead of ECI, and Fitness is ``a far third''. Again the comparison is in-sample, there is no natural resource control, and diversity is not a competitor.
+
+What ECI adds beyond diversity is disputed. Mealy, Farmer and Teytelboym (2019) show that ECI is equivalent to a spectral clustering of countries by the similarity of their exports and is mathematically orthogonal to diversity, so the two can carry different information. Hidalgo and Stojkoski (2025) derive conditions under which ECI recovers an economy's underlying capabilities while diversity does not. Neither tests forecasts. None of the papers we could read reports out-of-sample growth forecast errors for ECI against plain diversity. That is the gap this paper fills.
+
+%=====================================================================
+\section{Data, measures and validation}\label{sec:data}
+
+\paragraph{Data.} Exports come from the Harvard Growth Lab's International Trade Data (HS92, version 18.0) at the four-digit product level (HS4), for 1995 to 2019. GDP per capita at purchasing power parity in constant international dollars, population and natural resource rents come from the World Bank. Harvard's published ECI serves as an outside benchmark. The outcome is annualized growth in real GDP per capita over ten years,
+\[
+g_{i,t} = \frac{100}{10}\,\ln\!\frac{\text{GDPpc}_{i,t+10}}{\text{GDPpc}_{i,t}} .
+\]
+A country enters in a start year if it has at least 1 million people and at least \$1 billion in goods exports that year. This gives networks of 98 to 143 countries a year.
+
+\paragraph{Measures.} A country has a revealed comparative advantage (RCA) in a product when the product's share of the country's exports is at least its share of world exports. Every measure in Table~\ref{tab:measures} is computed on this yearly country-by-product table, or directly on export shares. Because an eigenvector's sign is arbitrary, each ECI is oriented to correlate positively with diversity. This held in all 25 years without any flips.
+
+\begin{table}[tbp]\centering\small
+\caption{The twelve measures.}\label{tab:measures}
+\begin{tabular}{ll}
+\toprule
+Measure & Definition \\
+\midrule
+Diversity & Number of products with RCA $\ge 1$ \\
+Entropy, HHI & Spread and concentration of export shares \\
+ECI, HS4 & Standard ECI on about 1,240 HS4 products \\
+ECI, HS2 & The same on 97 two-digit chapters \\
+ECI, 18 groups & The lab's industry groups, goods only \\
+ECI, 17 groups & Without ``High-complexity Products'', which overlaps the other groups \\
+ECI, HS4 matched & HS4 products limited to what the 17 groups cover \\
+ECI, continuous & Weights $\ln(1+\text{RCA})$ instead of a 0/1 cutoff \\
+Fitness (200, 500) & Tacchella et al.\ (2012), after 200 and 500 iterations \\
+ECI, Harvard & As published \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Validation.} Our HS4 ECI closely tracks Harvard's published index. Across the 25 years the rank correlation averages 0.98 and never falls below 0.96, and diversity matches almost exactly. It is not an exact replication. The largest gaps are resource exporters: in 2008, for example, the United Arab Emirates ranks 82nd in ours and 54th in Harvard's. Harvard ranks a different set of countries, which explains part of the gap.
+
+\paragraph{The lab's index.} The 18 groups overlap by design, so their exports add up to 117\% to 120\% of actual goods exports. Dropping the overlapping group fixes the double counting, but then only 84\% to 89\% of goods exports are covered. Because these are separate problems, we test both versions, plus an HS4 index limited to the same coverage.
+
+%=====================================================================
+\section{In-sample race}\label{sec:insample}
+
+We first ask the Atlas-style question: once income and resources are held fixed, which measure is most closely associated with growth over the following decade? The design pools the decades starting in 1995, 2004 and 2014, with start-year effects and standard errors clustered by country (348 country-decades, 136 countries). Each measure is standardized within its start year and added to the baseline on its own.
+
+\begin{table}[tbp]\centering\small
+\caption{In-sample race, income and resource rents as controls ($N=348$, baseline $R^2 = 0.152$). Coefficient in percentage points of annual growth per standard deviation.}\label{tab:insample}
+\begin{tabular}{lrrrr}
+\toprule
+Measure & Coefficient & $p$ & Added $R^2$ & Added $R^2$, Arm B \\
+\midrule
+ECI, continuous & 1.29 & $<$0.001 & 0.090 & 0.074 \\
+ECI, Harvard & 1.08 & $<$0.001 & 0.061 & 0.045 \\
+ECI, HS4 matched & 0.83 & 0.003 & 0.039 & 0.024 \\
+Entropy & 0.73 & 0.004 & 0.033 & 0.016 \\
+\textbf{ECI, HS4} & \textbf{0.75} & 0.006 & \textbf{0.032} & 0.019 \\
+ECI, HS2 & 0.46 & 0.008 & 0.019 & 0.009 \\
+HHI & $-0.51$ & 0.010 & 0.019 & 0.006 \\
+ECI, 17 groups & 0.39 & 0.033 & 0.017 & 0.007 \\
+ECI, 18 groups & 0.37 & 0.022 & 0.015 & 0.005 \\
+\textbf{Diversity} & \textbf{0.35} & 0.147 & \textbf{0.011} & 0.004 \\
+Log diversity (added later) & 0.79 & 0.003 & 0.039 & 0.023 \\
+Fitness (200) & 0.22 & 0.321 & 0.007 & 0.004 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+In-sample, ECI behaves as the literature says. HS4 ECI adds 0.032 to $R^2$, at 0.75 points of growth per standard deviation ($p = 0.006$). That is about 40\% of the gain our Project 1 found over 1974--2024. Against raw diversity, ECI clearly wins. In a joint model ECI keeps a coefficient of 0.72 ($p = 0.013$) while diversity's falls to 0.05 ($p = 0.85$). But raw counts are a poorly scaled proxy, since going from 50 to 100 products matters more than going from 900 to 950. Log diversity, added after the raw result was seen, does slightly better than ECI on its own (0.039), and in a joint model neither clearly dominates. Adding the resource export share (Arm B) cuts ECI's contribution from 0.032 to 0.019, though it stays significant. The best in-sample measures, continuous ECI and Harvard's ECI, will turn out to forecast worst or most misleadingly in Section~\ref{sec:race}.
+
+%=====================================================================
+\section{Out-of-time race}\label{sec:race}
+
+\subsection{Design}
+For each start year $T$ from 2005 to 2014, models are fitted on every ten-year window that had already ended by $T$, then used to forecast growth from $T$ to $T+10$. The first forecast is trained on 97 country-decades and the last on 1,014. Every model is scored on the same 1,300 forecasts for 140 countries. Regressors are standardized using training data only.
+
+Each measure is added, one at a time, to a baseline. \textbf{Arm A}, the primary test, controls for log income and natural resource rents. \textbf{Arm B} adds the share of ores, fuels, and precious stones and metals in exports. All controls are measured at the start year, and the Atlas's decade-change control is excluded. The gain is $100\,(1 - \text{MSE}_{\text{model}} / \text{MSE}_{\text{baseline}})$, pooled over origins. Since each model contains its baseline, significance uses the Clark and West (2007) test, with $p$-values from 2,000 resamples of countries (each keeping all its origins), Holm-adjusted across the twelve measures. ECI is compared with diversity using a paired resampling interval for the difference in mean squared error.
+
+\paragraph{Decision rule (fixed in advance).} ``ECI earns its keep'' if, in Arm A, HS4 ECI beats the baseline after adjustment, its advantage over diversity has an interval above zero, and its gain stays positive in Arm B. If it does not beat the baseline in Arm A, the verdict is ``no forecast value''.
+
+\subsection{Results}
+
+\begin{table}[tbp]\centering\small
+\caption{Out-of-time race: 1,300 forecasts, 140 countries, origins 2005--2014. Gain = \% reduction in mean squared forecast error vs the baseline; won = origins with a positive gain, of 10; $p$ = Holm-adjusted Clark--West.}\label{tab:race}
+\begin{tabular}{lrrrrrr}
+\toprule
+& \multicolumn{3}{c}{Arm A: income + rents} & \multicolumn{3}{c}{Arm B: + resource export share} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Measure & Gain & Won & $p$ & Gain & Won & $p$ \\
+\midrule
+ECI, Harvard & $+5.57$ & 8 & 0.024 & $+3.29$ & 8 & 0.078 \\
+Entropy & $+2.84$ & 8 & 0.209 & $-2.77$ & 3 & 1.000 \\
+ECI, HS4 matched & $+2.28$ & 8 & 0.375 & $-0.14$ & 5 & 1.000 \\
+\textbf{ECI, HS4} & $\mathbf{+1.60}$ & 7 & 0.432 & $\mathbf{-1.18}$ & 4 & 1.000 \\
+ECI, 18 groups & $+1.47$ & 8 & 0.432 & $-0.19$ & 5 & 1.000 \\
+\textbf{Diversity} & $\mathbf{+1.41}$ & 7 & 0.432 & $\mathbf{-0.77}$ & 4 & 1.000 \\
+ECI, 17 groups & $+1.33$ & 8 & 0.432 & $-0.69$ & 3 & 1.000 \\
+HHI & $+0.63$ & 8 & 0.584 & $-2.23$ & 5 & 1.000 \\
+ECI, HS2 & $+0.25$ & 7 & 0.584 & $-1.82$ & 4 & 1.000 \\
+Fitness (200) & $-0.75$ & 3 & 1.000 & $-1.06$ & 1 & 1.000 \\
+Fitness (500) & $-0.95$ & 1 & 1.000 & $-1.26$ & 1 & 1.000 \\
+ECI, continuous & $-1.28$ & 4 & 0.432 & $-3.81$ & 3 & 1.000 \\
+\midrule
+ECI, HS4 + diversity & $+1.89$ & 7 & -- & $-1.10$ & 4 & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Verdict: no forecast value.} In Arm A, HS4 ECI lowers squared error by 1.60\%, but the gain is not significant after adjustment ($p = 0.43$; unadjusted 0.052). In Arm B it becomes a 1.18\% loss. All three conditions of the decision rule fail.
+
+\textbf{ECI and diversity cannot be told apart.} The difference in mean squared error between them is 0.010 in Arm A, with a 95\% interval of $[-0.270, 0.313]$, and $-0.021$ $[-0.303, 0.287]$ in Arm B. Putting both in one model adds little (+1.89\%).
+
+\textbf{The apparent winner is not one.} Harvard's published ECI shows the largest gain and is the only measure that passes the adjusted test in Arm A. But its average in our sample drifts down, from 0.225 in 1995 to $-0.019$ in 2014, so adding it moves every country's forecast in a given year up or down together. Figure~\ref{fig:origin} shows its gains concentrated in the last three origins. To test whether it separates countries from one another, we remove each origin's average error before scoring. Its gain becomes a loss of 2.07\%, and standardizing every measure within each year gives $-5.03\%$. Its significance is also borderline: depending on the random seed and the form of the test, the adjusted $p$ ranges from 0.018 to 0.053.
+
+\begin{figure}[tbp]\centering
+\includegraphics[width=\textwidth]{gain_by_origin.pdf}
+\caption{Forecast gain by origin for HS4 ECI, diversity and Harvard's published ECI. Each point is a set of ten-year forecasts made in that year. Source: \file{fill-in/primary-race/per\_origin.csv}.}\label{fig:origin}
+\end{figure}
+
+\textbf{The same check is kinder to HS4 ECI, but not conclusive.} With each origin's average error removed, HS4 ECI gains 3.77\% in Arm A and 1.67\% in Arm B, and wins 10 and 8 of the 10 origins. Both 95\% intervals for the error reduction still include zero ($[-0.109, 0.477]$ and $[-0.167, 0.354]$), and without the five most influential countries both gains turn into losses. ECI may carry some information about which countries will outgrow others, but this sample cannot establish it.
+
+\textbf{The result rests on a few countries and some decades.} Removing Equatorial Guinea alone turns the Arm A gain of 1.60\% into $-0.33\%$. Removing the five most influential countries (Equatorial Guinea, Sudan, China, Liberia and Japan) gives $-1.06\%$. ECI loses in the 2010--2012 origins in Arm A, and in every origin from 2009 on in Arm B, which are forecasts that cover the end of the commodity boom.
+
+The drift and within-origin checks were added after the design was frozen. They are reported because they change how Table~\ref{tab:race} should be read, but they do not enter the verdict.
+
+%=====================================================================
+\section{Specification curve}\label{sec:curve}
+
+Section~\ref{sec:race} fixes one design. How much does the answer depend on that choice? We vary every choice for which there was a defensible alternative: the resource control (none, rents, export share, both), the units of the outcome (PPP or constant US dollars), the origins scored (all ten, 2005/2008/2014 only, or all but 2009--2012), the sample (all countries, or excluding those whose resource share is at least 25\%) and the horizon (5 or 10 years). That gives $4\times2\times3\times2\times2 = 96$ designs, each scored for HS4 ECI and for diversity.
+
+\begin{figure}[tbp]\centering
+\includegraphics[width=\textwidth]{spec_curve.png}
+\caption{Specification curve: forecast gain of HS4 ECI (blue) and diversity (gray) in each of 96 designs, sorted by ECI's gain, with the two pre-specified arms circled. The panel below marks the choices in each design. Source: \file{will/spec\_curve.csv}.}\label{fig:curve}
+\end{figure}
+
+\begin{itemize}
+\item \textbf{No robust answer.} ECI improves on the baseline in 42 of 96 designs (44\%), and diversity in 31. ECI's median gain is $-0.63\%$, and its gains range from $-4.7\%$ to $+11.0\%$.
+\item \textbf{ECI against diversity is a coin flip.} ECI beats diversity in 49 of 96 designs. The median gap is 0.10 percentage points.
+\item \textbf{What drives the sign.} The resource control matters most. With no resource control, ECI improves on the baseline in 14 of 24 designs. With only the export share, it does so in 6 of 24. Dropping commodity exporters leaves ECI improving in just 7 of 48 designs, so much of its apparent value comes from separating commodity exporters from everyone else. ECI beats diversity in 37 of 48 five-year designs but only 12 of 48 ten-year designs.
+\end{itemize}
+
+These 96 designs are not independent: they share countries and overlapping windows. ``44\% of designs'' describes how widely the results spread; it is not a probability.
+
+%=====================================================================
+\section{Alternative measures}\label{sec:alt}
+
+\paragraph{Fitness.} Fitness is the main rival to ECI. In the lab's first run of the calculation, no year converged. We find that the \emph{ranking} of countries settles in 23 of 25 years. In the other two, 2011 and 2019, our stopping rule projects a swap between Chad and Angola near the bottom that never happens in 20,000 iterations. The \emph{values} never settle: in every year, one to nine countries keep sliding toward zero. This is a known property of the method (Pugliese, Zaccaria and Pietronero 2016). It means log Fitness, used as a regressor, partly depends on when the calculation was stopped. Fitness ranks countries much as diversity does, with a rank correlation of 0.96 to 0.98 in every year, against 0.81 to 0.91 with ECI.
+
+Fitness does not improve forecasts. After 200 or 500 iterations it does slightly worse than the baseline in both arms. Using normal scores of the converged ranks gives $+0.69\%$ in Arm A (unadjusted $p = 0.117$) and $-2.32\%$ in Arm B. This shows that log Fitness is a poor regressor here, not that the method is wrong. Its authors use it in a different forecasting method (Section~\ref{sec:lit}), which we did not test.
+
+\paragraph{Continuous RCA.} Using $\ln(1+\text{RCA})$ instead of a cutoff gives the best in-sample fit of any measure (it adds 0.090 to $R^2$), but it makes forecasts worse: $-1.28\%$ in Arm A and $-3.81\%$ in Arm B. It is the clearest case in this paper of in-sample fit failing to carry over to forecasts.
+
+\paragraph{Stability.} A measure used in reports should not reshuffle countries from year to year. The year-to-year rank correlation averages 0.98 to 0.99 for every product-level measure, with a lowest value of 0.95 or more. The grouped measures are less stable (Section~\ref{sec:gran}).
+
+%=====================================================================
+\section{Granularity and the lab's 18-group index}\label{sec:gran}
+
+\begin{table}[tbp]\centering\small
+\caption{What grouping costs. Rank correlations are Spearman; ``same coverage'' limits HS4 to the products the 17 groups cover.}\label{tab:gran}
+\begin{tabular}{lrrrr}
+\toprule
+& HS4 & 18 groups & 17 groups & HS4, same coverage \\
+\midrule
+Added $R^2$, in-sample & 0.032 & 0.015 & 0.017 & 0.039 \\
+Forecast gain, Arm A & $+1.60\%$ & $+1.47\%$ & $+1.33\%$ & $+2.28\%$ \\
+Forecast gain, Arm B & $-1.18\%$ & $-0.19\%$ & $-0.69\%$ & $-0.14\%$ \\
+Lowest year-to-year rank correlation & 0.964 & 0.844 & 0.478 & 0.966 \\
+Average rank correlation with HS4 ECI & -- & 0.71 & 0.65 & 0.995 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Grouping loses information about countries' current incomes.} In the lab's 2019 Comtrade data, HS4 ECI explains 58\% of the variation in log income, HS2 33\% and the 18 groups 15\% to 17\% (in 2021: 56\%, 31\% and 20\% to 24\%). Finer is not always better: at six digits the 2019 figure collapses to 0.2\%, because a few countries with unusual exports dominate the index.
+
+\textbf{Grouping halves the in-sample link with growth} (0.015 against 0.032). The cause is the grouping, not the products left out: HS4 limited to the 17 groups' products does at least as well as full HS4.
+
+\textbf{Grouping does not clearly hurt forecasts.} This is not what our plan expected. The 18-group index gains $+1.47\%$ in Arm A, close to HS4's $+1.60\%$, and loses less in Arm B. No difference in forecast error between HS4 and either grouped index is distinguishable from zero. Since neither index forecasts reliably, this is no defense of the groups.
+
+\textbf{Grouping makes individual rankings unreliable.} With only 18 categories, each carries a lot of weight. When the categories are resampled, the 90\% range for a typical country's 2019 rank covers 68\% of the list, against 20\% when HS4 products are resampled. Germany ranks 2nd under the groups, with a range from 1.5 to 55; under HS4 it ranks 6th, with a range from 4 to 7. Dropping the overlapping group does not help: the 17-group index is the least stable measure we have, with a correlation of just 0.48 between its 1995 and 1996 rankings.
+
+%=====================================================================
+\section{Implications for the lab}\label{sec:lab}
+
+\begin{enumerate}
+\item \textbf{Do not present a higher ECI as a route to faster growth.} Measured against what a forecaster would have known, ECI did not reliably improve ten-year growth forecasts in our main test, and it improved them in fewer than half of 96 variations. The reports should describe ECI as a summary of what a country exports, not promise growth from raising it. The optimizer's goal of maximizing ECI rests on the causal claim, which this paper does not support and Project 4 has not yet tested.
+\item \textbf{Report diversity next to ECI.} Simply counting the products a country exports competitively forecasts as well as ECI in our main test. If a report cites ECI, it should show diversity too.
+\item \textbf{Move to product-level ECI, for reliability.} The 18-group index tracks income poorly and reshuffles countries from year to year. A report that says a country ``rose 10 places'' needs a ranking that does not move by chance. The HS4 index is that ranking, and it can still be summarized by industry group for presentation.
+\item \textbf{Treat outside rankings with care.} Harvard's published ECI looked like the best forecaster until its drift over time was removed. Comparisons across years are safest when scores are standardized within each year.
+\end{enumerate}
+
+These recommendations come on top of the fixes to the report notebook found in this semester's nightly research, such as the ECI sign that flips between years. See \file{docs/2026-fall-semester-summary.md}.
+
+%=====================================================================
+\section{Limitations}\label{sec:limits}
+
+\begin{itemize}
+\item \textbf{This is not causal.} We test whether measures help predict growth, not whether changing them changes growth.
+\item \textbf{A null result is not proof of zero.} We found no \emph{reliable} gain. The unadjusted $p$ for ECI in Arm A is 0.052, and the interval for ECI against diversity is wide enough to include a useful advantage for either.
+\item \textbf{There are few independent decades.} The ten forecast windows overlap heavily and together span about two decades. Our tests resample countries, not years, so they miss shocks that hit every country at once, and they treat the fitted models as known. Both make the $p$-values look more certain than they are.
+\item \textbf{A few countries matter a lot.} Removing Equatorial Guinea alone turns ECI's Arm A gain negative.
+\item \textbf{The rule was fixed in advance, but not blind.} The design was frozen on 18 November 2026, after the earlier conflicting results were known, and those results shaped it. The main test was run on 10 December, after the specification curve had already shown ECI's gains in both arms. What was new was the significance tests and the comparison across measures. Only one author signed the frozen specification.
+\item \textbf{Some checks came later.} The drift, within-origin, log-diversity, converged-Fitness and grouped-index forecast tests were added after the freeze. They are labelled as such and do not affect the verdict.
+\item \textbf{The data are revised.} A forecaster in 2005 would have seen earlier versions of the trade and GDP figures.
+\item \textbf{Some countries are missing.} Venezuela, Cuba, Yemen and North Korea lack usable GDP data. Venezuela's collapse is a large growth failure the race cannot see.
+\item \textbf{The lab's index is approximated.} Our grouped indexes cover goods only. The reports' ``services'' group actually contains unspecified goods.
+\item \textbf{Not tested:} ECI+, the forecasting method Fitness was designed for, and data before 1995.
+\end{itemize}
+
+%=====================================================================
+\section{Conclusion}
+
+ECI is a well-built, reproducible summary of a country's export basket, and in-sample it is associated with growth, as the literature reports. But on growth forecasts that use only information available at the time, it does not reliably beat a baseline of income and resources, and it does no better than counting how many products a country exports competitively. The answer turns on design choices, especially how resources are controlled for. The one measure that seemed to win, Harvard's published index, won through drift over time rather than by telling countries apart. For the lab, the case for product-level ECI is that its rankings can be trusted, not that it predicts growth.
+
+\section*{Acknowledgments}
+Parts of the analysis code, checks and text were drafted with the help of Claude (Anthropic).
+
+\section*{Reproducibility}
+Every number traces to a file in \file{project3-horse-race/} of the lab repository. Sections~\ref{sec:race} and~\ref{sec:alt}: \file{fill-in/primary-race/}, \file{fill-in/fitness/} and \file{fill-in/review/}. Section~\ref{sec:insample}: \file{maitree/}. Section~\ref{sec:curve}: \file{will/}. Section~\ref{sec:data}: \file{juliawang/outputs/project3/}. The frozen design is \file{SPEC.md}. Each folder's README gives the command that reproduces it.
+
+\section*{References}
+\small
+\begin{itemize}[leftmargin=1.5em,itemindent=-1.5em,label={}]
+\item Albeaik, S., Kaltenberg, M., Alsaleh, M. and Hidalgo, C.\,A. (2017). Improving the economic complexity index. arXiv:1707.05826.
+\item Clark, T.\,E. and West, K.\,D. (2007). Approximately normal tests for equal predictive accuracy in nested models. \emph{Journal of Econometrics} 138(1): 291--311.
+\item Cristelli, M., Tacchella, A., Cader, M., Roster, K. and Pietronero, L. (2017). On the predictability of growth. World Bank Policy Research Working Paper 8117.
+\item Hausmann, R., Hidalgo, C.\,A., et al.\ (2011; 2013). \emph{The Atlas of Economic Complexity: Mapping Paths to Prosperity}. Harvard CID / MIT Press.
+\item Hidalgo, C.\,A. and Hausmann, R. (2009). The building blocks of economic complexity. \emph{PNAS} 106(26): 10570--10575.
+\item Hidalgo, C.\,A. and Stojkoski, V. (2025). The theory of economic complexity. arXiv:2506.18829.
+\item Mealy, P., Farmer, J.\,D. and Teytelboym, A. (2019). Interpreting economic complexity. \emph{Science Advances} 5(1): eaau1705.
+\item Pugliese, E., Zaccaria, A. and Pietronero, L. (2016). On the convergence of the Fitness-Complexity algorithm. \emph{European Physical Journal Special Topics} 225: 1893--1911. arXiv:1410.0249.
+\item Tacchella, A., Cristelli, M., Caldarelli, G., Gabrielli, A. and Pietronero, L. (2012). A new metrics for countries' fitness and products' complexity. \emph{Scientific Reports} 2: 723.
+\item Tacchella, A., Mazzilli, D. and Pietronero, L. (2018). A dynamical systems approach to gross domestic product forecasting. \emph{Nature Physics} 14: 861--865.
+\end{itemize}
+
+\end{document}
